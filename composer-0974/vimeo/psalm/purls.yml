@@ -565,6 +565,7 @@
 - pkg:composer/vimeo/psalm@7.21.1
 - pkg:composer/vimeo/psalm@7.22.0
 - pkg:composer/vimeo/psalm@7.22.1
+- pkg:composer/vimeo/psalm@7.23.0
 - pkg:composer/vimeo/psalm@7.3.0
 - pkg:composer/vimeo/psalm@7.3.1
 - pkg:composer/vimeo/psalm@7.3.2
