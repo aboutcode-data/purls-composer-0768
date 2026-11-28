@@ -1,4 +1,6 @@
 - pkg:composer/zerofront/module-zero-index-doctor@1.3.10
+- pkg:composer/zerofront/module-zero-index-doctor@1.3.11
+- pkg:composer/zerofront/module-zero-index-doctor@1.3.12
 - pkg:composer/zerofront/module-zero-index-doctor@1.3.5
 - pkg:composer/zerofront/module-zero-index-doctor@1.3.6
 - pkg:composer/zerofront/module-zero-index-doctor@1.3.7
