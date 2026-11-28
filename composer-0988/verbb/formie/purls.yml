@@ -454,6 +454,7 @@
 - pkg:composer/verbb/formie@3.1.7
 - pkg:composer/verbb/formie@3.1.8
 - pkg:composer/verbb/formie@3.1.9
+- pkg:composer/verbb/formie@3.2.0
 - pkg:composer/verbb/formie@4.0.0
 - pkg:composer/verbb/formie@4.0.0-beta.1
 - pkg:composer/verbb/formie@4.0.0-beta.10
@@ -483,3 +484,4 @@
 - pkg:composer/verbb/formie@4.0.8
 - pkg:composer/verbb/formie@4.0.9
 - pkg:composer/verbb/formie@4.1.0
+- pkg:composer/verbb/formie@4.2.0
