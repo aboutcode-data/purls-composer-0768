@@ -163,3 +163,8 @@
 - pkg:composer/alibabacloud/polardb-20170801@9.2.5
 - pkg:composer/alibabacloud/polardb-20170801@9.2.6
 - pkg:composer/alibabacloud/polardb-20170801@9.3.0
+- pkg:composer/alibabacloud/polardb-20170801@9.4.0
+- pkg:composer/alibabacloud/polardb-20170801@9.4.1
+- pkg:composer/alibabacloud/polardb-20170801@9.4.2
+- pkg:composer/alibabacloud/polardb-20170801@9.4.3
+- pkg:composer/alibabacloud/polardb-20170801@9.4.4
