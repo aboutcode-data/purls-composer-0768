@@ -11,3 +11,4 @@
 - pkg:composer/twistersfury/codeception-coverage@v1.0.7
 - pkg:composer/twistersfury/codeception-coverage@v1.0.8
 - pkg:composer/twistersfury/codeception-coverage@v1.0.9
+- pkg:composer/twistersfury/codeception-coverage@v2.0.0
