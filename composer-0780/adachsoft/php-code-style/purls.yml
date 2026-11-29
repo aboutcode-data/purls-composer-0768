@@ -16,3 +16,5 @@
 - pkg:composer/adachsoft/php-code-style@v0.7.1
 - pkg:composer/adachsoft/php-code-style@v0.7.2
 - pkg:composer/adachsoft/php-code-style@v0.7.3
+- pkg:composer/adachsoft/php-code-style@v0.7.4
+- pkg:composer/adachsoft/php-code-style@v0.8.0
