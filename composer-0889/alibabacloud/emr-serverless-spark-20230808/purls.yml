@@ -48,3 +48,5 @@
 - pkg:composer/alibabacloud/emr-serverless-spark-20230808@2.1.0
 - pkg:composer/alibabacloud/emr-serverless-spark-20230808@2.2.0
 - pkg:composer/alibabacloud/emr-serverless-spark-20230808@2.3.0
+- pkg:composer/alibabacloud/emr-serverless-spark-20230808@2.4.0
+- pkg:composer/alibabacloud/emr-serverless-spark-20230808@2.5.0
