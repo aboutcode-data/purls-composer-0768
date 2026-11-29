@@ -1,3 +1,5 @@
 - pkg:composer/adachsoft/project-validator@v0.1.0
 - pkg:composer/adachsoft/project-validator@v0.2.0
 - pkg:composer/adachsoft/project-validator@v0.3.0
+- pkg:composer/adachsoft/project-validator@v0.4.0
+- pkg:composer/adachsoft/project-validator@v0.4.1
