@@ -20,3 +20,4 @@
 - pkg:composer/ably/pubsub-server@1.1.8
 - pkg:composer/ably/pubsub-server@1.1.9
 - pkg:composer/ably/pubsub-server@2.0.0
+- pkg:composer/ably/pubsub-server@2.0.1
