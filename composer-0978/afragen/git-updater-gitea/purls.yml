@@ -34,3 +34,4 @@
 - pkg:composer/afragen/git-updater-gitea@2.6.0
 - pkg:composer/afragen/git-updater-gitea@2.7.0
 - pkg:composer/afragen/git-updater-gitea@2.8.0
+- pkg:composer/afragen/git-updater-gitea@2.9.0
