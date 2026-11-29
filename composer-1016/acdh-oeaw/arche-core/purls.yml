@@ -85,6 +85,9 @@
 - pkg:composer/acdh-oeaw/arche-core@5.10.13
 - pkg:composer/acdh-oeaw/arche-core@5.10.14
 - pkg:composer/acdh-oeaw/arche-core@5.10.15
+- pkg:composer/acdh-oeaw/arche-core@5.10.16
+- pkg:composer/acdh-oeaw/arche-core@5.10.17
+- pkg:composer/acdh-oeaw/arche-core@5.10.18
 - pkg:composer/acdh-oeaw/arche-core@5.10.2
 - pkg:composer/acdh-oeaw/arche-core@5.10.3
 - pkg:composer/acdh-oeaw/arche-core@5.10.4
@@ -106,6 +109,9 @@
 - pkg:composer/acdh-oeaw/arche-core@5.13.8
 - pkg:composer/acdh-oeaw/arche-core@5.14.0
 - pkg:composer/acdh-oeaw/arche-core@5.14.1
+- pkg:composer/acdh-oeaw/arche-core@5.15.0
+- pkg:composer/acdh-oeaw/arche-core@5.15.1
+- pkg:composer/acdh-oeaw/arche-core@5.15.2
 - pkg:composer/acdh-oeaw/arche-core@5.2.0
 - pkg:composer/acdh-oeaw/arche-core@5.2.1
 - pkg:composer/acdh-oeaw/arche-core@5.3.0
