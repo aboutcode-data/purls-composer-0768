@@ -2,3 +2,5 @@
 - pkg:composer/absmartly/php-sdk@v1.0.1
 - pkg:composer/absmartly/php-sdk@v1.0.2
 - pkg:composer/absmartly/php-sdk@v1.0.3
+- pkg:composer/absmartly/php-sdk@v1.1.0
+- pkg:composer/absmartly/php-sdk@v1.2.0
