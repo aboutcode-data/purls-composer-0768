@@ -80,3 +80,5 @@
 - pkg:composer/alibabacloud/dataworks-public-20240518@8.8.1
 - pkg:composer/alibabacloud/dataworks-public-20240518@9.0.0
 - pkg:composer/alibabacloud/dataworks-public-20240518@9.1.0
+- pkg:composer/alibabacloud/dataworks-public-20240518@9.2.0
+- pkg:composer/alibabacloud/dataworks-public-20240518@9.2.1
