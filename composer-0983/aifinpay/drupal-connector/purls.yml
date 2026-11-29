@@ -1,3 +1,7 @@
 - pkg:composer/aifinpay/drupal-connector@v1.0.0
 - pkg:composer/aifinpay/drupal-connector@v1.0.1
 - pkg:composer/aifinpay/drupal-connector@v1.0.2
+- pkg:composer/aifinpay/drupal-connector@v1.0.3
+- pkg:composer/aifinpay/drupal-connector@v1.1.0
+- pkg:composer/aifinpay/drupal-connector@v1.3.0
+- pkg:composer/aifinpay/drupal-connector@v1.4.0
