@@ -79,6 +79,7 @@
 - pkg:composer/131/php-sdk@2.22.0
 - pkg:composer/131/php-sdk@2.23.0
 - pkg:composer/131/php-sdk@2.24.0
+- pkg:composer/131/php-sdk@2.25.0
 - pkg:composer/131/php-sdk@2.3.0
 - pkg:composer/131/php-sdk@2.4.0
 - pkg:composer/131/php-sdk@2.5.0
