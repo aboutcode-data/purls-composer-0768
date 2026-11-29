@@ -179,6 +179,8 @@
 - pkg:composer/altis/security@28.0.5
 - pkg:composer/altis/security@28.0.6
 - pkg:composer/altis/security@28.0.7
+- pkg:composer/altis/security@29.0.0
+- pkg:composer/altis/security@29.0.0-beta.1
 - pkg:composer/altis/security@3.0.0
 - pkg:composer/altis/security@3.0.0-beta1
 - pkg:composer/altis/security@3.0.0-beta2
