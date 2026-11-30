@@ -37,6 +37,7 @@
 - pkg:composer/viswoole/framework@v1.13.1
 - pkg:composer/viswoole/framework@v1.13.2
 - pkg:composer/viswoole/framework@v1.13.3
+- pkg:composer/viswoole/framework@v1.13.4
 - pkg:composer/viswoole/framework@v1.2.0
 - pkg:composer/viswoole/framework@v1.3.0
 - pkg:composer/viswoole/framework@v1.3.1
