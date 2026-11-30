@@ -5,3 +5,4 @@
 - pkg:composer/adachsoft/ai-tool-call-middleware@v0.4.1
 - pkg:composer/adachsoft/ai-tool-call-middleware@v0.5.0
 - pkg:composer/adachsoft/ai-tool-call-middleware@v0.6.0
+- pkg:composer/adachsoft/ai-tool-call-middleware@v0.7.0
