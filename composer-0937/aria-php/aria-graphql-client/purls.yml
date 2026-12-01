@@ -84,6 +84,7 @@
 - pkg:composer/aria-php/aria-graphql-client@1.9.20
 - pkg:composer/aria-php/aria-graphql-client@1.9.21
 - pkg:composer/aria-php/aria-graphql-client@1.9.22
+- pkg:composer/aria-php/aria-graphql-client@1.9.23
 - pkg:composer/aria-php/aria-graphql-client@1.9.3
 - pkg:composer/aria-php/aria-graphql-client@1.9.4
 - pkg:composer/aria-php/aria-graphql-client@1.9.5
