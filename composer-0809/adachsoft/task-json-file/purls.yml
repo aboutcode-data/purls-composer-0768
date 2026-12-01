@@ -3,3 +3,5 @@
 - pkg:composer/adachsoft/task-json-file@v0.3.0
 - pkg:composer/adachsoft/task-json-file@v0.3.0-rc.1
 - pkg:composer/adachsoft/task-json-file@v0.3.0-rc.2
+- pkg:composer/adachsoft/task-json-file@v0.4.0
+- pkg:composer/adachsoft/task-json-file@v0.4.1
