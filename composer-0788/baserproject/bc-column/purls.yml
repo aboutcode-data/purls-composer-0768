@@ -46,6 +46,8 @@
 - pkg:composer/baserproject/bc-column@5.3.0
 - pkg:composer/baserproject/bc-column@5.3.1
 - pkg:composer/baserproject/bc-column@5.3.2
+- pkg:composer/baserproject/bc-column@5.3.3
 - pkg:composer/baserproject/bc-column@5.4.0
 - pkg:composer/baserproject/bc-column@5.4.1
 - pkg:composer/baserproject/bc-column@5.4.2
+- pkg:composer/baserproject/bc-column@5.4.3
