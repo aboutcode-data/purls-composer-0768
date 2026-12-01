@@ -1,3 +1,4 @@
 - pkg:composer/andicot/log-viewer@v13.0.0
 - pkg:composer/andicot/log-viewer@v13.1.0
 - pkg:composer/andicot/log-viewer@v13.1.1
+- pkg:composer/andicot/log-viewer@v13.1.2
