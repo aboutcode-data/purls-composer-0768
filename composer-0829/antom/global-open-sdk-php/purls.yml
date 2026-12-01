@@ -53,3 +53,5 @@
 - pkg:composer/antom/global-open-sdk-php@v1.7.1
 - pkg:composer/antom/global-open-sdk-php@v1.7.2
 - pkg:composer/antom/global-open-sdk-php@v1.7.3
+- pkg:composer/antom/global-open-sdk-php@v1.7.4
+- pkg:composer/antom/global-open-sdk-php@v1.7.5
