@@ -136,6 +136,10 @@
 - pkg:composer/arzcode/finisterre@4.16.1
 - pkg:composer/arzcode/finisterre@4.16.2
 - pkg:composer/arzcode/finisterre@4.17.0
+- pkg:composer/arzcode/finisterre@4.18.0
+- pkg:composer/arzcode/finisterre@4.19.0
+- pkg:composer/arzcode/finisterre@4.19.1
+- pkg:composer/arzcode/finisterre@4.19.2
 - pkg:composer/arzcode/finisterre@4.2.0
 - pkg:composer/arzcode/finisterre@4.2.1
 - pkg:composer/arzcode/finisterre@4.3.0
