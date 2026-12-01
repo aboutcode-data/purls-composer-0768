@@ -236,6 +236,8 @@
 - pkg:composer/avtocod/specs@v5.33.0
 - pkg:composer/avtocod/specs@v5.34.0
 - pkg:composer/avtocod/specs@v5.35.0
+- pkg:composer/avtocod/specs@v5.36.0
+- pkg:composer/avtocod/specs@v5.37.0
 - pkg:composer/avtocod/specs@v5.4.0
 - pkg:composer/avtocod/specs@v5.5.0
 - pkg:composer/avtocod/specs@v5.6.0
