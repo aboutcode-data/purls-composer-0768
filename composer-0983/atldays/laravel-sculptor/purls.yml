@@ -1,2 +1,6 @@
 - pkg:composer/atldays/laravel-sculptor@v1.0.0
 - pkg:composer/atldays/laravel-sculptor@v2.0.0
+- pkg:composer/atldays/laravel-sculptor@v3.0.0
+- pkg:composer/atldays/laravel-sculptor@v4.0.0
+- pkg:composer/atldays/laravel-sculptor@v5.0.0
+- pkg:composer/atldays/laravel-sculptor@v5.1.0
