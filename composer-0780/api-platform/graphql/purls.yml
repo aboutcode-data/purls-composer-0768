@@ -181,6 +181,7 @@
 - pkg:composer/api-platform/graphql@v4.4.0-beta.2
 - pkg:composer/api-platform/graphql@v4.4.0-beta.3
 - pkg:composer/api-platform/graphql@v4.4.1
+- pkg:composer/api-platform/graphql@v4.4.10
 - pkg:composer/api-platform/graphql@v4.4.2
 - pkg:composer/api-platform/graphql@v4.4.3
 - pkg:composer/api-platform/graphql@v4.4.4
@@ -188,6 +189,7 @@
 - pkg:composer/api-platform/graphql@v4.4.6
 - pkg:composer/api-platform/graphql@v4.4.7
 - pkg:composer/api-platform/graphql@v4.4.8
+- pkg:composer/api-platform/graphql@v4.4.9
 - pkg:composer/api-platform/graphql@v5.0.0
 - pkg:composer/api-platform/graphql@v5.0.0-alpha.1
 - pkg:composer/api-platform/graphql@v5.0.0-alpha.2
@@ -201,3 +203,5 @@
 - pkg:composer/api-platform/graphql@v5.0.5
 - pkg:composer/api-platform/graphql@v5.0.6
 - pkg:composer/api-platform/graphql@v5.0.7
+- pkg:composer/api-platform/graphql@v5.0.8
+- pkg:composer/api-platform/graphql@v5.0.9
