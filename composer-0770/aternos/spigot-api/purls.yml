@@ -6,3 +6,4 @@
 - pkg:composer/aternos/spigot-api@v2.4.0
 - pkg:composer/aternos/spigot-api@v2.5.0
 - pkg:composer/aternos/spigot-api@v3.0.0
+- pkg:composer/aternos/spigot-api@v3.0.1

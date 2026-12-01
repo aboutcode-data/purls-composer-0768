@@ -11,3 +11,6 @@
 - pkg:composer/aternos/hawk@v1.6.2
 - pkg:composer/aternos/hawk@v1.6.3
 - pkg:composer/aternos/hawk@v1.7.0
+- pkg:composer/aternos/hawk@v1.8.0
+- pkg:composer/aternos/hawk@v1.9.0
+- pkg:composer/aternos/hawk@v2.0.0
