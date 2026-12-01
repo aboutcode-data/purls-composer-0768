@@ -136,3 +136,4 @@
 - pkg:composer/automattic/jetpack-base-styles@v1.2.8
 - pkg:composer/automattic/jetpack-base-styles@v1.2.9
 - pkg:composer/automattic/jetpack-base-styles@v2.0.0
+- pkg:composer/automattic/jetpack-base-styles@v2.0.1
