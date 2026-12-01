@@ -85,4 +85,5 @@
 - pkg:composer/andydefer/laravel-totp@v0.1.85
 - pkg:composer/andydefer/laravel-totp@v0.1.86
 - pkg:composer/andydefer/laravel-totp@v0.1.87
+- pkg:composer/andydefer/laravel-totp@v0.1.88
 - pkg:composer/andydefer/laravel-totp@v0.1.9
