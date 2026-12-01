@@ -10,5 +10,9 @@
 - pkg:composer/backup-manager/symfony@3.1.1
 - pkg:composer/backup-manager/symfony@3.2.0
 - pkg:composer/backup-manager/symfony@3.2.1
+- pkg:composer/backup-manager/symfony@3.3.0
+- pkg:composer/backup-manager/symfony@3.3.1
+- pkg:composer/backup-manager/symfony@4.0.0
+- pkg:composer/backup-manager/symfony@4.0.1
 - pkg:composer/backup-manager/symfony@v1.0
 - pkg:composer/backup-manager/symfony@v1.1
