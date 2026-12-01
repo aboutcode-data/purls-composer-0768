@@ -109,3 +109,5 @@
 - pkg:composer/baumrock/rockmigrations@v7.4.2
 - pkg:composer/baumrock/rockmigrations@v7.5.0
 - pkg:composer/baumrock/rockmigrations@v7.5.1
+- pkg:composer/baumrock/rockmigrations@v7.5.2
+- pkg:composer/baumrock/rockmigrations@v7.5.3
