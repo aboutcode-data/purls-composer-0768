@@ -136,6 +136,10 @@
 - pkg:composer/andrevanzuydam/tina4php@3.13.161
 - pkg:composer/andrevanzuydam/tina4php@3.13.162
 - pkg:composer/andrevanzuydam/tina4php@3.13.163
+- pkg:composer/andrevanzuydam/tina4php@3.13.164
+- pkg:composer/andrevanzuydam/tina4php@3.13.165
+- pkg:composer/andrevanzuydam/tina4php@3.13.166
+- pkg:composer/andrevanzuydam/tina4php@3.13.167
 - pkg:composer/andrevanzuydam/tina4php@3.13.17
 - pkg:composer/andrevanzuydam/tina4php@3.13.18
 - pkg:composer/andrevanzuydam/tina4php@3.13.19
@@ -542,6 +546,8 @@
 - pkg:composer/andrevanzuydam/tina4php@v2.1.1
 - pkg:composer/andrevanzuydam/tina4php@v2.1.2
 - pkg:composer/andrevanzuydam/tina4php@v2.1.3
+- pkg:composer/andrevanzuydam/tina4php@v2.1.4
+- pkg:composer/andrevanzuydam/tina4php@v2.1.5
 - pkg:composer/andrevanzuydam/tina4php@v3.1.2
 - pkg:composer/andrevanzuydam/tina4php@v3.10.0
 - pkg:composer/andrevanzuydam/tina4php@v3.10.26
