@@ -5,3 +5,4 @@
 - pkg:composer/ast-metrics/ast-metrics@v0.42.1
 - pkg:composer/ast-metrics/ast-metrics@v0.43.0
 - pkg:composer/ast-metrics/ast-metrics@v0.43.1
+- pkg:composer/ast-metrics/ast-metrics@v0.44.0
