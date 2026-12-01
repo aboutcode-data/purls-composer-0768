@@ -32,3 +32,4 @@
 - pkg:composer/automattic/jetpack-videopress-plugin@v3.6
 - pkg:composer/automattic/jetpack-videopress-plugin@v3.7
 - pkg:composer/automattic/jetpack-videopress-plugin@v3.8
+- pkg:composer/automattic/jetpack-videopress-plugin@v3.9

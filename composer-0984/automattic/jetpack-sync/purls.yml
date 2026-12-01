@@ -353,3 +353,5 @@
 - pkg:composer/automattic/jetpack-sync@v5.5.0
 - pkg:composer/automattic/jetpack-sync@v5.5.1
 - pkg:composer/automattic/jetpack-sync@v5.6.0
+- pkg:composer/automattic/jetpack-sync@v5.7.0
+- pkg:composer/automattic/jetpack-sync@v5.7.1
