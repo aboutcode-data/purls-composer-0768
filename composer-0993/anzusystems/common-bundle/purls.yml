@@ -27,6 +27,10 @@
 - pkg:composer/anzusystems/common-bundle@11.8.0
 - pkg:composer/anzusystems/common-bundle@12.0.0
 - pkg:composer/anzusystems/common-bundle@12.0.1
+- pkg:composer/anzusystems/common-bundle@12.1.0
+- pkg:composer/anzusystems/common-bundle@12.1.1
+- pkg:composer/anzusystems/common-bundle@12.1.2
+- pkg:composer/anzusystems/common-bundle@12.2.0
 - pkg:composer/anzusystems/common-bundle@2.0.0
 - pkg:composer/anzusystems/common-bundle@2.1.0
 - pkg:composer/anzusystems/common-bundle@2.10.0
