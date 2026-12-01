@@ -132,6 +132,16 @@
 - pkg:composer/backstage/laravel-permanent-cache@v5.14.4
 - pkg:composer/backstage/laravel-permanent-cache@v5.15.0
 - pkg:composer/backstage/laravel-permanent-cache@v5.15.1
+- pkg:composer/backstage/laravel-permanent-cache@v5.15.2
+- pkg:composer/backstage/laravel-permanent-cache@v5.16.0
+- pkg:composer/backstage/laravel-permanent-cache@v5.17.0
+- pkg:composer/backstage/laravel-permanent-cache@v5.17.1
+- pkg:composer/backstage/laravel-permanent-cache@v5.18.0
+- pkg:composer/backstage/laravel-permanent-cache@v5.18.1
+- pkg:composer/backstage/laravel-permanent-cache@v5.18.2
+- pkg:composer/backstage/laravel-permanent-cache@v5.19.0
+- pkg:composer/backstage/laravel-permanent-cache@v5.19.1
+- pkg:composer/backstage/laravel-permanent-cache@v5.19.2
 - pkg:composer/backstage/laravel-permanent-cache@v5.2.0
 - pkg:composer/backstage/laravel-permanent-cache@v5.2.1
 - pkg:composer/backstage/laravel-permanent-cache@v5.2.2
@@ -142,6 +152,9 @@
 - pkg:composer/backstage/laravel-permanent-cache@v5.2.7
 - pkg:composer/backstage/laravel-permanent-cache@v5.2.8
 - pkg:composer/backstage/laravel-permanent-cache@v5.2.9
+- pkg:composer/backstage/laravel-permanent-cache@v5.20.0
+- pkg:composer/backstage/laravel-permanent-cache@v5.20.1
+- pkg:composer/backstage/laravel-permanent-cache@v5.21.0
 - pkg:composer/backstage/laravel-permanent-cache@v5.3.0
 - pkg:composer/backstage/laravel-permanent-cache@v5.4.0
 - pkg:composer/backstage/laravel-permanent-cache@v5.5.0
