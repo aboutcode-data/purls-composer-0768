@@ -76,6 +76,7 @@
 - pkg:composer/basic-hub/es-core@3.0.15
 - pkg:composer/basic-hub/es-core@3.0.150
 - pkg:composer/basic-hub/es-core@3.0.151
+- pkg:composer/basic-hub/es-core@3.0.152
 - pkg:composer/basic-hub/es-core@3.0.16
 - pkg:composer/basic-hub/es-core@3.0.17
 - pkg:composer/basic-hub/es-core@3.0.18
@@ -161,6 +162,13 @@
 - pkg:composer/basic-hub/es-core@3.0.97
 - pkg:composer/basic-hub/es-core@3.0.98
 - pkg:composer/basic-hub/es-core@3.0.99
+- pkg:composer/basic-hub/es-core@3.1.1
+- pkg:composer/basic-hub/es-core@3.1.2
+- pkg:composer/basic-hub/es-core@3.1.3
+- pkg:composer/basic-hub/es-core@3.1.5
+- pkg:composer/basic-hub/es-core@3.1.6
+- pkg:composer/basic-hub/es-core@3.1.7
+- pkg:composer/basic-hub/es-core@3.1.8
 - pkg:composer/basic-hub/es-core@v1.0.0
 - pkg:composer/basic-hub/es-core@v1.0.0-beta.1
 - pkg:composer/basic-hub/es-core@v1.0.1
