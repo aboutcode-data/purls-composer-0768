@@ -6,3 +6,4 @@
 - pkg:composer/volcanus/csv-parser@2.0.1
 - pkg:composer/volcanus/csv-parser@2.1.0
 - pkg:composer/volcanus/csv-parser@3.0.0
+- pkg:composer/volcanus/csv-parser@3.2.0
