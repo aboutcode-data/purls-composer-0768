@@ -2,6 +2,15 @@
 - pkg:composer/webong/cogent@v0.10.0
 - pkg:composer/webong/cogent@v0.10.1
 - pkg:composer/webong/cogent@v0.10.2
+- pkg:composer/webong/cogent@v0.11.0
+- pkg:composer/webong/cogent@v0.11.1
+- pkg:composer/webong/cogent@v0.12.0
+- pkg:composer/webong/cogent@v0.13.0
+- pkg:composer/webong/cogent@v0.14.0
+- pkg:composer/webong/cogent@v0.14.1
+- pkg:composer/webong/cogent@v0.14.2
+- pkg:composer/webong/cogent@v0.14.3
+- pkg:composer/webong/cogent@v0.14.4
 - pkg:composer/webong/cogent@v0.2.0
 - pkg:composer/webong/cogent@v0.3.0
 - pkg:composer/webong/cogent@v0.4.0
