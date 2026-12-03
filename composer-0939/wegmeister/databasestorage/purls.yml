@@ -44,3 +44,4 @@
 - pkg:composer/wegmeister/databasestorage@2.1.1
 - pkg:composer/wegmeister/databasestorage@2.1.2
 - pkg:composer/wegmeister/databasestorage@2.1.3
+- pkg:composer/wegmeister/databasestorage@2.1.4
