@@ -2,3 +2,5 @@
 - pkg:composer/beebmx/kirby-email-plus@1.1.1
 - pkg:composer/beebmx/kirby-email-plus@1.2.0
 - pkg:composer/beebmx/kirby-email-plus@1.2.1
+- pkg:composer/beebmx/kirby-email-plus@2.0.0
+- pkg:composer/beebmx/kirby-email-plus@2.0.1
