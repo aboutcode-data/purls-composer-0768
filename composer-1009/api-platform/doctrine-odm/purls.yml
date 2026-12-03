@@ -184,6 +184,7 @@
 - pkg:composer/api-platform/doctrine-odm@v5.0.0-beta.1
 - pkg:composer/api-platform/doctrine-odm@v5.0.0-beta.2
 - pkg:composer/api-platform/doctrine-odm@v5.0.1
+- pkg:composer/api-platform/doctrine-odm@v5.0.10
 - pkg:composer/api-platform/doctrine-odm@v5.0.2
 - pkg:composer/api-platform/doctrine-odm@v5.0.3
 - pkg:composer/api-platform/doctrine-odm@v5.0.4
@@ -192,3 +193,4 @@
 - pkg:composer/api-platform/doctrine-odm@v5.0.7
 - pkg:composer/api-platform/doctrine-odm@v5.0.8
 - pkg:composer/api-platform/doctrine-odm@v5.0.9
+- pkg:composer/api-platform/doctrine-odm@v5.1.0-alpha.1
