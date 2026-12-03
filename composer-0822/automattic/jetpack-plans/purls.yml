@@ -19,6 +19,7 @@
 - pkg:composer/automattic/jetpack-plans@v0.15.0
 - pkg:composer/automattic/jetpack-plans@v0.16.0
 - pkg:composer/automattic/jetpack-plans@v0.16.1
+- pkg:composer/automattic/jetpack-plans@v0.16.2
 - pkg:composer/automattic/jetpack-plans@v0.2.0
 - pkg:composer/automattic/jetpack-plans@v0.2.1
 - pkg:composer/automattic/jetpack-plans@v0.2.10
