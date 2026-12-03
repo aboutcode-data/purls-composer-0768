@@ -165,3 +165,5 @@
 - pkg:composer/alibabacloud/cs-20151215@7.3.0
 - pkg:composer/alibabacloud/cs-20151215@7.4.0
 - pkg:composer/alibabacloud/cs-20151215@7.4.1
+- pkg:composer/alibabacloud/cs-20151215@7.4.2
+- pkg:composer/alibabacloud/cs-20151215@7.4.3
