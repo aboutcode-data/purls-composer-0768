@@ -48,6 +48,8 @@
 - pkg:composer/wexample/symfony-user-demo@8.0.33
 - pkg:composer/wexample/symfony-user-demo@8.0.34
 - pkg:composer/wexample/symfony-user-demo@8.0.35
+- pkg:composer/wexample/symfony-user-demo@8.0.36
+- pkg:composer/wexample/symfony-user-demo@8.0.37
 - pkg:composer/wexample/symfony-user-demo@8.0.4
 - pkg:composer/wexample/symfony-user-demo@8.0.5
 - pkg:composer/wexample/symfony-user-demo@8.0.6

@@ -51,3 +51,4 @@
 - pkg:composer/wexo/module-shipping@2.1.7
 - pkg:composer/wexo/module-shipping@2.1.8
 - pkg:composer/wexo/module-shipping@2.1.9
+- pkg:composer/wexo/module-shipping@3.0.0
