@@ -31,7 +31,13 @@
 - pkg:composer/anselmocossa/filament-launchpad@v1.16.1
 - pkg:composer/anselmocossa/filament-launchpad@v1.16.2
 - pkg:composer/anselmocossa/filament-launchpad@v1.16.3
+- pkg:composer/anselmocossa/filament-launchpad@v1.17.0
+- pkg:composer/anselmocossa/filament-launchpad@v1.18.0
+- pkg:composer/anselmocossa/filament-launchpad@v1.19.0
 - pkg:composer/anselmocossa/filament-launchpad@v1.2.0
+- pkg:composer/anselmocossa/filament-launchpad@v1.20.0
+- pkg:composer/anselmocossa/filament-launchpad@v1.21.0
+- pkg:composer/anselmocossa/filament-launchpad@v1.22.0
 - pkg:composer/anselmocossa/filament-launchpad@v1.3.0
 - pkg:composer/anselmocossa/filament-launchpad@v1.3.1
 - pkg:composer/anselmocossa/filament-launchpad@v1.4.0
