@@ -16,3 +16,6 @@
 - pkg:composer/vocalstack/sdk@v2.4.3
 - pkg:composer/vocalstack/sdk@v2.4.4
 - pkg:composer/vocalstack/sdk@v2.5.1
+- pkg:composer/vocalstack/sdk@v2.6.0
+- pkg:composer/vocalstack/sdk@v2.7.0
+- pkg:composer/vocalstack/sdk@v2.8.0
