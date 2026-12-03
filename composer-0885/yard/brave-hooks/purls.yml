@@ -67,3 +67,4 @@
 - pkg:composer/yard/brave-hooks@v3.5.5
 - pkg:composer/yard/brave-hooks@v3.5.6
 - pkg:composer/yard/brave-hooks@v3.6.0
+- pkg:composer/yard/brave-hooks@v3.6.1
