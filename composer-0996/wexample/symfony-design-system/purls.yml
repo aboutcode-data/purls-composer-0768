@@ -244,6 +244,10 @@
 - pkg:composer/wexample/symfony-design-system@54.0.0
 - pkg:composer/wexample/symfony-design-system@54.0.1
 - pkg:composer/wexample/symfony-design-system@54.0.10
+- pkg:composer/wexample/symfony-design-system@54.0.11
+- pkg:composer/wexample/symfony-design-system@54.0.12
+- pkg:composer/wexample/symfony-design-system@54.0.13
+- pkg:composer/wexample/symfony-design-system@54.0.14
 - pkg:composer/wexample/symfony-design-system@54.0.2
 - pkg:composer/wexample/symfony-design-system@54.0.3
 - pkg:composer/wexample/symfony-design-system@54.0.4

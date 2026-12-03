@@ -27,6 +27,8 @@
 - pkg:composer/wexample/symfony-payment-ds@4.0.11
 - pkg:composer/wexample/symfony-payment-ds@4.0.12
 - pkg:composer/wexample/symfony-payment-ds@4.0.13
+- pkg:composer/wexample/symfony-payment-ds@4.0.14
+- pkg:composer/wexample/symfony-payment-ds@4.0.15
 - pkg:composer/wexample/symfony-payment-ds@4.0.2
 - pkg:composer/wexample/symfony-payment-ds@4.0.3
 - pkg:composer/wexample/symfony-payment-ds@4.0.4
