@@ -11,3 +11,5 @@
 - pkg:composer/berlioz/event-manager@v3.3.0
 - pkg:composer/berlioz/event-manager@v3.3.1
 - pkg:composer/berlioz/event-manager@v3.3.2
+- pkg:composer/berlioz/event-manager@v3.4.0
+- pkg:composer/berlioz/event-manager@v3.5.0
