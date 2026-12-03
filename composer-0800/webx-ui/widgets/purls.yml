@@ -3,6 +3,7 @@
 - pkg:composer/webx-ui/widgets@v0.101.1
 - pkg:composer/webx-ui/widgets@v0.102.0
 - pkg:composer/webx-ui/widgets@v0.102.1
+- pkg:composer/webx-ui/widgets@v0.103.0
 - pkg:composer/webx-ui/widgets@v0.66.0
 - pkg:composer/webx-ui/widgets@v0.67.0
 - pkg:composer/webx-ui/widgets@v0.68.0
