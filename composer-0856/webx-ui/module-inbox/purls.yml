@@ -3,6 +3,7 @@
 - pkg:composer/webx-ui/module-inbox@v0.101.1
 - pkg:composer/webx-ui/module-inbox@v0.102.0
 - pkg:composer/webx-ui/module-inbox@v0.102.1
+- pkg:composer/webx-ui/module-inbox@v0.103.0
 - pkg:composer/webx-ui/module-inbox@v0.22.0
 - pkg:composer/webx-ui/module-inbox@v0.22.1
 - pkg:composer/webx-ui/module-inbox@v0.23.0

@@ -3,6 +3,7 @@
 - pkg:composer/webx-ui/module-audit@v0.101.1
 - pkg:composer/webx-ui/module-audit@v0.102.0
 - pkg:composer/webx-ui/module-audit@v0.102.1
+- pkg:composer/webx-ui/module-audit@v0.103.0
 - pkg:composer/webx-ui/module-audit@v0.58.0
 - pkg:composer/webx-ui/module-audit@v0.59.0
 - pkg:composer/webx-ui/module-audit@v0.60.0
