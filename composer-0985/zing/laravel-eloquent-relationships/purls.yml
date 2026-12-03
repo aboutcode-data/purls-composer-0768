@@ -17,3 +17,4 @@
 - pkg:composer/zing/laravel-eloquent-relationships@2.3.0
 - pkg:composer/zing/laravel-eloquent-relationships@2.4.0
 - pkg:composer/zing/laravel-eloquent-relationships@2.4.1
+- pkg:composer/zing/laravel-eloquent-relationships@3.0.0
