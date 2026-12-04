@@ -415,6 +415,7 @@
 - pkg:composer/automattic/jetpack-my-jetpack@v6.2.2
 - pkg:composer/automattic/jetpack-my-jetpack@v6.20.0
 - pkg:composer/automattic/jetpack-my-jetpack@v6.20.1
+- pkg:composer/automattic/jetpack-my-jetpack@v6.21.0
 - pkg:composer/automattic/jetpack-my-jetpack@v6.3.0
 - pkg:composer/automattic/jetpack-my-jetpack@v6.4.0
 - pkg:composer/automattic/jetpack-my-jetpack@v6.4.1
