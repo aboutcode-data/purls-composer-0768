@@ -70,6 +70,7 @@
 - pkg:composer/51degrees/fiftyone.devicedetection@4.5.7
 - pkg:composer/51degrees/fiftyone.devicedetection@4.5.8
 - pkg:composer/51degrees/fiftyone.devicedetection@4.5.9
+- pkg:composer/51degrees/fiftyone.devicedetection@4.6.2
 - pkg:composer/51degrees/fiftyone.devicedetection@v4.1.0-beta0003
 - pkg:composer/51degrees/fiftyone.devicedetection@v4.1.0-beta0005
 - pkg:composer/51degrees/fiftyone.devicedetection@v4.1.0-beta0012
