@@ -18,3 +18,4 @@
 - pkg:composer/andersundsehr/phpstan-git-files@11.4.0
 - pkg:composer/andersundsehr/phpstan-git-files@11.5.0
 - pkg:composer/andersundsehr/phpstan-git-files@12.0.0
+- pkg:composer/andersundsehr/phpstan-git-files@12.1.0
