@@ -67,3 +67,4 @@
 - pkg:composer/wp-pay-extensions/memberpress@v4.8.4
 - pkg:composer/wp-pay-extensions/memberpress@v4.8.5
 - pkg:composer/wp-pay-extensions/memberpress@v4.9.0
+- pkg:composer/wp-pay-extensions/memberpress@v5.0.0
