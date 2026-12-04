@@ -12,3 +12,4 @@
 - pkg:composer/alexius-byte/rider-php@1.7
 - pkg:composer/alexius-byte/rider-php@1.8
 - pkg:composer/alexius-byte/rider-php@1.9
+- pkg:composer/alexius-byte/rider-php@2.0.0
