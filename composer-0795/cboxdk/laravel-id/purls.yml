@@ -170,6 +170,10 @@
 - pkg:composer/cboxdk/laravel-id@v2.0.0
 - pkg:composer/cboxdk/laravel-id@v2.1.0
 - pkg:composer/cboxdk/laravel-id@v2.1.1
+- pkg:composer/cboxdk/laravel-id@v2.10.0
+- pkg:composer/cboxdk/laravel-id@v2.10.1
+- pkg:composer/cboxdk/laravel-id@v2.10.2
+- pkg:composer/cboxdk/laravel-id@v2.11.0
 - pkg:composer/cboxdk/laravel-id@v2.2.0
 - pkg:composer/cboxdk/laravel-id@v2.3.0
 - pkg:composer/cboxdk/laravel-id@v2.4.0
@@ -178,3 +182,4 @@
 - pkg:composer/cboxdk/laravel-id@v2.7.0
 - pkg:composer/cboxdk/laravel-id@v2.8.0
 - pkg:composer/cboxdk/laravel-id@v2.9.0
+- pkg:composer/cboxdk/laravel-id@v2.9.1
