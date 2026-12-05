@@ -1,2 +1,3 @@
 - pkg:composer/brainy/laravel-error-notifier@v1.0.0
 - pkg:composer/brainy/laravel-error-notifier@v1.0.2
+- pkg:composer/brainy/laravel-error-notifier@v1.0.3
