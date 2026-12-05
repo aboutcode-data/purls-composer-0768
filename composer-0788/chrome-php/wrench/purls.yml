@@ -1,5 +1,6 @@
 - pkg:composer/chrome-php/wrench@v1.0.0
 - pkg:composer/chrome-php/wrench@v1.1.0
+- pkg:composer/chrome-php/wrench@v1.10.0
 - pkg:composer/chrome-php/wrench@v1.2.0
 - pkg:composer/chrome-php/wrench@v1.3.0
 - pkg:composer/chrome-php/wrench@v1.4.0
@@ -12,3 +13,4 @@
 - pkg:composer/chrome-php/wrench@v1.9.0
 - pkg:composer/chrome-php/wrench@v1.9.1
 - pkg:composer/chrome-php/wrench@v1.9.2
+- pkg:composer/chrome-php/wrench@v1.9.3
