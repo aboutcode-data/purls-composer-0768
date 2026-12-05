@@ -25,3 +25,4 @@
 - pkg:composer/composer/xdebug-handler@3.0.3
 - pkg:composer/composer/xdebug-handler@3.0.4
 - pkg:composer/composer/xdebug-handler@3.0.5
+- pkg:composer/composer/xdebug-handler@3.1.0
