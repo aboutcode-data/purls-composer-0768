@@ -28,6 +28,9 @@
 - pkg:composer/black-rainbow-labs/inillucent@v2.1.4
 - pkg:composer/black-rainbow-labs/inillucent@v2.1.5
 - pkg:composer/black-rainbow-labs/inillucent@v2.10.0
+- pkg:composer/black-rainbow-labs/inillucent@v2.10.1
+- pkg:composer/black-rainbow-labs/inillucent@v2.10.2
+- pkg:composer/black-rainbow-labs/inillucent@v2.10.3
 - pkg:composer/black-rainbow-labs/inillucent@v2.2.0
 - pkg:composer/black-rainbow-labs/inillucent@v2.3.0
 - pkg:composer/black-rainbow-labs/inillucent@v2.3.1
