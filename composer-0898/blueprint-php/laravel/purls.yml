@@ -22,3 +22,4 @@
 - pkg:composer/blueprint-php/laravel@v1.2.7
 - pkg:composer/blueprint-php/laravel@v2.0.0
 - pkg:composer/blueprint-php/laravel@v3.0.0
+- pkg:composer/blueprint-php/laravel@v3.1.0
