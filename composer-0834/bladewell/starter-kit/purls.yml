@@ -19,9 +19,12 @@
 - pkg:composer/bladewell/starter-kit@v2026.10.9
 - pkg:composer/bladewell/starter-kit@v2026.11.0
 - pkg:composer/bladewell/starter-kit@v2026.11.1
+- pkg:composer/bladewell/starter-kit@v2026.11.10
 - pkg:composer/bladewell/starter-kit@v2026.11.2
 - pkg:composer/bladewell/starter-kit@v2026.11.3
 - pkg:composer/bladewell/starter-kit@v2026.11.4
 - pkg:composer/bladewell/starter-kit@v2026.11.5
 - pkg:composer/bladewell/starter-kit@v2026.11.6
 - pkg:composer/bladewell/starter-kit@v2026.11.7
+- pkg:composer/bladewell/starter-kit@v2026.11.8
+- pkg:composer/bladewell/starter-kit@v2026.11.9
