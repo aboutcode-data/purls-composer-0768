@@ -3,6 +3,7 @@
 - pkg:composer/cleatsquad/php-llm-router@v4.1.0
 - pkg:composer/cleatsquad/php-llm-router@v4.1.1
 - pkg:composer/cleatsquad/php-llm-router@v4.1.4
+- pkg:composer/cleatsquad/php-llm-router@v5.0.1
 - pkg:composer/cleatsquad/php-llm-router@v5.0.2
 - pkg:composer/cleatsquad/php-llm-router@v5.1.0
 - pkg:composer/cleatsquad/php-llm-router@v5.2.0
@@ -11,3 +12,4 @@
 - pkg:composer/cleatsquad/php-llm-router@v5.4.0
 - pkg:composer/cleatsquad/php-llm-router@v5.4.1
 - pkg:composer/cleatsquad/php-llm-router@v5.5.0
+- pkg:composer/cleatsquad/php-llm-router@v5.5.1
