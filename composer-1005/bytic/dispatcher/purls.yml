@@ -31,3 +31,5 @@
 - pkg:composer/bytic/dispatcher@1.0.8
 - pkg:composer/bytic/dispatcher@1.0.9
 - pkg:composer/bytic/dispatcher@2.0.0
+- pkg:composer/bytic/dispatcher@2.0.1
+- pkg:composer/bytic/dispatcher@2.0.2
