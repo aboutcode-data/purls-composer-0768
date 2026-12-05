@@ -30,3 +30,4 @@
 - pkg:composer/bnomei/kirby3-redis-cachedriver@5.0.0
 - pkg:composer/bnomei/kirby3-redis-cachedriver@5.0.1
 - pkg:composer/bnomei/kirby3-redis-cachedriver@5.1.0
+- pkg:composer/bnomei/kirby3-redis-cachedriver@6.0.0
