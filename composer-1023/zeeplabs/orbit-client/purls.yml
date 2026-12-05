@@ -22,6 +22,7 @@
 - pkg:composer/zeeplabs/orbit-client@v1.12.0-beta.5
 - pkg:composer/zeeplabs/orbit-client@v1.12.0-beta.6
 - pkg:composer/zeeplabs/orbit-client@v1.12.0-beta.7
+- pkg:composer/zeeplabs/orbit-client@v1.12.0-beta.8
 - pkg:composer/zeeplabs/orbit-client@v1.2.0
 - pkg:composer/zeeplabs/orbit-client@v1.3.0
 - pkg:composer/zeeplabs/orbit-client@v1.4.0
