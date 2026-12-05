@@ -2,3 +2,4 @@
 - pkg:composer/atom-fm/sql@v0.1.1
 - pkg:composer/atom-fm/sql@v0.1.2
 - pkg:composer/atom-fm/sql@v0.2.0
+- pkg:composer/atom-fm/sql@v1.0.0
