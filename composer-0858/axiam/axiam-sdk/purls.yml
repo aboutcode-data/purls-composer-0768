@@ -50,3 +50,5 @@
 - pkg:composer/axiam/axiam-sdk@v1.3.0
 - pkg:composer/axiam/axiam-sdk@v1.3.1
 - pkg:composer/axiam/axiam-sdk@v1.4.0
+- pkg:composer/axiam/axiam-sdk@v1.4.1
+- pkg:composer/axiam/axiam-sdk@v1.4.2
