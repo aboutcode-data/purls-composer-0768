@@ -2,3 +2,4 @@
 - pkg:composer/componenta/http-psr-guzzle@v1.0.1
 - pkg:composer/componenta/http-psr-guzzle@v1.0.2
 - pkg:composer/componenta/http-psr-guzzle@v1.1.0
+- pkg:composer/componenta/http-psr-guzzle@v2.0.0
