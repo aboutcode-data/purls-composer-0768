@@ -51,3 +51,5 @@
 - pkg:composer/cecil/links@4.6.0
 - pkg:composer/cecil/links@4.7.0
 - pkg:composer/cecil/links@5.0.0
+- pkg:composer/cecil/links@5.1.0
+- pkg:composer/cecil/links@5.1.1
