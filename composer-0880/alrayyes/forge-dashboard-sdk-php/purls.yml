@@ -164,6 +164,15 @@
 - pkg:composer/alrayyes/forge-dashboard-sdk-php@v2.0.7
 - pkg:composer/alrayyes/forge-dashboard-sdk-php@v2.0.8
 - pkg:composer/alrayyes/forge-dashboard-sdk-php@v2.0.9
+- pkg:composer/alrayyes/forge-dashboard-sdk-php@v20.0.0
+- pkg:composer/alrayyes/forge-dashboard-sdk-php@v20.0.1
+- pkg:composer/alrayyes/forge-dashboard-sdk-php@v20.0.2
+- pkg:composer/alrayyes/forge-dashboard-sdk-php@v21.0.0
+- pkg:composer/alrayyes/forge-dashboard-sdk-php@v21.0.1
+- pkg:composer/alrayyes/forge-dashboard-sdk-php@v21.0.2
+- pkg:composer/alrayyes/forge-dashboard-sdk-php@v22.0.0
+- pkg:composer/alrayyes/forge-dashboard-sdk-php@v22.0.1
+- pkg:composer/alrayyes/forge-dashboard-sdk-php@v22.0.2
 - pkg:composer/alrayyes/forge-dashboard-sdk-php@v3.0.0
 - pkg:composer/alrayyes/forge-dashboard-sdk-php@v3.0.1
 - pkg:composer/alrayyes/forge-dashboard-sdk-php@v3.0.10
