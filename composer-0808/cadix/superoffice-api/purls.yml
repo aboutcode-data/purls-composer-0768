@@ -40,6 +40,8 @@
 - pkg:composer/cadix/superoffice-api@v0.5.0-beta-24
 - pkg:composer/cadix/superoffice-api@v0.5.0-beta-25
 - pkg:composer/cadix/superoffice-api@v0.5.0-beta-26
+- pkg:composer/cadix/superoffice-api@v0.5.0-beta-27
+- pkg:composer/cadix/superoffice-api@v0.5.0-beta-28
 - pkg:composer/cadix/superoffice-api@v0.5.0-beta-3
 - pkg:composer/cadix/superoffice-api@v0.5.0-beta-4
 - pkg:composer/cadix/superoffice-api@v0.5.0-beta-5
