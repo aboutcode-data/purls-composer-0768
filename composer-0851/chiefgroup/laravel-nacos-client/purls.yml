@@ -8,3 +8,4 @@
 - pkg:composer/chiefgroup/laravel-nacos-client@1.0.8
 - pkg:composer/chiefgroup/laravel-nacos-client@1.0.9
 - pkg:composer/chiefgroup/laravel-nacos-client@2.0.0
+- pkg:composer/chiefgroup/laravel-nacos-client@2.0.1
