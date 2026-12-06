@@ -21,6 +21,8 @@
 - pkg:composer/ceibacore/ceiba-cms@v3.19.0
 - pkg:composer/ceibacore/ceiba-cms@v3.19.1
 - pkg:composer/ceibacore/ceiba-cms@v3.2.0
+- pkg:composer/ceibacore/ceiba-cms@v3.20.0
+- pkg:composer/ceibacore/ceiba-cms@v3.21.0
 - pkg:composer/ceibacore/ceiba-cms@v3.3.0
 - pkg:composer/ceibacore/ceiba-cms@v3.4.0
 - pkg:composer/ceibacore/ceiba-cms@v3.4.1
