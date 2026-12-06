@@ -71,6 +71,12 @@
 - pkg:composer/dashed/dashed-livechat@v4.4.5
 - pkg:composer/dashed/dashed-livechat@v4.4.6
 - pkg:composer/dashed/dashed-livechat@v4.40.0
+- pkg:composer/dashed/dashed-livechat@v4.41.0
+- pkg:composer/dashed/dashed-livechat@v4.41.1
+- pkg:composer/dashed/dashed-livechat@v4.42.0
+- pkg:composer/dashed/dashed-livechat@v4.43.0
+- pkg:composer/dashed/dashed-livechat@v4.43.1
+- pkg:composer/dashed/dashed-livechat@v4.44.0
 - pkg:composer/dashed/dashed-livechat@v4.5.0
 - pkg:composer/dashed/dashed-livechat@v4.5.1
 - pkg:composer/dashed/dashed-livechat@v4.5.2
