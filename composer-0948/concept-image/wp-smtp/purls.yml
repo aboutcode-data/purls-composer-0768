@@ -2,3 +2,4 @@
 - pkg:composer/concept-image/wp-smtp@1.0.1
 - pkg:composer/concept-image/wp-smtp@2.0.0
 - pkg:composer/concept-image/wp-smtp@2.0.1
+- pkg:composer/concept-image/wp-smtp@3.0.0
