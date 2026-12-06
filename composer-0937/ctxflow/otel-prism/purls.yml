@@ -6,4 +6,5 @@
 - pkg:composer/ctxflow/otel-prism@v0.3.1
 - pkg:composer/ctxflow/otel-prism@v0.3.1-alpha.6
 - pkg:composer/ctxflow/otel-prism@v0.3.1-alpha.7
+- pkg:composer/ctxflow/otel-prism@v0.3.2-alpha.10
 - pkg:composer/ctxflow/otel-prism@v0.3.2-alpha.9
