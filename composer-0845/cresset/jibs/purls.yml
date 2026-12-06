@@ -1,5 +1,9 @@
+- pkg:composer/cresset/jibs@v0.11.0
+- pkg:composer/cresset/jibs@v0.11.1
+- pkg:composer/cresset/jibs@v0.12.0
 - pkg:composer/cresset/jibs@v0.2.1
 - pkg:composer/cresset/jibs@v0.3.0
 - pkg:composer/cresset/jibs@v0.4.0
 - pkg:composer/cresset/jibs@v0.5.0
 - pkg:composer/cresset/jibs@v0.6.0
+- pkg:composer/cresset/jibs@v0.9.1
