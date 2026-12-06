@@ -13,3 +13,4 @@
 - pkg:composer/daanra/laravel-lets-encrypt@v0.5.5
 - pkg:composer/daanra/laravel-lets-encrypt@v0.5.6
 - pkg:composer/daanra/laravel-lets-encrypt@v0.5.7
+- pkg:composer/daanra/laravel-lets-encrypt@v0.6.0
