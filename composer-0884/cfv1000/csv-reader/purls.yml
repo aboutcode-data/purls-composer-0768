@@ -9,3 +9,6 @@
 - pkg:composer/cfv1000/csv-reader@2.0.2
 - pkg:composer/cfv1000/csv-reader@2.0.3
 - pkg:composer/cfv1000/csv-reader@2.0.4
+- pkg:composer/cfv1000/csv-reader@2.0.5
+- pkg:composer/cfv1000/csv-reader@2.1.0
+- pkg:composer/cfv1000/csv-reader@2.1.1
