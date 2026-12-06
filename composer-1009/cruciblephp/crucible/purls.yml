@@ -11,3 +11,14 @@
 - pkg:composer/cruciblephp/crucible@v1.1.8
 - pkg:composer/cruciblephp/crucible@v1.2.0
 - pkg:composer/cruciblephp/crucible@v1.3.0
+- pkg:composer/cruciblephp/crucible@v1.3.2
+- pkg:composer/cruciblephp/crucible@v1.4.0
+- pkg:composer/cruciblephp/crucible@v1.4.1
+- pkg:composer/cruciblephp/crucible@v1.4.2
+- pkg:composer/cruciblephp/crucible@v1.4.3
+- pkg:composer/cruciblephp/crucible@v1.4.4
+- pkg:composer/cruciblephp/crucible@v1.4.5
+- pkg:composer/cruciblephp/crucible@v1.4.6
+- pkg:composer/cruciblephp/crucible@v1.5.0
+- pkg:composer/cruciblephp/crucible@v1.5.1
+- pkg:composer/cruciblephp/crucible@v2.0.0-beta.1
