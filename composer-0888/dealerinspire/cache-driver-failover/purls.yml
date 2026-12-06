@@ -1,2 +1,3 @@
 - pkg:composer/dealerinspire/cache-driver-failover@1.0.0
 - pkg:composer/dealerinspire/cache-driver-failover@2.0.0
+- pkg:composer/dealerinspire/cache-driver-failover@3.0.0
