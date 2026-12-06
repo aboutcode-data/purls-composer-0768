@@ -5,3 +5,5 @@
 - pkg:composer/danilovl/symfony-console-input-validation@v0.1.4
 - pkg:composer/danilovl/symfony-console-input-validation@v0.1.5
 - pkg:composer/danilovl/symfony-console-input-validation@v1.0.0
+- pkg:composer/danilovl/symfony-console-input-validation@v1.0.1
+- pkg:composer/danilovl/symfony-console-input-validation@v1.0.2
