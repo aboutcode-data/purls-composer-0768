@@ -485,3 +485,4 @@
 - pkg:composer/contao/calendar-bundle@6.0.4
 - pkg:composer/contao/calendar-bundle@6.0.5
 - pkg:composer/contao/calendar-bundle@6.0.6
+- pkg:composer/contao/calendar-bundle@6.0.7
