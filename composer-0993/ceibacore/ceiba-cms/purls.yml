@@ -15,6 +15,11 @@
 - pkg:composer/ceibacore/ceiba-cms@v3.15.1
 - pkg:composer/ceibacore/ceiba-cms@v3.16.0
 - pkg:composer/ceibacore/ceiba-cms@v3.16.1
+- pkg:composer/ceibacore/ceiba-cms@v3.16.2
+- pkg:composer/ceibacore/ceiba-cms@v3.17.0
+- pkg:composer/ceibacore/ceiba-cms@v3.18.0
+- pkg:composer/ceibacore/ceiba-cms@v3.19.0
+- pkg:composer/ceibacore/ceiba-cms@v3.19.1
 - pkg:composer/ceibacore/ceiba-cms@v3.2.0
 - pkg:composer/ceibacore/ceiba-cms@v3.3.0
 - pkg:composer/ceibacore/ceiba-cms@v3.4.0
