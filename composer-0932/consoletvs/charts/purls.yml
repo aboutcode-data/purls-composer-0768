@@ -1,5 +1,9 @@
+- pkg:composer/consoletvs/charts@6.10.0
+- pkg:composer/consoletvs/charts@6.11.0
 - pkg:composer/consoletvs/charts@6.5.6
 - pkg:composer/consoletvs/charts@6.6.0
 - pkg:composer/consoletvs/charts@6.7.0
 - pkg:composer/consoletvs/charts@6.8.0
 - pkg:composer/consoletvs/charts@6.9.0
+- pkg:composer/consoletvs/charts@6.9.1
+- pkg:composer/consoletvs/charts@8.0.0
