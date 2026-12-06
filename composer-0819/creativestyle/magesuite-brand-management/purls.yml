@@ -13,6 +13,7 @@
 - pkg:composer/creativestyle/magesuite-brand-management@v1.1.9
 - pkg:composer/creativestyle/magesuite-brand-management@v1.10.0
 - pkg:composer/creativestyle/magesuite-brand-management@v1.10.1
+- pkg:composer/creativestyle/magesuite-brand-management@v1.10.10
 - pkg:composer/creativestyle/magesuite-brand-management@v1.10.2
 - pkg:composer/creativestyle/magesuite-brand-management@v1.10.3
 - pkg:composer/creativestyle/magesuite-brand-management@v1.10.4
@@ -21,6 +22,7 @@
 - pkg:composer/creativestyle/magesuite-brand-management@v1.10.7
 - pkg:composer/creativestyle/magesuite-brand-management@v1.10.8
 - pkg:composer/creativestyle/magesuite-brand-management@v1.10.9
+- pkg:composer/creativestyle/magesuite-brand-management@v1.11.0
 - pkg:composer/creativestyle/magesuite-brand-management@v1.2.0
 - pkg:composer/creativestyle/magesuite-brand-management@v1.2.1
 - pkg:composer/creativestyle/magesuite-brand-management@v1.2.10
@@ -132,3 +134,5 @@
 - pkg:composer/creativestyle/magesuite-brand-management@v2.0.7
 - pkg:composer/creativestyle/magesuite-brand-management@v2.0.9
 - pkg:composer/creativestyle/magesuite-brand-management@v2.1.0
+- pkg:composer/creativestyle/magesuite-brand-management@v2.1.1
+- pkg:composer/creativestyle/magesuite-brand-management@v2.1.2
