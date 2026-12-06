@@ -10,3 +10,4 @@
 - pkg:composer/craftcms/laravel-dependency-aware-cache@1.2.2
 - pkg:composer/craftcms/laravel-dependency-aware-cache@1.2.3
 - pkg:composer/craftcms/laravel-dependency-aware-cache@1.2.4
+- pkg:composer/craftcms/laravel-dependency-aware-cache@1.3.0
