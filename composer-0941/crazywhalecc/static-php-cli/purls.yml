@@ -62,3 +62,4 @@
 - pkg:composer/crazywhalecc/static-php-cli@2.8.3
 - pkg:composer/crazywhalecc/static-php-cli@2.8.4
 - pkg:composer/crazywhalecc/static-php-cli@2.8.5
+- pkg:composer/crazywhalecc/static-php-cli@3.0.0
