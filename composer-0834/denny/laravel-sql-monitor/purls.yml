@@ -9,3 +9,5 @@
 - pkg:composer/denny/laravel-sql-monitor@v1.5.1
 - pkg:composer/denny/laravel-sql-monitor@v1.5.2
 - pkg:composer/denny/laravel-sql-monitor@v1.5.3
+- pkg:composer/denny/laravel-sql-monitor@v1.5.4
+- pkg:composer/denny/laravel-sql-monitor@v1.5.5
