@@ -10,6 +10,7 @@
 - pkg:composer/deminy/counit@0.3.3
 - pkg:composer/deminy/counit@0.3.4
 - pkg:composer/deminy/counit@0.3.5
+- pkg:composer/deminy/counit@0.3.6
 - pkg:composer/deminy/counit@1.0.0
 - pkg:composer/deminy/counit@1.0.1
 - pkg:composer/deminy/counit@1.0.2
@@ -20,3 +21,4 @@
 - pkg:composer/deminy/counit@1.1.4
 - pkg:composer/deminy/counit@1.1.5
 - pkg:composer/deminy/counit@1.1.6
+- pkg:composer/deminy/counit@1.1.7
