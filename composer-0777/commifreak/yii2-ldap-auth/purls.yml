@@ -50,6 +50,7 @@
 - pkg:composer/commifreak/yii2-ldap-auth@v1.4.2
 - pkg:composer/commifreak/yii2-ldap-auth@v1.5.0
 - pkg:composer/commifreak/yii2-ldap-auth@v1.5.1
+- pkg:composer/commifreak/yii2-ldap-auth@v1.5.10
 - pkg:composer/commifreak/yii2-ldap-auth@v1.5.2
 - pkg:composer/commifreak/yii2-ldap-auth@v1.5.3
 - pkg:composer/commifreak/yii2-ldap-auth@v1.5.4
