@@ -44,3 +44,4 @@
 - pkg:composer/digipolisgent/robo-digipolis-deploy@3.0.0-alpha2
 - pkg:composer/digipolisgent/robo-digipolis-deploy@3.0.0-alpha3
 - pkg:composer/digipolisgent/robo-digipolis-deploy@3.0.1
+- pkg:composer/digipolisgent/robo-digipolis-deploy@4.0.0
