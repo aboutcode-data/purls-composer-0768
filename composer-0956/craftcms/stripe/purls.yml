@@ -18,3 +18,4 @@
 - pkg:composer/craftcms/stripe@1.7.3
 - pkg:composer/craftcms/stripe@1.8.0
 - pkg:composer/craftcms/stripe@1.8.1
+- pkg:composer/craftcms/stripe@2.0.0
