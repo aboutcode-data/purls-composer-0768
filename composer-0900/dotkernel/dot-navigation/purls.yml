@@ -19,6 +19,7 @@
 - pkg:composer/dotkernel/dot-navigation@4.0.3
 - pkg:composer/dotkernel/dot-navigation@4.1.0
 - pkg:composer/dotkernel/dot-navigation@4.2.0
+- pkg:composer/dotkernel/dot-navigation@5.0.0
 - pkg:composer/dotkernel/dot-navigation@v1.0.0
 - pkg:composer/dotkernel/dot-navigation@v2.0.0
 - pkg:composer/dotkernel/dot-navigation@v3.0.0

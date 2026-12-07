@@ -11,3 +11,5 @@
 - pkg:composer/dotkernel/dot-response-header@3.4.1
 - pkg:composer/dotkernel/dot-response-header@3.5.0
 - pkg:composer/dotkernel/dot-response-header@3.6.0
+- pkg:composer/dotkernel/dot-response-header@3.7.0
+- pkg:composer/dotkernel/dot-response-header@4.0.0
