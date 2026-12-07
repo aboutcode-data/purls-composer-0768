@@ -22,3 +22,4 @@
 - pkg:composer/cruciblephp/crucible@v1.5.0
 - pkg:composer/cruciblephp/crucible@v1.5.1
 - pkg:composer/cruciblephp/crucible@v2.0.0-beta.1
+- pkg:composer/cruciblephp/crucible@v2.0.0-beta.2
