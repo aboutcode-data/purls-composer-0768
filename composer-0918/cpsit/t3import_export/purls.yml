@@ -42,3 +42,7 @@
 - pkg:composer/cpsit/t3import_export@4.0.1
 - pkg:composer/cpsit/t3import_export@4.1.0
 - pkg:composer/cpsit/t3import_export@4.2.0
+- pkg:composer/cpsit/t3import_export@4.3.0
+- pkg:composer/cpsit/t3import_export@4.4.0
+- pkg:composer/cpsit/t3import_export@4.5.0
+- pkg:composer/cpsit/t3import_export@4.6.0
