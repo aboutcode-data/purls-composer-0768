@@ -4,3 +4,4 @@
 - pkg:composer/drupal/varbase_api_base@1.0.0-beta1
 - pkg:composer/drupal/varbase_api_base@1.0.0-rc1
 - pkg:composer/drupal/varbase_api_base@1.0.0-rc2
+- pkg:composer/drupal/varbase_api_base@1.0.1
