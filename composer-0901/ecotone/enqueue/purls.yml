@@ -505,6 +505,9 @@
 - pkg:composer/ecotone/enqueue@1.98.4
 - pkg:composer/ecotone/enqueue@1.99.0
 - pkg:composer/ecotone/enqueue@2.0.0-beta.1
+- pkg:composer/ecotone/enqueue@2.0.0-beta.10
+- pkg:composer/ecotone/enqueue@2.0.0-beta.11
+- pkg:composer/ecotone/enqueue@2.0.0-beta.13
 - pkg:composer/ecotone/enqueue@2.0.0-beta.2
 - pkg:composer/ecotone/enqueue@2.0.0-beta.3
 - pkg:composer/ecotone/enqueue@2.0.0-beta.4
