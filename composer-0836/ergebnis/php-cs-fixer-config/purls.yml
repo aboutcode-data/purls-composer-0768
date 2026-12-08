@@ -171,6 +171,10 @@
 - pkg:composer/ergebnis/php-cs-fixer-config@6.64.3
 - pkg:composer/ergebnis/php-cs-fixer-config@6.65.0
 - pkg:composer/ergebnis/php-cs-fixer-config@6.66.0
+- pkg:composer/ergebnis/php-cs-fixer-config@6.67.0
+- pkg:composer/ergebnis/php-cs-fixer-config@6.68.0
+- pkg:composer/ergebnis/php-cs-fixer-config@6.69.0
+- pkg:composer/ergebnis/php-cs-fixer-config@6.69.1
 - pkg:composer/ergebnis/php-cs-fixer-config@6.7.0
 - pkg:composer/ergebnis/php-cs-fixer-config@6.8.0
 - pkg:composer/ergebnis/php-cs-fixer-config@6.8.1
