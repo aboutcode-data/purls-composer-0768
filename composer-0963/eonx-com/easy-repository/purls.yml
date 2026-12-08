@@ -403,9 +403,12 @@
 - pkg:composer/eonx-com/easy-repository@6.26.1
 - pkg:composer/eonx-com/easy-repository@6.27.0
 - pkg:composer/eonx-com/easy-repository@6.28.0
+- pkg:composer/eonx-com/easy-repository@6.28.1
+- pkg:composer/eonx-com/easy-repository@6.29.0
 - pkg:composer/eonx-com/easy-repository@6.3.0
 - pkg:composer/eonx-com/easy-repository@6.3.1
 - pkg:composer/eonx-com/easy-repository@6.3.2
+- pkg:composer/eonx-com/easy-repository@6.30.0
 - pkg:composer/eonx-com/easy-repository@6.4.0
 - pkg:composer/eonx-com/easy-repository@6.4.1
 - pkg:composer/eonx-com/easy-repository@6.4.2
@@ -417,6 +420,7 @@
 - pkg:composer/eonx-com/easy-repository@6.7.0
 - pkg:composer/eonx-com/easy-repository@6.8.0
 - pkg:composer/eonx-com/easy-repository@6.9.0
+- pkg:composer/eonx-com/easy-repository@7.0.0
 - pkg:composer/eonx-com/easy-repository@7.0.0-alpha.1
 - pkg:composer/eonx-com/easy-repository@7.0.0-alpha.2
 - pkg:composer/eonx-com/easy-repository@v0.10.10
