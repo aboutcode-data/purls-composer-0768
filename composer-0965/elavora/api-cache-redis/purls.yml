@@ -5,4 +5,7 @@
 - pkg:composer/elavora/api-cache-redis@3.0.0
 - pkg:composer/elavora/api-cache-redis@3.0.1
 - pkg:composer/elavora/api-cache-redis@3.0.2
+- pkg:composer/elavora/api-cache-redis@3.0.3
+- pkg:composer/elavora/api-cache-redis@3.0.4
+- pkg:composer/elavora/api-cache-redis@3.0.5-beta.1
 - pkg:composer/elavora/api-cache-redis@v0.1.1

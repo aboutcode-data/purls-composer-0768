@@ -5,5 +5,10 @@
 - pkg:composer/elavora/api-datatype-uuid@3.0.0
 - pkg:composer/elavora/api-datatype-uuid@3.1.0
 - pkg:composer/elavora/api-datatype-uuid@3.1.1
+- pkg:composer/elavora/api-datatype-uuid@3.1.2
+- pkg:composer/elavora/api-datatype-uuid@3.1.3
+- pkg:composer/elavora/api-datatype-uuid@3.1.4
+- pkg:composer/elavora/api-datatype-uuid@3.1.5
+- pkg:composer/elavora/api-datatype-uuid@3.1.6
 - pkg:composer/elavora/api-datatype-uuid@v0.1.1
 - pkg:composer/elavora/api-datatype-uuid@v0.2.0
