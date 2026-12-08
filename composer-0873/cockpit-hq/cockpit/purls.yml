@@ -60,3 +60,4 @@
 - pkg:composer/cockpit-hq/cockpit@2.9.2
 - pkg:composer/cockpit-hq/cockpit@2.9.3
 - pkg:composer/cockpit-hq/cockpit@2.9.4
+- pkg:composer/cockpit-hq/cockpit@v2.14.2
