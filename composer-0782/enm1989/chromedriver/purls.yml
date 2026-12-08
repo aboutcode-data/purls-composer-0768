@@ -37,6 +37,7 @@
 - pkg:composer/enm1989/chromedriver@2.44
 - pkg:composer/enm1989/chromedriver@2.45
 - pkg:composer/enm1989/chromedriver@2.46
+- pkg:composer/enm1989/chromedriver@200.0.0
 - pkg:composer/enm1989/chromedriver@73.0
 - pkg:composer/enm1989/chromedriver@74.0
 - pkg:composer/enm1989/chromedriver@75.0
