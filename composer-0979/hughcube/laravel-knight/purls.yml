@@ -459,6 +459,8 @@
 - pkg:composer/hughcube/laravel-knight@v6.0.184
 - pkg:composer/hughcube/laravel-knight@v6.0.185
 - pkg:composer/hughcube/laravel-knight@v6.0.186
+- pkg:composer/hughcube/laravel-knight@v6.0.187
+- pkg:composer/hughcube/laravel-knight@v6.0.188
 - pkg:composer/hughcube/laravel-knight@v6.0.19
 - pkg:composer/hughcube/laravel-knight@v6.0.2
 - pkg:composer/hughcube/laravel-knight@v6.0.20
