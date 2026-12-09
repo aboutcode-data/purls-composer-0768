@@ -50,6 +50,8 @@
 - pkg:composer/evolution-cms/evolution@3.3.0
 - pkg:composer/evolution-cms/evolution@3.5.0
 - pkg:composer/evolution-cms/evolution@3.5.1
+- pkg:composer/evolution-cms/evolution@3.5.10
+- pkg:composer/evolution-cms/evolution@3.5.12
 - pkg:composer/evolution-cms/evolution@3.5.2
 - pkg:composer/evolution-cms/evolution@3.5.3
 - pkg:composer/evolution-cms/evolution@3.5.4
