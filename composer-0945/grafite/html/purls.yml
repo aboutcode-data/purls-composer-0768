@@ -60,6 +60,9 @@
 - pkg:composer/grafite/html@v1.24.1
 - pkg:composer/grafite/html@v1.25.0
 - pkg:composer/grafite/html@v1.25.1
+- pkg:composer/grafite/html@v1.26.0
+- pkg:composer/grafite/html@v1.26.1
+- pkg:composer/grafite/html@v1.26.2
 - pkg:composer/grafite/html@v1.3.0
 - pkg:composer/grafite/html@v1.3.1
 - pkg:composer/grafite/html@v1.4.0
@@ -72,3 +75,4 @@
 - pkg:composer/grafite/html@v1.8.1
 - pkg:composer/grafite/html@v1.9.0
 - pkg:composer/grafite/html@v1.9.1
+- pkg:composer/grafite/html@v2.0.0
