@@ -22,3 +22,4 @@
 - pkg:composer/horde/prefs@v3.0.0alpha6
 - pkg:composer/horde/prefs@v3.0.0beta1
 - pkg:composer/horde/prefs@v3.0.1
+- pkg:composer/horde/prefs@v3.0.2

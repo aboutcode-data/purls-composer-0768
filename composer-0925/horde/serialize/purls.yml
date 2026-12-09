@@ -7,3 +7,4 @@
 - pkg:composer/horde/serialize@v3.0.0alpha4
 - pkg:composer/horde/serialize@v3.0.0beta1
 - pkg:composer/horde/serialize@v3.0.0beta2
+- pkg:composer/horde/serialize@v3.0.1
