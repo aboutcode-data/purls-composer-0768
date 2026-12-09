@@ -53,6 +53,7 @@
 - pkg:composer/didit-protocol/sdk-php@v2.51.0
 - pkg:composer/didit-protocol/sdk-php@v2.52.0
 - pkg:composer/didit-protocol/sdk-php@v2.53.0
+- pkg:composer/didit-protocol/sdk-php@v2.54.0
 - pkg:composer/didit-protocol/sdk-php@v2.6.0
 - pkg:composer/didit-protocol/sdk-php@v2.7.0
 - pkg:composer/didit-protocol/sdk-php@v2.8.0
