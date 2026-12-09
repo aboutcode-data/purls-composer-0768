@@ -55,3 +55,4 @@
 - pkg:composer/innoboxrr/laravel-auth@6.0.2
 - pkg:composer/innoboxrr/laravel-auth@6.0.3
 - pkg:composer/innoboxrr/laravel-auth@6.1.0
+- pkg:composer/innoboxrr/laravel-auth@6.1.1
