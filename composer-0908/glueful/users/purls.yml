@@ -16,3 +16,5 @@
 - pkg:composer/glueful/users@v2.5.4
 - pkg:composer/glueful/users@v2.5.5
 - pkg:composer/glueful/users@v2.5.6
+- pkg:composer/glueful/users@v2.6.0
+- pkg:composer/glueful/users@v2.7.0
