@@ -141,6 +141,8 @@
 - pkg:composer/getpop/media@20.0.0
 - pkg:composer/getpop/media@20.0.1
 - pkg:composer/getpop/media@20.0.2
+- pkg:composer/getpop/media@21.0.0
+- pkg:composer/getpop/media@21.1.0
 - pkg:composer/getpop/media@3.0.0
 - pkg:composer/getpop/media@4.0.0
 - pkg:composer/getpop/media@4.0.1
