@@ -1,3 +1,4 @@
+- pkg:composer/formatz/contao-recaptcha-bundle@2.0
 - pkg:composer/formatz/contao-recaptcha-bundle@v1.0
 - pkg:composer/formatz/contao-recaptcha-bundle@v1.1
 - pkg:composer/formatz/contao-recaptcha-bundle@v1.2
