@@ -290,6 +290,8 @@
 - pkg:composer/giggsey/libphonenumber-for-php@9.0.41
 - pkg:composer/giggsey/libphonenumber-for-php@9.0.42
 - pkg:composer/giggsey/libphonenumber-for-php@9.0.43
+- pkg:composer/giggsey/libphonenumber-for-php@9.0.44
+- pkg:composer/giggsey/libphonenumber-for-php@9.0.45
 - pkg:composer/giggsey/libphonenumber-for-php@9.0.5
 - pkg:composer/giggsey/libphonenumber-for-php@9.0.6
 - pkg:composer/giggsey/libphonenumber-for-php@9.0.7

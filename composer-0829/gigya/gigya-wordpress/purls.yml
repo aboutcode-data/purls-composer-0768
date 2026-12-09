@@ -8,3 +8,4 @@
 - pkg:composer/gigya/gigya-wordpress@6.3.0
 - pkg:composer/gigya/gigya-wordpress@6.4.0
 - pkg:composer/gigya/gigya-wordpress@6.5.0
+- pkg:composer/gigya/gigya-wordpress@6.5.2
