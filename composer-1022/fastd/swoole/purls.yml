@@ -40,3 +40,4 @@
 - pkg:composer/fastd/swoole@v8.2.0
 - pkg:composer/fastd/swoole@v8.2.1
 - pkg:composer/fastd/swoole@v8.3.0
+- pkg:composer/fastd/swoole@v8.3.1
