@@ -335,6 +335,9 @@
 - pkg:composer/illuminate/console@v12.70.2
 - pkg:composer/illuminate/console@v12.72.0
 - pkg:composer/illuminate/console@v12.73.0
+- pkg:composer/illuminate/console@v12.74.0
+- pkg:composer/illuminate/console@v12.75.0
+- pkg:composer/illuminate/console@v12.76.0
 - pkg:composer/illuminate/console@v12.8.0
 - pkg:composer/illuminate/console@v12.8.1
 - pkg:composer/illuminate/console@v12.9.0
@@ -385,6 +388,9 @@
 - pkg:composer/illuminate/console@v13.41.0
 - pkg:composer/illuminate/console@v13.42.0
 - pkg:composer/illuminate/console@v13.43.0
+- pkg:composer/illuminate/console@v13.44.1
+- pkg:composer/illuminate/console@v13.45.0
+- pkg:composer/illuminate/console@v13.46.0
 - pkg:composer/illuminate/console@v13.5.0
 - pkg:composer/illuminate/console@v13.6.0
 - pkg:composer/illuminate/console@v13.7.0

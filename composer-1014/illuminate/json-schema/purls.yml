@@ -71,6 +71,9 @@
 - pkg:composer/illuminate/json-schema@v12.70.2
 - pkg:composer/illuminate/json-schema@v12.72.0
 - pkg:composer/illuminate/json-schema@v12.73.0
+- pkg:composer/illuminate/json-schema@v12.74.0
+- pkg:composer/illuminate/json-schema@v12.75.0
+- pkg:composer/illuminate/json-schema@v12.76.0
 - pkg:composer/illuminate/json-schema@v13.0.0
 - pkg:composer/illuminate/json-schema@v13.1.0
 - pkg:composer/illuminate/json-schema@v13.1.1
@@ -115,6 +118,9 @@
 - pkg:composer/illuminate/json-schema@v13.40.0
 - pkg:composer/illuminate/json-schema@v13.42.0
 - pkg:composer/illuminate/json-schema@v13.43.0
+- pkg:composer/illuminate/json-schema@v13.44.1
+- pkg:composer/illuminate/json-schema@v13.45.0
+- pkg:composer/illuminate/json-schema@v13.46.0
 - pkg:composer/illuminate/json-schema@v13.5.0
 - pkg:composer/illuminate/json-schema@v13.6.0
 - pkg:composer/illuminate/json-schema@v13.7.0
