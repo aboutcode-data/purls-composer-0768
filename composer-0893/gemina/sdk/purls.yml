@@ -12,8 +12,14 @@
 - pkg:composer/gemina/sdk@v0.15.0
 - pkg:composer/gemina/sdk@v0.16.0
 - pkg:composer/gemina/sdk@v0.16.1
+- pkg:composer/gemina/sdk@v0.17.0
+- pkg:composer/gemina/sdk@v0.17.1
+- pkg:composer/gemina/sdk@v0.17.2
+- pkg:composer/gemina/sdk@v0.18.0
+- pkg:composer/gemina/sdk@v0.19.0
 - pkg:composer/gemina/sdk@v0.2.0
 - pkg:composer/gemina/sdk@v0.2.1
+- pkg:composer/gemina/sdk@v0.20.0
 - pkg:composer/gemina/sdk@v0.3.0
 - pkg:composer/gemina/sdk@v0.3.1
 - pkg:composer/gemina/sdk@v0.3.2
