@@ -424,6 +424,7 @@
 - pkg:composer/eonx-com/easy-lock@7.0.0
 - pkg:composer/eonx-com/easy-lock@7.0.0-alpha.1
 - pkg:composer/eonx-com/easy-lock@7.0.0-alpha.2
+- pkg:composer/eonx-com/easy-lock@7.1.0
 - pkg:composer/eonx-com/easy-lock@v2.4.19
 - pkg:composer/eonx-com/easy-lock@v2.4.20
 - pkg:composer/eonx-com/easy-lock@v2.4.21

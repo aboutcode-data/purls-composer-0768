@@ -423,6 +423,7 @@
 - pkg:composer/eonx-com/easy-repository@7.0.0
 - pkg:composer/eonx-com/easy-repository@7.0.0-alpha.1
 - pkg:composer/eonx-com/easy-repository@7.0.0-alpha.2
+- pkg:composer/eonx-com/easy-repository@7.1.0
 - pkg:composer/eonx-com/easy-repository@v0.10.10
 - pkg:composer/eonx-com/easy-repository@v0.10.11
 - pkg:composer/eonx-com/easy-repository@v0.10.7
