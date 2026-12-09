@@ -1,9 +1,12 @@
 - pkg:composer/flarum-lang/chinese-traditional@1.28.6
 - pkg:composer/flarum-lang/chinese-traditional@1.28.7
+- pkg:composer/flarum-lang/chinese-traditional@1.28.8
 - pkg:composer/flarum-lang/chinese-traditional@2.0.10
 - pkg:composer/flarum-lang/chinese-traditional@2.0.11
 - pkg:composer/flarum-lang/chinese-traditional@2.0.12
 - pkg:composer/flarum-lang/chinese-traditional@2.0.13
+- pkg:composer/flarum-lang/chinese-traditional@2.0.14
+- pkg:composer/flarum-lang/chinese-traditional@2.0.15
 - pkg:composer/flarum-lang/chinese-traditional@2.0.7
 - pkg:composer/flarum-lang/chinese-traditional@2.0.8
 - pkg:composer/flarum-lang/chinese-traditional@2.0.9
