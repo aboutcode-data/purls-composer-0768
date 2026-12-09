@@ -206,6 +206,10 @@
 - pkg:composer/helsingborg-stad/api-event-manager-integration@3.1.0
 - pkg:composer/helsingborg-stad/api-event-manager-integration@3.1.10
 - pkg:composer/helsingborg-stad/api-event-manager-integration@3.1.12
+- pkg:composer/helsingborg-stad/api-event-manager-integration@3.1.14
+- pkg:composer/helsingborg-stad/api-event-manager-integration@3.1.18
+- pkg:composer/helsingborg-stad/api-event-manager-integration@3.1.20
+- pkg:composer/helsingborg-stad/api-event-manager-integration@3.1.22
 - pkg:composer/helsingborg-stad/api-event-manager-integration@3.1.4
 - pkg:composer/helsingborg-stad/api-event-manager-integration@3.1.6
 - pkg:composer/helsingborg-stad/api-event-manager-integration@3.1.8

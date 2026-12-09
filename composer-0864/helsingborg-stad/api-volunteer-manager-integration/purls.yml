@@ -51,3 +51,5 @@
 - pkg:composer/helsingborg-stad/api-volunteer-manager-integration@5.1.9
 - pkg:composer/helsingborg-stad/api-volunteer-manager-integration@5.2.0
 - pkg:composer/helsingborg-stad/api-volunteer-manager-integration@5.2.2
+- pkg:composer/helsingborg-stad/api-volunteer-manager-integration@5.2.4
+- pkg:composer/helsingborg-stad/api-volunteer-manager-integration@5.2.9
