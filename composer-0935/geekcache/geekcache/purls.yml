@@ -16,3 +16,5 @@
 - pkg:composer/geekcache/geekcache@v3.1.0
 - pkg:composer/geekcache/geekcache@v3.1.1
 - pkg:composer/geekcache/geekcache@v3.1.2
+- pkg:composer/geekcache/geekcache@v3.1.3
+- pkg:composer/geekcache/geekcache@v4.0.0

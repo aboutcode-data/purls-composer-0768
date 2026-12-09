@@ -7,6 +7,7 @@
 - pkg:composer/gedankenfolger/gedankenfolger-faq@13.13.1
 - pkg:composer/gedankenfolger/gedankenfolger-faq@13.13.2
 - pkg:composer/gedankenfolger/gedankenfolger-faq@13.13.3
+- pkg:composer/gedankenfolger/gedankenfolger-faq@13.13.4
 - pkg:composer/gedankenfolger/gedankenfolger-faq@13.2.0
 - pkg:composer/gedankenfolger/gedankenfolger-faq@13.2.3
 - pkg:composer/gedankenfolger/gedankenfolger-faq@13.3.0
@@ -60,3 +61,4 @@
 - pkg:composer/gedankenfolger/gedankenfolger-faq@14.7.1
 - pkg:composer/gedankenfolger/gedankenfolger-faq@14.7.2
 - pkg:composer/gedankenfolger/gedankenfolger-faq@14.7.3
+- pkg:composer/gedankenfolger/gedankenfolger-faq@14.7.4
