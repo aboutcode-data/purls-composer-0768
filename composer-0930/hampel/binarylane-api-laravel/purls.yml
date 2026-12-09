@@ -6,3 +6,5 @@
 - pkg:composer/hampel/binarylane-api-laravel@0.6.0
 - pkg:composer/hampel/binarylane-api-laravel@0.7.0
 - pkg:composer/hampel/binarylane-api-laravel@0.7.1
+- pkg:composer/hampel/binarylane-api-laravel@1.0.0
+- pkg:composer/hampel/binarylane-api-laravel@1.0.1
