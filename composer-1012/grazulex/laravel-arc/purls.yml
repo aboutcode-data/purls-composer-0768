@@ -1,4 +1,7 @@
 - pkg:composer/grazulex/laravel-arc@v1.1.0
+- pkg:composer/grazulex/laravel-arc@v1.10.0
+- pkg:composer/grazulex/laravel-arc@v1.11.0
+- pkg:composer/grazulex/laravel-arc@v1.11.1
 - pkg:composer/grazulex/laravel-arc@v1.2.0
 - pkg:composer/grazulex/laravel-arc@v1.3.0
 - pkg:composer/grazulex/laravel-arc@v1.4.0
@@ -9,3 +12,7 @@
 - pkg:composer/grazulex/laravel-arc@v1.6.0
 - pkg:composer/grazulex/laravel-arc@v1.6.1
 - pkg:composer/grazulex/laravel-arc@v1.6.2
+- pkg:composer/grazulex/laravel-arc@v1.7.0
+- pkg:composer/grazulex/laravel-arc@v1.8.0
+- pkg:composer/grazulex/laravel-arc@v1.9.0
+- pkg:composer/grazulex/laravel-arc@v1.9.1
