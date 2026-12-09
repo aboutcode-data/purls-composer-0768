@@ -85,3 +85,4 @@
 - pkg:composer/govcms/scaffold-tooling@6.0.8
 - pkg:composer/govcms/scaffold-tooling@6.0.8.1
 - pkg:composer/govcms/scaffold-tooling@6.0.9
+- pkg:composer/govcms/scaffold-tooling@6.1.0
