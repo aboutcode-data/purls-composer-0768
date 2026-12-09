@@ -25,6 +25,11 @@
 - pkg:composer/hydrakit/queue@v0.31.0
 - pkg:composer/hydrakit/queue@v0.31.1
 - pkg:composer/hydrakit/queue@v0.31.2
+- pkg:composer/hydrakit/queue@v0.32.0
+- pkg:composer/hydrakit/queue@v0.33.0
+- pkg:composer/hydrakit/queue@v0.33.1
+- pkg:composer/hydrakit/queue@v0.33.2
+- pkg:composer/hydrakit/queue@v0.33.3
 - pkg:composer/hydrakit/queue@v0.9.10
 - pkg:composer/hydrakit/queue@v0.9.11
 - pkg:composer/hydrakit/queue@v0.9.12
