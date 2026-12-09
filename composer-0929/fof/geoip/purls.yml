@@ -55,3 +55,4 @@
 - pkg:composer/fof/geoip@2.0.0-rc.4
 - pkg:composer/fof/geoip@2.0.1
 - pkg:composer/fof/geoip@2.0.2
+- pkg:composer/fof/geoip@2.0.3
