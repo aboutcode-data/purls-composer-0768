@@ -4,5 +4,14 @@
 - pkg:composer/fedale/metadata-driven-package-format@v1.2.0
 - pkg:composer/fedale/metadata-driven-package-format@v2.0.0
 - pkg:composer/fedale/metadata-driven-package-format@v2.1.0
+- pkg:composer/fedale/metadata-driven-package-format@v2.10.0
+- pkg:composer/fedale/metadata-driven-package-format@v2.10.1
+- pkg:composer/fedale/metadata-driven-package-format@v2.11.0
 - pkg:composer/fedale/metadata-driven-package-format@v2.2.0
 - pkg:composer/fedale/metadata-driven-package-format@v2.3.0
+- pkg:composer/fedale/metadata-driven-package-format@v2.4.0
+- pkg:composer/fedale/metadata-driven-package-format@v2.5.0
+- pkg:composer/fedale/metadata-driven-package-format@v2.6.0
+- pkg:composer/fedale/metadata-driven-package-format@v2.7.0
+- pkg:composer/fedale/metadata-driven-package-format@v2.8.0
+- pkg:composer/fedale/metadata-driven-package-format@v2.9.0
