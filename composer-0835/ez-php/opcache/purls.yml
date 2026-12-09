@@ -70,3 +70,4 @@
 - pkg:composer/ez-php/opcache@2.6.5
 - pkg:composer/ez-php/opcache@2.7.0
 - pkg:composer/ez-php/opcache@2.7.1
+- pkg:composer/ez-php/opcache@2.7.2
