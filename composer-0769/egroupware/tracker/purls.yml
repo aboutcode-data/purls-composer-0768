@@ -126,6 +126,7 @@
 - pkg:composer/egroupware/tracker@26.11.20261112
 - pkg:composer/egroupware/tracker@26.11.20261119
 - pkg:composer/egroupware/tracker@26.11.20261129
+- pkg:composer/egroupware/tracker@26.12.20261208
 - pkg:composer/egroupware/tracker@26.2.20260203
 - pkg:composer/egroupware/tracker@26.2.20260207
 - pkg:composer/egroupware/tracker@26.2.20260209
