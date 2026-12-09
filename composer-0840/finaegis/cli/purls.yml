@@ -1,5 +1,8 @@
+- pkg:composer/finaegis/cli@v0.2.10
 - pkg:composer/finaegis/cli@v0.2.5
 - pkg:composer/finaegis/cli@v0.2.6
 - pkg:composer/finaegis/cli@v0.2.7
 - pkg:composer/finaegis/cli@v0.2.8
 - pkg:composer/finaegis/cli@v0.2.9
+- pkg:composer/finaegis/cli@v0.3.0
+- pkg:composer/finaegis/cli@v0.3.1
