@@ -25,4 +25,5 @@
 - pkg:composer/ge-tracker/basic-activity-log@4.0.1
 - pkg:composer/ge-tracker/basic-activity-log@4.0.2
 - pkg:composer/ge-tracker/basic-activity-log@5.0.0
+- pkg:composer/ge-tracker/basic-activity-log@5.1.0
 - pkg:composer/ge-tracker/basic-activity-log@v5.0.1
