@@ -16,3 +16,6 @@
 - pkg:composer/fabian-beiner/todoist-php-api-library@v1.1.1
 - pkg:composer/fabian-beiner/todoist-php-api-library@v2.0.0
 - pkg:composer/fabian-beiner/todoist-php-api-library@v2.0.1
+- pkg:composer/fabian-beiner/todoist-php-api-library@v3.0.0
+- pkg:composer/fabian-beiner/todoist-php-api-library@v3.0.1
+- pkg:composer/fabian-beiner/todoist-php-api-library@v3.0.2
