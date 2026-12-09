@@ -24,3 +24,4 @@
 - pkg:composer/goldnead/statamic-toc@v2.1.0
 - pkg:composer/goldnead/statamic-toc@v2.2.0
 - pkg:composer/goldnead/statamic-toc@v2.3.0
+- pkg:composer/goldnead/statamic-toc@v2.3.1
