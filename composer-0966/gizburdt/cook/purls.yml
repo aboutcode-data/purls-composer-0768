@@ -86,6 +86,7 @@
 - pkg:composer/gizburdt/cook@3.0.2
 - pkg:composer/gizburdt/cook@3.1.0
 - pkg:composer/gizburdt/cook@3.10.0
+- pkg:composer/gizburdt/cook@3.11.0
 - pkg:composer/gizburdt/cook@3.2.0
 - pkg:composer/gizburdt/cook@3.2.1
 - pkg:composer/gizburdt/cook@3.2.2
@@ -112,3 +113,5 @@
 - pkg:composer/gizburdt/cook@3.9.0
 - pkg:composer/gizburdt/cook@3.9.1
 - pkg:composer/gizburdt/cook@3.9.2
+- pkg:composer/gizburdt/cook@4.0.0
+- pkg:composer/gizburdt/cook@4.0.1
