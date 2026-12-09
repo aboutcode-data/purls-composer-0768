@@ -5,3 +5,4 @@
 - pkg:composer/diegocopat/laravel-deploy@v2.2.0
 - pkg:composer/diegocopat/laravel-deploy@v2.3.0
 - pkg:composer/diegocopat/laravel-deploy@v2.4.0
+- pkg:composer/diegocopat/laravel-deploy@v2.4.1
