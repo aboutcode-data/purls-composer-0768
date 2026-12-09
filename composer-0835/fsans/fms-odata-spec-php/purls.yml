@@ -1,1 +1,2 @@
 - pkg:composer/fsans/fms-odata-spec-php@2.0.1
+- pkg:composer/fsans/fms-odata-spec-php@v2.1.0
