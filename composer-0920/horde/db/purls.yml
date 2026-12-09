@@ -28,3 +28,4 @@
 - pkg:composer/horde/db@v3.0.0alpha8
 - pkg:composer/horde/db@v3.0.0beta1
 - pkg:composer/horde/db@v3.0.1
+- pkg:composer/horde/db@v3.0.2
