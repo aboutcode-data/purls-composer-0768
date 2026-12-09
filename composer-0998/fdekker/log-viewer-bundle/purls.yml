@@ -23,6 +23,8 @@
 - pkg:composer/fdekker/log-viewer-bundle@v2.10.0
 - pkg:composer/fdekker/log-viewer-bundle@v2.10.1
 - pkg:composer/fdekker/log-viewer-bundle@v2.10.2
+- pkg:composer/fdekker/log-viewer-bundle@v2.11.0
+- pkg:composer/fdekker/log-viewer-bundle@v2.11.1
 - pkg:composer/fdekker/log-viewer-bundle@v2.2.0
 - pkg:composer/fdekker/log-viewer-bundle@v2.3.0
 - pkg:composer/fdekker/log-viewer-bundle@v2.4.0
