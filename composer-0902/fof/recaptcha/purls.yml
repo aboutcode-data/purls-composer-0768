@@ -22,3 +22,4 @@
 - pkg:composer/fof/recaptcha@2.0.0-beta.1
 - pkg:composer/fof/recaptcha@2.0.0-beta.2
 - pkg:composer/fof/recaptcha@2.0.1
+- pkg:composer/fof/recaptcha@2.1.0
