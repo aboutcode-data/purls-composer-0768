@@ -13,3 +13,4 @@
 - pkg:composer/efureev/swoole-doctrine-dbal-pgsql-driver@v2.1.4
 - pkg:composer/efureev/swoole-doctrine-dbal-pgsql-driver@v3.0.0
 - pkg:composer/efureev/swoole-doctrine-dbal-pgsql-driver@v3.0.1
+- pkg:composer/efureev/swoole-doctrine-dbal-pgsql-driver@v4.0.0
