@@ -68,7 +68,17 @@
 - pkg:composer/infrawrench/sdk@v1.122.0
 - pkg:composer/infrawrench/sdk@v1.123.0
 - pkg:composer/infrawrench/sdk@v1.124.0
+- pkg:composer/infrawrench/sdk@v1.125.0
+- pkg:composer/infrawrench/sdk@v1.126.0
 - pkg:composer/infrawrench/sdk@v1.13.0
+- pkg:composer/infrawrench/sdk@v1.131.0
+- pkg:composer/infrawrench/sdk@v1.133.0
+- pkg:composer/infrawrench/sdk@v1.134.0
+- pkg:composer/infrawrench/sdk@v1.135.0
+- pkg:composer/infrawrench/sdk@v1.136.0
+- pkg:composer/infrawrench/sdk@v1.137.0
+- pkg:composer/infrawrench/sdk@v1.138.0
+- pkg:composer/infrawrench/sdk@v1.139.0
 - pkg:composer/infrawrench/sdk@v1.14.0
 - pkg:composer/infrawrench/sdk@v1.15.0
 - pkg:composer/infrawrench/sdk@v1.16.0
