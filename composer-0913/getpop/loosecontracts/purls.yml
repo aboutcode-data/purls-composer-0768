@@ -147,6 +147,8 @@
 - pkg:composer/getpop/loosecontracts@20.0.0
 - pkg:composer/getpop/loosecontracts@20.0.1
 - pkg:composer/getpop/loosecontracts@20.0.2
+- pkg:composer/getpop/loosecontracts@21.0.0
+- pkg:composer/getpop/loosecontracts@21.1.0
 - pkg:composer/getpop/loosecontracts@3.0.0
 - pkg:composer/getpop/loosecontracts@4.0.0
 - pkg:composer/getpop/loosecontracts@4.0.1
