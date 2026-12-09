@@ -34,3 +34,5 @@
 - pkg:composer/graftcode/hypertube-php-sdk@v3.1.8
 - pkg:composer/graftcode/hypertube-php-sdk@v3.2.0
 - pkg:composer/graftcode/hypertube-php-sdk@v3.2.1
+- pkg:composer/graftcode/hypertube-php-sdk@v3.2.2
+- pkg:composer/graftcode/hypertube-php-sdk@v3.2.3
