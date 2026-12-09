@@ -9,3 +9,5 @@
 - pkg:composer/integrat/queue@3.0.0
 - pkg:composer/integrat/queue@4.0.0
 - pkg:composer/integrat/queue@4.1.0
+- pkg:composer/integrat/queue@5.0.0
+- pkg:composer/integrat/queue@5.0.1
