@@ -1,3 +1,5 @@
 - pkg:composer/flarum-lang/serbian@1.0.0
+- pkg:composer/flarum-lang/serbian@1.0.1
 - pkg:composer/flarum-lang/serbian@2.0.0
 - pkg:composer/flarum-lang/serbian@2.0.1
+- pkg:composer/flarum-lang/serbian@2.0.2
