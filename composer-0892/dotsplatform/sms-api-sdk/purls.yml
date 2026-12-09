@@ -33,3 +33,5 @@
 - pkg:composer/dotsplatform/sms-api-sdk@v2.6.6
 - pkg:composer/dotsplatform/sms-api-sdk@v2.7.0
 - pkg:composer/dotsplatform/sms-api-sdk@v2.8.0
+- pkg:composer/dotsplatform/sms-api-sdk@v2.8.1
+- pkg:composer/dotsplatform/sms-api-sdk@v2.9.0

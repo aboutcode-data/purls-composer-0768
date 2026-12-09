@@ -80,6 +80,7 @@
 - pkg:composer/dotsplatform/cashback-api@3.1.7
 - pkg:composer/dotsplatform/cashback-api@3.1.8
 - pkg:composer/dotsplatform/cashback-api@3.1.9
+- pkg:composer/dotsplatform/cashback-api@3.10.0
 - pkg:composer/dotsplatform/cashback-api@3.2.1
 - pkg:composer/dotsplatform/cashback-api@3.2.2
 - pkg:composer/dotsplatform/cashback-api@3.2.3
