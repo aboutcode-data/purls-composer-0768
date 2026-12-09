@@ -4,6 +4,7 @@
 - pkg:composer/fykosak/nette-orm@0.2.0
 - pkg:composer/fykosak/nette-orm@0.2.1
 - pkg:composer/fykosak/nette-orm@0.2.2
+- pkg:composer/fykosak/nette-orm@V0.6.0
 - pkg:composer/fykosak/nette-orm@v0.3.0
 - pkg:composer/fykosak/nette-orm@v0.4.0
 - pkg:composer/fykosak/nette-orm@v0.4.1
