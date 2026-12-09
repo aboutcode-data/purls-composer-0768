@@ -17,6 +17,7 @@
 - pkg:composer/flarumes/flarum-ext-spanish@1.13.2
 - pkg:composer/flarumes/flarum-ext-spanish@1.13.3
 - pkg:composer/flarumes/flarum-ext-spanish@1.13.4
+- pkg:composer/flarumes/flarum-ext-spanish@1.13.5
 - pkg:composer/flarumes/flarum-ext-spanish@1.2.0
 - pkg:composer/flarumes/flarum-ext-spanish@1.2.1
 - pkg:composer/flarumes/flarum-ext-spanish@1.2.2
@@ -34,3 +35,5 @@
 - pkg:composer/flarumes/flarum-ext-spanish@2.0.2
 - pkg:composer/flarumes/flarum-ext-spanish@2.0.3
 - pkg:composer/flarumes/flarum-ext-spanish@2.0.4
+- pkg:composer/flarumes/flarum-ext-spanish@2.0.5
+- pkg:composer/flarumes/flarum-ext-spanish@2.0.6
