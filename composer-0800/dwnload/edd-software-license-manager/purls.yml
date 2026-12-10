@@ -12,3 +12,6 @@
 - pkg:composer/dwnload/edd-software-license-manager@2.3.1
 - pkg:composer/dwnload/edd-software-license-manager@2.3.2
 - pkg:composer/dwnload/edd-software-license-manager@2.3.3
+- pkg:composer/dwnload/edd-software-license-manager@3.0.0
+- pkg:composer/dwnload/edd-software-license-manager@3.0.1
+- pkg:composer/dwnload/edd-software-license-manager@3.0.2
