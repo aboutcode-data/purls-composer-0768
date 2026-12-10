@@ -92,6 +92,7 @@
 - pkg:composer/irontec/ivoz-api@4.9.9
 - pkg:composer/irontec/ivoz-api@5.0
 - pkg:composer/irontec/ivoz-api@5.1
+- pkg:composer/irontec/ivoz-api@5.10
 - pkg:composer/irontec/ivoz-api@5.2
 - pkg:composer/irontec/ivoz-api@5.3
 - pkg:composer/irontec/ivoz-api@5.4
