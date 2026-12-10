@@ -9,3 +9,4 @@
 - pkg:composer/hydrakit/commonmark@v0.33.1
 - pkg:composer/hydrakit/commonmark@v0.33.2
 - pkg:composer/hydrakit/commonmark@v0.33.3
+- pkg:composer/hydrakit/commonmark@v0.34.0

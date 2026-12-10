@@ -38,6 +38,7 @@
 - pkg:composer/hydrakit/authorization@v0.33.1
 - pkg:composer/hydrakit/authorization@v0.33.2
 - pkg:composer/hydrakit/authorization@v0.33.3
+- pkg:composer/hydrakit/authorization@v0.34.0
 - pkg:composer/hydrakit/authorization@v0.4.0
 - pkg:composer/hydrakit/authorization@v0.4.1
 - pkg:composer/hydrakit/authorization@v0.5.0
