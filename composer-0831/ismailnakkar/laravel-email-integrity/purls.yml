@@ -13,3 +13,9 @@
 - pkg:composer/ismailnakkar/laravel-email-integrity@v2.1.1
 - pkg:composer/ismailnakkar/laravel-email-integrity@v2.1.2
 - pkg:composer/ismailnakkar/laravel-email-integrity@v3.0.0
+- pkg:composer/ismailnakkar/laravel-email-integrity@v3.0.1
+- pkg:composer/ismailnakkar/laravel-email-integrity@v3.1.0
+- pkg:composer/ismailnakkar/laravel-email-integrity@v3.1.1
+- pkg:composer/ismailnakkar/laravel-email-integrity@v4.0.0
+- pkg:composer/ismailnakkar/laravel-email-integrity@v4.1.0
+- pkg:composer/ismailnakkar/laravel-email-integrity@v5.0.0
