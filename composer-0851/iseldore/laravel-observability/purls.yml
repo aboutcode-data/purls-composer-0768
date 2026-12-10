@@ -1,5 +1,6 @@
 - pkg:composer/iseldore/laravel-observability@0.10.0
 - pkg:composer/iseldore/laravel-observability@0.10.1
+- pkg:composer/iseldore/laravel-observability@0.10.2
 - pkg:composer/iseldore/laravel-observability@0.2.0
 - pkg:composer/iseldore/laravel-observability@0.3.0
 - pkg:composer/iseldore/laravel-observability@0.3.1
