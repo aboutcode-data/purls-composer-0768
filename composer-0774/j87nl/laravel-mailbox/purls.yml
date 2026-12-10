@@ -24,6 +24,11 @@
 - pkg:composer/j87nl/laravel-mailbox@v0.12.1
 - pkg:composer/j87nl/laravel-mailbox@v0.13.0
 - pkg:composer/j87nl/laravel-mailbox@v0.14.0
+- pkg:composer/j87nl/laravel-mailbox@v0.15.0
+- pkg:composer/j87nl/laravel-mailbox@v0.15.1
+- pkg:composer/j87nl/laravel-mailbox@v0.16.0
+- pkg:composer/j87nl/laravel-mailbox@v0.17.0
+- pkg:composer/j87nl/laravel-mailbox@v0.18.0
 - pkg:composer/j87nl/laravel-mailbox@v0.6.0
 - pkg:composer/j87nl/laravel-mailbox@v0.7.0
 - pkg:composer/j87nl/laravel-mailbox@v0.7.1
