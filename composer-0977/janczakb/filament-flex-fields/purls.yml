@@ -41,6 +41,8 @@
 - pkg:composer/janczakb/filament-flex-fields@4.0.7
 - pkg:composer/janczakb/filament-flex-fields@4.0.8
 - pkg:composer/janczakb/filament-flex-fields@4.0.9
+- pkg:composer/janczakb/filament-flex-fields@4.1.0
+- pkg:composer/janczakb/filament-flex-fields@4.1.1
 - pkg:composer/janczakb/filament-flex-fields@v1.2.1
 - pkg:composer/janczakb/filament-flex-fields@v2.1.10
 - pkg:composer/janczakb/filament-flex-fields@v2.1.6
