@@ -12,3 +12,4 @@
 - pkg:composer/grazulex/laravel-chronotrace@v0.4.1
 - pkg:composer/grazulex/laravel-chronotrace@v0.5.0
 - pkg:composer/grazulex/laravel-chronotrace@v0.5.1
+- pkg:composer/grazulex/laravel-chronotrace@v0.6.0
