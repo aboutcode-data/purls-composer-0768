@@ -21,6 +21,8 @@
 - pkg:composer/fintechsystems/payfast-onsite-subscriptions@v2.1
 - pkg:composer/fintechsystems/payfast-onsite-subscriptions@v2.13
 - pkg:composer/fintechsystems/payfast-onsite-subscriptions@v2.14
+- pkg:composer/fintechsystems/payfast-onsite-subscriptions@v2.14.1
+- pkg:composer/fintechsystems/payfast-onsite-subscriptions@v2.14.2
 - pkg:composer/fintechsystems/payfast-onsite-subscriptions@v2.3
 - pkg:composer/fintechsystems/payfast-onsite-subscriptions@v2.4
 - pkg:composer/fintechsystems/payfast-onsite-subscriptions@v2.5
@@ -32,3 +34,4 @@
 - pkg:composer/fintechsystems/payfast-onsite-subscriptions@v3.1
 - pkg:composer/fintechsystems/payfast-onsite-subscriptions@v3.2
 - pkg:composer/fintechsystems/payfast-onsite-subscriptions@v3.3
+- pkg:composer/fintechsystems/payfast-onsite-subscriptions@v3.3.1
