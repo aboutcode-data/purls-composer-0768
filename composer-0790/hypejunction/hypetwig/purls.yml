@@ -1,3 +1,6 @@
 - pkg:composer/hypejunction/hypetwig@1.0.0
 - pkg:composer/hypejunction/hypetwig@1.1.0
 - pkg:composer/hypejunction/hypetwig@1.1.1
+- pkg:composer/hypejunction/hypetwig@4.0.0
+- pkg:composer/hypejunction/hypetwig@5.0.0
+- pkg:composer/hypejunction/hypetwig@6.0.0

@@ -1,3 +1,6 @@
 - pkg:composer/hypejunction/hypecapabilities@1.0.0
 - pkg:composer/hypejunction/hypecapabilities@1.1.0
 - pkg:composer/hypejunction/hypecapabilities@1.2.0
+- pkg:composer/hypejunction/hypecapabilities@4.0.0
+- pkg:composer/hypejunction/hypecapabilities@5.0.0
+- pkg:composer/hypejunction/hypecapabilities@6.0.0

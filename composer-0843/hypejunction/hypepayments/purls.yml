@@ -20,3 +20,5 @@
 - pkg:composer/hypejunction/hypepayments@3.2.0
 - pkg:composer/hypejunction/hypepayments@3.2.1
 - pkg:composer/hypejunction/hypepayments@3.2.2
+- pkg:composer/hypejunction/hypepayments@5.0.0
+- pkg:composer/hypejunction/hypepayments@6.0.0
