@@ -42,3 +42,4 @@
 - pkg:composer/ignf/validator-api@v0.7.7
 - pkg:composer/ignf/validator-api@v0.7.8
 - pkg:composer/ignf/validator-api@v0.7.9
+- pkg:composer/ignf/validator-api@v7.0.20
