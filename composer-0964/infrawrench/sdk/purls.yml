@@ -80,6 +80,7 @@
 - pkg:composer/infrawrench/sdk@v1.138.0
 - pkg:composer/infrawrench/sdk@v1.139.0
 - pkg:composer/infrawrench/sdk@v1.14.0
+- pkg:composer/infrawrench/sdk@v1.140.0
 - pkg:composer/infrawrench/sdk@v1.15.0
 - pkg:composer/infrawrench/sdk@v1.16.0
 - pkg:composer/infrawrench/sdk@v1.17.0
