@@ -219,6 +219,7 @@
 - pkg:composer/fusio/impl@v8.10.2
 - pkg:composer/fusio/impl@v8.10.3
 - pkg:composer/fusio/impl@v8.10.4
+- pkg:composer/fusio/impl@v8.10.5
 - pkg:composer/fusio/impl@v8.2.0
 - pkg:composer/fusio/impl@v8.2.1
 - pkg:composer/fusio/impl@v8.2.2
