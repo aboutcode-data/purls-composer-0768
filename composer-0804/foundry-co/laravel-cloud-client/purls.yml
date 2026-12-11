@@ -3,3 +3,4 @@
 - pkg:composer/foundry-co/laravel-cloud-client@v0.3
 - pkg:composer/foundry-co/laravel-cloud-client@v0.4
 - pkg:composer/foundry-co/laravel-cloud-client@v0.4.1
+- pkg:composer/foundry-co/laravel-cloud-client@v0.4.2
