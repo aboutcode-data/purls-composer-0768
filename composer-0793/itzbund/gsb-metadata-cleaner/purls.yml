@@ -146,3 +146,6 @@
 - pkg:composer/itzbund/gsb-metadata-cleaner@v2.2.2
 - pkg:composer/itzbund/gsb-metadata-cleaner@v2.2.2-beta.1
 - pkg:composer/itzbund/gsb-metadata-cleaner@v2.2.2-rc.1
+- pkg:composer/itzbund/gsb-metadata-cleaner@v2.2.3-beta.1
+- pkg:composer/itzbund/gsb-metadata-cleaner@v2.2.3-beta.2
+- pkg:composer/itzbund/gsb-metadata-cleaner@v2.2.3-rc.1
