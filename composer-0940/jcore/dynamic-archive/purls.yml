@@ -63,3 +63,4 @@
 - pkg:composer/jcore/dynamic-archive@v1.0.9
 - pkg:composer/jcore/dynamic-archive@v1.1.0
 - pkg:composer/jcore/dynamic-archive@v1.1.1
+- pkg:composer/jcore/dynamic-archive@v1.1.2
