@@ -8,3 +8,5 @@
 - pkg:composer/hakuryo/ldap-client@2.3.0
 - pkg:composer/hakuryo/ldap-client@2.3.1
 - pkg:composer/hakuryo/ldap-client@3.0.0
+- pkg:composer/hakuryo/ldap-client@3.1.0
+- pkg:composer/hakuryo/ldap-client@3.2.0
