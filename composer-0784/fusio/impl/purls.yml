@@ -220,6 +220,8 @@
 - pkg:composer/fusio/impl@v8.10.3
 - pkg:composer/fusio/impl@v8.10.4
 - pkg:composer/fusio/impl@v8.10.5
+- pkg:composer/fusio/impl@v8.10.6
+- pkg:composer/fusio/impl@v8.10.7
 - pkg:composer/fusio/impl@v8.2.0
 - pkg:composer/fusio/impl@v8.2.1
 - pkg:composer/fusio/impl@v8.2.2
