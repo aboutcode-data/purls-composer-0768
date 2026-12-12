@@ -116,7 +116,16 @@
 - pkg:composer/foresi/banking@v0.13.36
 - pkg:composer/foresi/banking@v0.13.37
 - pkg:composer/foresi/banking@v0.13.38
+- pkg:composer/foresi/banking@v0.13.39
 - pkg:composer/foresi/banking@v0.13.4
+- pkg:composer/foresi/banking@v0.13.40
+- pkg:composer/foresi/banking@v0.13.41
+- pkg:composer/foresi/banking@v0.13.42
+- pkg:composer/foresi/banking@v0.13.43
+- pkg:composer/foresi/banking@v0.13.44
+- pkg:composer/foresi/banking@v0.13.45
+- pkg:composer/foresi/banking@v0.13.46
+- pkg:composer/foresi/banking@v0.13.47
 - pkg:composer/foresi/banking@v0.13.5
 - pkg:composer/foresi/banking@v0.13.6
 - pkg:composer/foresi/banking@v0.13.7
