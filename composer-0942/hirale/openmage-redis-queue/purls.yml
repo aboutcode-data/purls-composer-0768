@@ -1,2 +1,6 @@
 - pkg:composer/hirale/openmage-redis-queue@v1.0.0
+- pkg:composer/hirale/openmage-redis-queue@v1.0.1
 - pkg:composer/hirale/openmage-redis-queue@v3.0.0
+- pkg:composer/hirale/openmage-redis-queue@v3.0.1
+- pkg:composer/hirale/openmage-redis-queue@v3.0.2
+- pkg:composer/hirale/openmage-redis-queue@v3.0.3
