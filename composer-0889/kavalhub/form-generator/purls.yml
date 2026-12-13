@@ -18,3 +18,5 @@
 - pkg:composer/kavalhub/form-generator@3.3.0
 - pkg:composer/kavalhub/form-generator@3.3.1
 - pkg:composer/kavalhub/form-generator@4.0.0
+- pkg:composer/kavalhub/form-generator@4.0.1
+- pkg:composer/kavalhub/form-generator@4.1.0
