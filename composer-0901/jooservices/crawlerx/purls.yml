@@ -1,5 +1,7 @@
 - pkg:composer/jooservices/crawlerx@v1.0.0
 - pkg:composer/jooservices/crawlerx@v1.1.0
+- pkg:composer/jooservices/crawlerx@v1.10.0
+- pkg:composer/jooservices/crawlerx@v1.10.1
 - pkg:composer/jooservices/crawlerx@v1.2.0
 - pkg:composer/jooservices/crawlerx@v1.3.0
 - pkg:composer/jooservices/crawlerx@v1.3.1
@@ -14,3 +16,5 @@
 - pkg:composer/jooservices/crawlerx@v1.7.1
 - pkg:composer/jooservices/crawlerx@v1.8.0
 - pkg:composer/jooservices/crawlerx@v1.9.0
+- pkg:composer/jooservices/crawlerx@v1.9.1
+- pkg:composer/jooservices/crawlerx@v1.9.2
