@@ -1,3 +1,4 @@
 - pkg:composer/jelix/news-module@v1.0.0
+- pkg:composer/jelix/news-module@v2.0.0
 - pkg:composer/jelix/news-module@v2.0.0-rc.1
 - pkg:composer/jelix/news-module@v2.0.0-rc.2
