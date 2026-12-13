@@ -50,7 +50,10 @@
 - pkg:composer/kanopi/firewall@v2.36.1
 - pkg:composer/kanopi/firewall@v2.37.0
 - pkg:composer/kanopi/firewall@v2.38.0
+- pkg:composer/kanopi/firewall@v2.39.0
+- pkg:composer/kanopi/firewall@v2.39.1
 - pkg:composer/kanopi/firewall@v2.4.0
+- pkg:composer/kanopi/firewall@v2.40.0
 - pkg:composer/kanopi/firewall@v2.5.0
 - pkg:composer/kanopi/firewall@v2.6.0
 - pkg:composer/kanopi/firewall@v2.7.0
