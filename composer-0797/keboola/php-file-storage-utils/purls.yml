@@ -7,3 +7,4 @@
 - pkg:composer/keboola/php-file-storage-utils@v0.2.5
 - pkg:composer/keboola/php-file-storage-utils@v0.2.6
 - pkg:composer/keboola/php-file-storage-utils@v0.2.7
+- pkg:composer/keboola/php-file-storage-utils@v0.2.8

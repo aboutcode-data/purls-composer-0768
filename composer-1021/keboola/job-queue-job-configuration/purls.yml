@@ -27,6 +27,7 @@
 - pkg:composer/keboola/job-queue-job-configuration@2.1.1
 - pkg:composer/keboola/job-queue-job-configuration@3.0.0
 - pkg:composer/keboola/job-queue-job-configuration@3.1.0
+- pkg:composer/keboola/job-queue-job-configuration@3.10.0
 - pkg:composer/keboola/job-queue-job-configuration@3.2.0
 - pkg:composer/keboola/job-queue-job-configuration@3.3.0
 - pkg:composer/keboola/job-queue-job-configuration@3.4.0
