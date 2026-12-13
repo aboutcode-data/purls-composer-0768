@@ -39,3 +39,4 @@
 - pkg:composer/lcobucci/di-builder@8.0.0
 - pkg:composer/lcobucci/di-builder@8.1.0
 - pkg:composer/lcobucci/di-builder@9.0.0
+- pkg:composer/lcobucci/di-builder@9.1.0
