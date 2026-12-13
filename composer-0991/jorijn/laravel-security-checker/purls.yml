@@ -18,3 +18,7 @@
 - pkg:composer/jorijn/laravel-security-checker@v2.6.0
 - pkg:composer/jorijn/laravel-security-checker@v3.0.0
 - pkg:composer/jorijn/laravel-security-checker@v3.1.0
+- pkg:composer/jorijn/laravel-security-checker@v3.1.1
+- pkg:composer/jorijn/laravel-security-checker@v4.0.0
+- pkg:composer/jorijn/laravel-security-checker@v4.1.0
+- pkg:composer/jorijn/laravel-security-checker@v4.1.1
