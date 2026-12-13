@@ -1,3 +1,5 @@
+- pkg:composer/laraxgram/validation@v4.10.0
+- pkg:composer/laraxgram/validation@v4.11.0
 - pkg:composer/laraxgram/validation@v4.5.0
 - pkg:composer/laraxgram/validation@v4.6.0
 - pkg:composer/laraxgram/validation@v4.6.1
