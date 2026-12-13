@@ -6,3 +6,5 @@
 - pkg:composer/kayw-geek/phpstan-type-trace@v0.1.5
 - pkg:composer/kayw-geek/phpstan-type-trace@v0.2.0
 - pkg:composer/kayw-geek/phpstan-type-trace@v0.2.1
+- pkg:composer/kayw-geek/phpstan-type-trace@v0.3.0
+- pkg:composer/kayw-geek/phpstan-type-trace@v0.3.1
