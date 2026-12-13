@@ -3,3 +3,5 @@
 - pkg:composer/liqpay/liqpay@v1.2.3
 - pkg:composer/liqpay/liqpay@v1.3
 - pkg:composer/liqpay/liqpay@v1.4
+- pkg:composer/liqpay/liqpay@v1.5
+- pkg:composer/liqpay/liqpay@v1.6

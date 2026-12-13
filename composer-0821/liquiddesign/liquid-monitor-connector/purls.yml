@@ -94,7 +94,10 @@
 - pkg:composer/liquiddesign/liquid-monitor-connector@v3.2.2
 - pkg:composer/liquiddesign/liquid-monitor-connector@v3.2.3
 - pkg:composer/liquiddesign/liquid-monitor-connector@v3.2.4
+- pkg:composer/liquiddesign/liquid-monitor-connector@v3.2.5
 - pkg:composer/liquiddesign/liquid-monitor-connector@v4.0.0
 - pkg:composer/liquiddesign/liquid-monitor-connector@v4.1.0
 - pkg:composer/liquiddesign/liquid-monitor-connector@v4.2.0
 - pkg:composer/liquiddesign/liquid-monitor-connector@v4.2.1
+- pkg:composer/liquiddesign/liquid-monitor-connector@v4.2.2
+- pkg:composer/liquiddesign/liquid-monitor-connector@v4.2.3
