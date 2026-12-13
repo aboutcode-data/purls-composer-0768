@@ -4,3 +4,4 @@
 - pkg:composer/jelix/tcpdf-module@v1.7.3
 - pkg:composer/jelix/tcpdf-module@v1.7.4
 - pkg:composer/jelix/tcpdf-module@v1.7.5
+- pkg:composer/jelix/tcpdf-module@v1.8.0
