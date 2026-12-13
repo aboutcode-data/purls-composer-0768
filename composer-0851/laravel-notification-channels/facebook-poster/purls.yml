@@ -14,3 +14,4 @@
 - pkg:composer/laravel-notification-channels/facebook-poster@6.0.0
 - pkg:composer/laravel-notification-channels/facebook-poster@6.1.0
 - pkg:composer/laravel-notification-channels/facebook-poster@6.2.0
+- pkg:composer/laravel-notification-channels/facebook-poster@6.3.0
