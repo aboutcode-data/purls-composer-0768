@@ -86,6 +86,8 @@
 - pkg:composer/liberusoftware/crm-laravel@v13.0.0
 - pkg:composer/liberusoftware/crm-laravel@v13.0.1
 - pkg:composer/liberusoftware/crm-laravel@v13.0.2
+- pkg:composer/liberusoftware/crm-laravel@v13.1.0
+- pkg:composer/liberusoftware/crm-laravel@v13.2.0
 - pkg:composer/liberusoftware/crm-laravel@v2.0.0
 - pkg:composer/liberusoftware/crm-laravel@v2.0.0-rc.1
 - pkg:composer/liberusoftware/crm-laravel@v2.0.0-rc.2
