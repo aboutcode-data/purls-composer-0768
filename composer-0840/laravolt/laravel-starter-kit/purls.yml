@@ -10,3 +10,5 @@
 - pkg:composer/laravolt/laravel-starter-kit@v1.8.0
 - pkg:composer/laravolt/laravel-starter-kit@v1.8.1
 - pkg:composer/laravolt/laravel-starter-kit@v1.8.2
+- pkg:composer/laravolt/laravel-starter-kit@v1.8.3
+- pkg:composer/laravolt/laravel-starter-kit@v1.8.4
