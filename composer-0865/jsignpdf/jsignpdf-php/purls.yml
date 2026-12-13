@@ -25,3 +25,4 @@
 - pkg:composer/jsignpdf/jsignpdf-php@v3.0.0
 - pkg:composer/jsignpdf/jsignpdf-php@v3.2.0
 - pkg:composer/jsignpdf/jsignpdf-php@v3.2.1
+- pkg:composer/jsignpdf/jsignpdf-php@v3.3.0

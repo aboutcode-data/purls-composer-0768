@@ -1,2 +1,7 @@
 - pkg:composer/jsdevart/laravel-managed-jobs@v1.0.0
 - pkg:composer/jsdevart/laravel-managed-jobs@v2.0.0
+- pkg:composer/jsdevart/laravel-managed-jobs@v3.0.0
+- pkg:composer/jsdevart/laravel-managed-jobs@v3.1.0
+- pkg:composer/jsdevart/laravel-managed-jobs@v3.2.0
+- pkg:composer/jsdevart/laravel-managed-jobs@v3.3.0
+- pkg:composer/jsdevart/laravel-managed-jobs@v3.4.0
