@@ -2,3 +2,4 @@
 - pkg:composer/lm-commons/lmc-rbac-mezzio@1.0.0-beta.1
 - pkg:composer/lm-commons/lmc-rbac-mezzio@1.0.0-beta.2
 - pkg:composer/lm-commons/lmc-rbac-mezzio@1.0.1
+- pkg:composer/lm-commons/lmc-rbac-mezzio@1.1.0
