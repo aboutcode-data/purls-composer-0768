@@ -23,3 +23,5 @@
 - pkg:composer/liberusoftware/localization-core@1.4.9
 - pkg:composer/liberusoftware/localization-core@1.5.0
 - pkg:composer/liberusoftware/localization-core@1.5.1
+- pkg:composer/liberusoftware/localization-core@1.6.0
+- pkg:composer/liberusoftware/localization-core@1.6.1
