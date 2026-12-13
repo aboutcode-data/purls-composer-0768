@@ -21,3 +21,5 @@
 - pkg:composer/kiwi/contao-bootstrap@1.1.4
 - pkg:composer/kiwi/contao-bootstrap@1.1.5
 - pkg:composer/kiwi/contao-bootstrap@1.2.0
+- pkg:composer/kiwi/contao-bootstrap@1.2.1
+- pkg:composer/kiwi/contao-bootstrap@1.2.2
