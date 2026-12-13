@@ -16,6 +16,15 @@
 - pkg:composer/kinetis/skeleton@v1.6.0
 - pkg:composer/kinetis/skeleton@v1.6.1
 - pkg:composer/kinetis/skeleton@v1.6.10
+- pkg:composer/kinetis/skeleton@v1.6.11
+- pkg:composer/kinetis/skeleton@v1.6.12
+- pkg:composer/kinetis/skeleton@v1.6.13
+- pkg:composer/kinetis/skeleton@v1.6.14
+- pkg:composer/kinetis/skeleton@v1.6.15
+- pkg:composer/kinetis/skeleton@v1.6.16
+- pkg:composer/kinetis/skeleton@v1.6.17
+- pkg:composer/kinetis/skeleton@v1.6.18
+- pkg:composer/kinetis/skeleton@v1.6.19
 - pkg:composer/kinetis/skeleton@v1.6.2
 - pkg:composer/kinetis/skeleton@v1.6.3
 - pkg:composer/kinetis/skeleton@v1.6.4
