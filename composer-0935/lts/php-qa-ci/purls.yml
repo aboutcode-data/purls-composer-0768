@@ -16,7 +16,9 @@
 - pkg:composer/lts/php-qa-ci@85.17.0
 - pkg:composer/lts/php-qa-ci@85.18.0
 - pkg:composer/lts/php-qa-ci@85.18.1
+- pkg:composer/lts/php-qa-ci@85.19.0
 - pkg:composer/lts/php-qa-ci@85.2.0
+- pkg:composer/lts/php-qa-ci@85.20.0
 - pkg:composer/lts/php-qa-ci@85.3.0
 - pkg:composer/lts/php-qa-ci@85.4.0
 - pkg:composer/lts/php-qa-ci@85.5.0
