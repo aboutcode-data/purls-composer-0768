@@ -7,3 +7,4 @@
 - pkg:composer/lexik/cron-file-generator-bundle@v1.3.1
 - pkg:composer/lexik/cron-file-generator-bundle@v1.3.2
 - pkg:composer/lexik/cron-file-generator-bundle@v1.3.3
+- pkg:composer/lexik/cron-file-generator-bundle@v2.0.0
