@@ -9,3 +9,4 @@
 - pkg:composer/leafs/fs@v4.1.1
 - pkg:composer/leafs/fs@v4.2
 - pkg:composer/leafs/fs@v5.0
+- pkg:composer/leafs/fs@v5.0.1

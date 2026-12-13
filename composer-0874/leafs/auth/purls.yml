@@ -41,3 +41,5 @@
 - pkg:composer/leafs/auth@v5.1.4
 - pkg:composer/leafs/auth@v5.1.5
 - pkg:composer/leafs/auth@v5.1.6
+- pkg:composer/leafs/auth@v5.1.7
+- pkg:composer/leafs/auth@v5.1.8
