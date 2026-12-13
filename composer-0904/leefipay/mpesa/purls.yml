@@ -1,3 +1,6 @@
 - pkg:composer/leefipay/mpesa@v0.1.0
 - pkg:composer/leefipay/mpesa@v0.1.1
 - pkg:composer/leefipay/mpesa@v0.1.2
+- pkg:composer/leefipay/mpesa@v0.2.0
+- pkg:composer/leefipay/mpesa@v0.3.0
+- pkg:composer/leefipay/mpesa@v0.4.0

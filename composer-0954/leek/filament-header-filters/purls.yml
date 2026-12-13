@@ -31,3 +31,4 @@
 - pkg:composer/leek/filament-header-filters@v2.0.9
 - pkg:composer/leek/filament-header-filters@v3.0.0
 - pkg:composer/leek/filament-header-filters@v4.0.0
+- pkg:composer/leek/filament-header-filters@v5.0.0
