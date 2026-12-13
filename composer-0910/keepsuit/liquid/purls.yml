@@ -8,6 +8,9 @@
 - pkg:composer/keepsuit/liquid@v0.13.0-beta.1
 - pkg:composer/keepsuit/liquid@v0.13.0-beta.2
 - pkg:composer/keepsuit/liquid@v0.13.0-beta.3
+- pkg:composer/keepsuit/liquid@v0.13.1
+- pkg:composer/keepsuit/liquid@v0.14.0
+- pkg:composer/keepsuit/liquid@v0.14.1
 - pkg:composer/keepsuit/liquid@v0.2.0
 - pkg:composer/keepsuit/liquid@v0.2.1
 - pkg:composer/keepsuit/liquid@v0.3.0
