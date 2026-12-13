@@ -14,6 +14,8 @@
 - pkg:composer/krowinski/php-mysql-replication@v10.0.0
 - pkg:composer/krowinski/php-mysql-replication@v11.0.0
 - pkg:composer/krowinski/php-mysql-replication@v11.1.0
+- pkg:composer/krowinski/php-mysql-replication@v12.0.0
+- pkg:composer/krowinski/php-mysql-replication@v13.0.0
 - pkg:composer/krowinski/php-mysql-replication@v2.0.0
 - pkg:composer/krowinski/php-mysql-replication@v2.0.1
 - pkg:composer/krowinski/php-mysql-replication@v2.0.2
