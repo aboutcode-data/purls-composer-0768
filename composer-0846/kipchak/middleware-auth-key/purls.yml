@@ -38,6 +38,9 @@
 - pkg:composer/kipchak/middleware-auth-key@1.42
 - pkg:composer/kipchak/middleware-auth-key@1.43
 - pkg:composer/kipchak/middleware-auth-key@1.44
+- pkg:composer/kipchak/middleware-auth-key@1.45
+- pkg:composer/kipchak/middleware-auth-key@1.46
+- pkg:composer/kipchak/middleware-auth-key@1.47
 - pkg:composer/kipchak/middleware-auth-key@1.5
 - pkg:composer/kipchak/middleware-auth-key@1.6
 - pkg:composer/kipchak/middleware-auth-key@1.7

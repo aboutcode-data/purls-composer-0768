@@ -13,6 +13,9 @@
 - pkg:composer/kipchak/driver-openai@2.19
 - pkg:composer/kipchak/driver-openai@2.2
 - pkg:composer/kipchak/driver-openai@2.20
+- pkg:composer/kipchak/driver-openai@2.21
+- pkg:composer/kipchak/driver-openai@2.22
+- pkg:composer/kipchak/driver-openai@2.23
 - pkg:composer/kipchak/driver-openai@2.3
 - pkg:composer/kipchak/driver-openai@2.4
 - pkg:composer/kipchak/driver-openai@2.5
