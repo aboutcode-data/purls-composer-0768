@@ -8,3 +8,4 @@
 - pkg:composer/kafka-bus/metadata@v2.3.0
 - pkg:composer/kafka-bus/metadata@v2.3.1
 - pkg:composer/kafka-bus/metadata@v2.3.2
+- pkg:composer/kafka-bus/metadata@v2.4.0
