@@ -51,13 +51,17 @@
 - pkg:composer/litesaml/lightsaml@4.7.0
 - pkg:composer/litesaml/lightsaml@4.7.1
 - pkg:composer/litesaml/lightsaml@4.7.2
+- pkg:composer/litesaml/lightsaml@4.8.0
 - pkg:composer/litesaml/lightsaml@5.0.0
 - pkg:composer/litesaml/lightsaml@5.0.1
 - pkg:composer/litesaml/lightsaml@5.1.0
 - pkg:composer/litesaml/lightsaml@5.1.1
+- pkg:composer/litesaml/lightsaml@5.2.0
 - pkg:composer/litesaml/lightsaml@6.0.0
 - pkg:composer/litesaml/lightsaml@6.0.1
 - pkg:composer/litesaml/lightsaml@6.1.0
+- pkg:composer/litesaml/lightsaml@6.1.1
+- pkg:composer/litesaml/lightsaml@6.2.0
 - pkg:composer/litesaml/lightsaml@v2.3.4
 - pkg:composer/litesaml/lightsaml@v4.0.1
 - pkg:composer/litesaml/lightsaml@v4.0.2
