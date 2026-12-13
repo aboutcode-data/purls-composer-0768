@@ -41,3 +41,7 @@
 - pkg:composer/johannschopplich/kirby-live-preview@2.6.3
 - pkg:composer/johannschopplich/kirby-live-preview@2.7.0
 - pkg:composer/johannschopplich/kirby-live-preview@2.7.1
+- pkg:composer/johannschopplich/kirby-live-preview@2.8.0
+- pkg:composer/johannschopplich/kirby-live-preview@3.0.0
+- pkg:composer/johannschopplich/kirby-live-preview@3.0.1
+- pkg:composer/johannschopplich/kirby-live-preview@3.0.2

@@ -6,3 +6,5 @@
 - pkg:composer/johannschopplich/kirby-deploy-trigger@1.0.5
 - pkg:composer/johannschopplich/kirby-deploy-trigger@1.0.6
 - pkg:composer/johannschopplich/kirby-deploy-trigger@1.1.0
+- pkg:composer/johannschopplich/kirby-deploy-trigger@1.1.1
+- pkg:composer/johannschopplich/kirby-deploy-trigger@2.0.0
