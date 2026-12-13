@@ -1,3 +1,13 @@
 - pkg:composer/lessormq/client@v0.1.0
 - pkg:composer/lessormq/client@v0.2.9
 - pkg:composer/lessormq/client@v0.3.0
+- pkg:composer/lessormq/client@v0.4.1
+- pkg:composer/lessormq/client@v0.4.10
+- pkg:composer/lessormq/client@v0.4.11
+- pkg:composer/lessormq/client@v0.4.12
+- pkg:composer/lessormq/client@v0.4.2
+- pkg:composer/lessormq/client@v0.4.4
+- pkg:composer/lessormq/client@v0.4.5
+- pkg:composer/lessormq/client@v0.4.6
+- pkg:composer/lessormq/client@v0.4.8
+- pkg:composer/lessormq/client@v0.4.9
