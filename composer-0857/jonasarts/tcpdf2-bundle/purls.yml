@@ -5,3 +5,5 @@
 - pkg:composer/jonasarts/tcpdf2-bundle@v8.4.0
 - pkg:composer/jonasarts/tcpdf2-bundle@v8.5.0
 - pkg:composer/jonasarts/tcpdf2-bundle@v8.5.1
+- pkg:composer/jonasarts/tcpdf2-bundle@v8.6.0
+- pkg:composer/jonasarts/tcpdf2-bundle@v9.0.0
