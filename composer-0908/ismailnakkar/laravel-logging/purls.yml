@@ -17,3 +17,4 @@
 - pkg:composer/ismailnakkar/laravel-logging@v4.2.0
 - pkg:composer/ismailnakkar/laravel-logging@v5.0.0
 - pkg:composer/ismailnakkar/laravel-logging@v6.0.0
+- pkg:composer/ismailnakkar/laravel-logging@v7.0.0
