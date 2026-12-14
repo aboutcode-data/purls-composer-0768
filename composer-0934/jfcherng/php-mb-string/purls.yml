@@ -19,3 +19,5 @@
 - pkg:composer/jfcherng/php-mb-string@1.4.8
 - pkg:composer/jfcherng/php-mb-string@2.0.0
 - pkg:composer/jfcherng/php-mb-string@2.0.1
+- pkg:composer/jfcherng/php-mb-string@2.0.2
+- pkg:composer/jfcherng/php-mb-string@2.0.3
