@@ -14,3 +14,4 @@
 - pkg:composer/kuaukutsu/queue-core@0.5.3
 - pkg:composer/kuaukutsu/queue-core@0.5.4
 - pkg:composer/kuaukutsu/queue-core@0.6.1
+- pkg:composer/kuaukutsu/queue-core@0.6.2
