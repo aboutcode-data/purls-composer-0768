@@ -30,6 +30,7 @@
 - pkg:composer/kipchak/driver-git@1.35
 - pkg:composer/kipchak/driver-git@1.36
 - pkg:composer/kipchak/driver-git@1.37
+- pkg:composer/kipchak/driver-git@1.38
 - pkg:composer/kipchak/driver-git@1.4
 - pkg:composer/kipchak/driver-git@1.5
 - pkg:composer/kipchak/driver-git@1.6

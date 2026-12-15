@@ -33,6 +33,7 @@
 - pkg:composer/kipchak/driver-config@1.38
 - pkg:composer/kipchak/driver-config@1.39
 - pkg:composer/kipchak/driver-config@1.4
+- pkg:composer/kipchak/driver-config@1.40
 - pkg:composer/kipchak/driver-config@1.5
 - pkg:composer/kipchak/driver-config@1.6
 - pkg:composer/kipchak/driver-config@1.7
