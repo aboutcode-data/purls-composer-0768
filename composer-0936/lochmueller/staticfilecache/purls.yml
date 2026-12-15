@@ -51,6 +51,9 @@
 - pkg:composer/lochmueller/staticfilecache@15.2.1
 - pkg:composer/lochmueller/staticfilecache@15.2.2
 - pkg:composer/lochmueller/staticfilecache@15.2.3
+- pkg:composer/lochmueller/staticfilecache@15.2.4
+- pkg:composer/lochmueller/staticfilecache@15.2.6
+- pkg:composer/lochmueller/staticfilecache@15.2.7
 - pkg:composer/lochmueller/staticfilecache@16.0.0
 - pkg:composer/lochmueller/staticfilecache@16.0.1
 - pkg:composer/lochmueller/staticfilecache@16.0.2
@@ -62,6 +65,7 @@
 - pkg:composer/lochmueller/staticfilecache@16.2.0
 - pkg:composer/lochmueller/staticfilecache@16.3.0
 - pkg:composer/lochmueller/staticfilecache@16.3.1
+- pkg:composer/lochmueller/staticfilecache@16.3.2
 - pkg:composer/lochmueller/staticfilecache@3.6.0
 - pkg:composer/lochmueller/staticfilecache@3.6.1
 - pkg:composer/lochmueller/staticfilecache@3.6.2
