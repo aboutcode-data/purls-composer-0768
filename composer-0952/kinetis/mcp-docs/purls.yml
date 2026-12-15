@@ -12,6 +12,8 @@
 - pkg:composer/kinetis/mcp-docs@v1.10.3
 - pkg:composer/kinetis/mcp-docs@v1.10.4
 - pkg:composer/kinetis/mcp-docs@v1.10.5
+- pkg:composer/kinetis/mcp-docs@v1.10.6
+- pkg:composer/kinetis/mcp-docs@v1.11.0
 - pkg:composer/kinetis/mcp-docs@v1.2.0
 - pkg:composer/kinetis/mcp-docs@v1.3.0
 - pkg:composer/kinetis/mcp-docs@v1.4.0
