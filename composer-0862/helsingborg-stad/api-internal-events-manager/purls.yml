@@ -2,3 +2,4 @@
 - pkg:composer/helsingborg-stad/api-internal-events-manager@0.1.4
 - pkg:composer/helsingborg-stad/api-internal-events-manager@0.1.5
 - pkg:composer/helsingborg-stad/api-internal-events-manager@0.2.0
+- pkg:composer/helsingborg-stad/api-internal-events-manager@1.0.0
