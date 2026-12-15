@@ -34,3 +34,5 @@
 - pkg:composer/lucinda/nosql-data-access@v5.0.1
 - pkg:composer/lucinda/nosql-data-access@v5.0.2
 - pkg:composer/lucinda/nosql-data-access@v5.0.3
+- pkg:composer/lucinda/nosql-data-access@v5.0.4
+- pkg:composer/lucinda/nosql-data-access@v5.0.5
