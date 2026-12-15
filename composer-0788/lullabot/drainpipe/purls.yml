@@ -74,3 +74,7 @@
 - pkg:composer/lullabot/drainpipe@v6.2.1
 - pkg:composer/lullabot/drainpipe@v6.3.0
 - pkg:composer/lullabot/drainpipe@v6.3.1
+- pkg:composer/lullabot/drainpipe@v6.4.0
+- pkg:composer/lullabot/drainpipe@v6.4.1
+- pkg:composer/lullabot/drainpipe@v6.5.0
+- pkg:composer/lullabot/drainpipe@v6.5.1
