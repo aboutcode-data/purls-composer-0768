@@ -84,6 +84,7 @@
 - pkg:composer/haddowg/json-api-laravel@v2.3.0
 - pkg:composer/haddowg/json-api-laravel@v2.3.1
 - pkg:composer/haddowg/json-api-laravel@v2.30.0
+- pkg:composer/haddowg/json-api-laravel@v2.31.0
 - pkg:composer/haddowg/json-api-laravel@v2.4.0
 - pkg:composer/haddowg/json-api-laravel@v2.4.1
 - pkg:composer/haddowg/json-api-laravel@v2.4.2
