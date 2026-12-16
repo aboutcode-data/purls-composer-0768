@@ -15,3 +15,7 @@
 - pkg:composer/hyperlab/laravel-dimona@2.3.0
 - pkg:composer/hyperlab/laravel-dimona@2.3.1
 - pkg:composer/hyperlab/laravel-dimona@2.4.0
+- pkg:composer/hyperlab/laravel-dimona@3.0.0
+- pkg:composer/hyperlab/laravel-dimona@3.0.1
+- pkg:composer/hyperlab/laravel-dimona@3.1.0
+- pkg:composer/hyperlab/laravel-dimona@3.2.0
