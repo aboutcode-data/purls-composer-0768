@@ -34,3 +34,4 @@
 - pkg:composer/ibexa/core-search@v5.0.7
 - pkg:composer/ibexa/core-search@v5.0.8
 - pkg:composer/ibexa/core-search@v5.0.9
+- pkg:composer/ibexa/core-search@v6.0.0
