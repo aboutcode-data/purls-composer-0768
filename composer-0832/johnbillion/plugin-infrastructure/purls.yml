@@ -49,3 +49,4 @@
 - pkg:composer/johnbillion/plugin-infrastructure@4.0.1
 - pkg:composer/johnbillion/plugin-infrastructure@4.0.2
 - pkg:composer/johnbillion/plugin-infrastructure@4.0.3
+- pkg:composer/johnbillion/plugin-infrastructure@4.1.0
