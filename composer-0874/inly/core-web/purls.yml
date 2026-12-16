@@ -47,6 +47,8 @@
 - pkg:composer/inly/core-web@v0.50.0
 - pkg:composer/inly/core-web@v0.51.0
 - pkg:composer/inly/core-web@v0.52.0
+- pkg:composer/inly/core-web@v0.53.0
+- pkg:composer/inly/core-web@v0.54.0
 - pkg:composer/inly/core-web@v0.6.0
 - pkg:composer/inly/core-web@v0.7.0
 - pkg:composer/inly/core-web@v0.8.0
