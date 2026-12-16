@@ -3,3 +3,4 @@
 - pkg:composer/keboola/vault-api-client@1.0.0
 - pkg:composer/keboola/vault-api-client@1.0.1
 - pkg:composer/keboola/vault-api-client@2.0.0
+- pkg:composer/keboola/vault-api-client@2.1.0
