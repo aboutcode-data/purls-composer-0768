@@ -50,3 +50,5 @@
 - pkg:composer/ibrostudio/laravel-data-objects@1.9.7
 - pkg:composer/ibrostudio/laravel-data-objects@v1.21.2
 - pkg:composer/ibrostudio/laravel-data-objects@v1.22.0
+- pkg:composer/ibrostudio/laravel-data-objects@v1.23.0
+- pkg:composer/ibrostudio/laravel-data-objects@v1.24.0
