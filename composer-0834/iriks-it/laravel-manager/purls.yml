@@ -16,6 +16,9 @@
 - pkg:composer/iriks-it/laravel-manager@v0.16.0
 - pkg:composer/iriks-it/laravel-manager@v0.16.1
 - pkg:composer/iriks-it/laravel-manager@v0.16.2
+- pkg:composer/iriks-it/laravel-manager@v0.16.3
+- pkg:composer/iriks-it/laravel-manager@v0.16.4
+- pkg:composer/iriks-it/laravel-manager@v0.16.5
 - pkg:composer/iriks-it/laravel-manager@v0.2.0
 - pkg:composer/iriks-it/laravel-manager@v0.3.0
 - pkg:composer/iriks-it/laravel-manager@v0.4.0
