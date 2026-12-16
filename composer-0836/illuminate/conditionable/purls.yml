@@ -387,6 +387,7 @@
 - pkg:composer/illuminate/conditionable@v13.44.1
 - pkg:composer/illuminate/conditionable@v13.45.0
 - pkg:composer/illuminate/conditionable@v13.46.0
+- pkg:composer/illuminate/conditionable@v13.47.0
 - pkg:composer/illuminate/conditionable@v13.5.0
 - pkg:composer/illuminate/conditionable@v13.6.0
 - pkg:composer/illuminate/conditionable@v13.7.0
