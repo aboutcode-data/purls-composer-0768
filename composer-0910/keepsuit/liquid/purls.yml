@@ -39,3 +39,4 @@
 - pkg:composer/keepsuit/liquid@v0.8.1
 - pkg:composer/keepsuit/liquid@v0.9.0
 - pkg:composer/keepsuit/liquid@v0.9.1
+- pkg:composer/keepsuit/liquid@v1.0.0-beta.1
