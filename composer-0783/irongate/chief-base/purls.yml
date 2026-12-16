@@ -110,6 +110,7 @@
 - pkg:composer/irongate/chief-base@v0.134.0
 - pkg:composer/irongate/chief-base@v0.135.0
 - pkg:composer/irongate/chief-base@v0.136.0
+- pkg:composer/irongate/chief-base@v0.136.1
 - pkg:composer/irongate/chief-base@v0.14.0
 - pkg:composer/irongate/chief-base@v0.14.1
 - pkg:composer/irongate/chief-base@v0.14.2
