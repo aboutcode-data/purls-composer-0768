@@ -7,3 +7,4 @@
 - pkg:composer/intempt/intempt-php@v3.1.0
 - pkg:composer/intempt/intempt-php@v4.0.0
 - pkg:composer/intempt/intempt-php@v5.0.1
+- pkg:composer/intempt/intempt-php@v5.1.0
