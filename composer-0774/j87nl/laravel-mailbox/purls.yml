@@ -33,6 +33,7 @@
 - pkg:composer/j87nl/laravel-mailbox@v0.19.1
 - pkg:composer/j87nl/laravel-mailbox@v0.19.2
 - pkg:composer/j87nl/laravel-mailbox@v0.19.3
+- pkg:composer/j87nl/laravel-mailbox@v0.19.4
 - pkg:composer/j87nl/laravel-mailbox@v0.6.0
 - pkg:composer/j87nl/laravel-mailbox@v0.7.0
 - pkg:composer/j87nl/laravel-mailbox@v0.7.1
