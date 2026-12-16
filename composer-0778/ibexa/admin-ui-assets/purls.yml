@@ -132,4 +132,5 @@
 - pkg:composer/ibexa/admin-ui-assets@v5.0.7
 - pkg:composer/ibexa/admin-ui-assets@v5.0.8
 - pkg:composer/ibexa/admin-ui-assets@v5.0.9
+- pkg:composer/ibexa/admin-ui-assets@v6.0.0
 - pkg:composer/ibexa/admin-ui-assets@v6.0.0-alpha1
