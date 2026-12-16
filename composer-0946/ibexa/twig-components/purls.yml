@@ -26,3 +26,4 @@
 - pkg:composer/ibexa/twig-components@v5.0.7
 - pkg:composer/ibexa/twig-components@v5.0.8
 - pkg:composer/ibexa/twig-components@v5.0.9
+- pkg:composer/ibexa/twig-components@v6.0.0
