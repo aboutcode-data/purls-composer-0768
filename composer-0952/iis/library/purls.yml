@@ -75,7 +75,9 @@
 - pkg:composer/iis/library@v4.5.15
 - pkg:composer/iis/library@v4.5.16
 - pkg:composer/iis/library@v4.5.18
+- pkg:composer/iis/library@v4.5.19
 - pkg:composer/iis/library@v4.5.2
+- pkg:composer/iis/library@v4.5.20
 - pkg:composer/iis/library@v4.5.3
 - pkg:composer/iis/library@v4.5.4
 - pkg:composer/iis/library@v4.5.5
