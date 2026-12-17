@@ -42,3 +42,4 @@
 - pkg:composer/nativephp/mobile@4.6.1
 - pkg:composer/nativephp/mobile@4.7.0
 - pkg:composer/nativephp/mobile@4.8.0
+- pkg:composer/nativephp/mobile@4.9.0
