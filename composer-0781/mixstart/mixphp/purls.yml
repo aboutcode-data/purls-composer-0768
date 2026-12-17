@@ -55,5 +55,7 @@
 - pkg:composer/mixstart/mixphp@v3.0.16
 - pkg:composer/mixstart/mixphp@v3.0.17
 - pkg:composer/mixstart/mixphp@v3.0.21
+- pkg:composer/mixstart/mixphp@v3.0.27
+- pkg:composer/mixstart/mixphp@v3.0.30
 - pkg:composer/mixstart/mixphp@v3.0.6
 - pkg:composer/mixstart/mixphp@v3.0.7
