@@ -38,6 +38,8 @@
 - pkg:composer/mercadopago/magento2-plugin@3.17.1
 - pkg:composer/mercadopago/magento2-plugin@3.18.0
 - pkg:composer/mercadopago/magento2-plugin@3.19.0
+- pkg:composer/mercadopago/magento2-plugin@3.19.1
+- pkg:composer/mercadopago/magento2-plugin@3.19.2
 - pkg:composer/mercadopago/magento2-plugin@3.3.0
 - pkg:composer/mercadopago/magento2-plugin@3.3.1
 - pkg:composer/mercadopago/magento2-plugin@3.3.4
