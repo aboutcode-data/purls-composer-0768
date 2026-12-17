@@ -3,3 +3,7 @@
 - pkg:composer/masmerise/scrada-php-sdk@1.0.0
 - pkg:composer/masmerise/scrada-php-sdk@1.1.0
 - pkg:composer/masmerise/scrada-php-sdk@1.1.1
+- pkg:composer/masmerise/scrada-php-sdk@2.0.0
+- pkg:composer/masmerise/scrada-php-sdk@2.1.0
+- pkg:composer/masmerise/scrada-php-sdk@2.2.0
+- pkg:composer/masmerise/scrada-php-sdk@2.2.1
