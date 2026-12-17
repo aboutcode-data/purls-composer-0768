@@ -4,3 +4,5 @@
 - pkg:composer/moosylvania/silverstripe-registrationguard@2.0.0
 - pkg:composer/moosylvania/silverstripe-registrationguard@2.1.0
 - pkg:composer/moosylvania/silverstripe-registrationguard@2.1.1
+- pkg:composer/moosylvania/silverstripe-registrationguard@2.1.2
+- pkg:composer/moosylvania/silverstripe-registrationguard@2.1.3
