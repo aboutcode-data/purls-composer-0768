@@ -36,6 +36,10 @@
 - pkg:composer/kiwi-suite/admin-frontend@0.1.41
 - pkg:composer/kiwi-suite/admin-frontend@0.1.42
 - pkg:composer/kiwi-suite/admin-frontend@0.1.43
+- pkg:composer/kiwi-suite/admin-frontend@0.1.44
+- pkg:composer/kiwi-suite/admin-frontend@0.1.45
+- pkg:composer/kiwi-suite/admin-frontend@0.1.46
+- pkg:composer/kiwi-suite/admin-frontend@0.1.47
 - pkg:composer/kiwi-suite/admin-frontend@0.1.5
 - pkg:composer/kiwi-suite/admin-frontend@0.1.6
 - pkg:composer/kiwi-suite/admin-frontend@0.1.7
