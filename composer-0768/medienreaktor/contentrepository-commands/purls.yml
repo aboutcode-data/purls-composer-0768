@@ -1,4 +1,6 @@
 - pkg:composer/medienreaktor/contentrepository-commands@0.1
+- pkg:composer/medienreaktor/contentrepository-commands@0.10.0
+- pkg:composer/medienreaktor/contentrepository-commands@0.11.0
 - pkg:composer/medienreaktor/contentrepository-commands@0.2
 - pkg:composer/medienreaktor/contentrepository-commands@0.3.0
 - pkg:composer/medienreaktor/contentrepository-commands@0.4.0
@@ -7,3 +9,6 @@
 - pkg:composer/medienreaktor/contentrepository-commands@0.6.0
 - pkg:composer/medienreaktor/contentrepository-commands@0.6.1
 - pkg:composer/medienreaktor/contentrepository-commands@0.7.0
+- pkg:composer/medienreaktor/contentrepository-commands@0.7.1
+- pkg:composer/medienreaktor/contentrepository-commands@0.8.0
+- pkg:composer/medienreaktor/contentrepository-commands@0.9.0
