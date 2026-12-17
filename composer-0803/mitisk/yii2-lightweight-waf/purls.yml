@@ -1,3 +1,7 @@
 - pkg:composer/mitisk/yii2-lightweight-waf@v1.0
 - pkg:composer/mitisk/yii2-lightweight-waf@v1.1
 - pkg:composer/mitisk/yii2-lightweight-waf@v2.0
+- pkg:composer/mitisk/yii2-lightweight-waf@v2.1
+- pkg:composer/mitisk/yii2-lightweight-waf@v2.2
+- pkg:composer/mitisk/yii2-lightweight-waf@v2.3
+- pkg:composer/mitisk/yii2-lightweight-waf@v2.3.1
