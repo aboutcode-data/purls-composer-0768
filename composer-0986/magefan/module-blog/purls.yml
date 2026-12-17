@@ -56,6 +56,7 @@
 - pkg:composer/magefan/module-blog@2.12.4
 - pkg:composer/magefan/module-blog@2.13.0
 - pkg:composer/magefan/module-blog@2.13.1
+- pkg:composer/magefan/module-blog@2.17.2
 - pkg:composer/magefan/module-blog@2.2.0
 - pkg:composer/magefan/module-blog@2.2.1
 - pkg:composer/magefan/module-blog@2.2.2
