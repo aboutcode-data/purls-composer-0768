@@ -1,6 +1,7 @@
 - pkg:composer/loppep/peppol-directory-client@v1.0.0
 - pkg:composer/loppep/peppol-directory-client@v1.0.1
 - pkg:composer/loppep/peppol-directory-client@v1.1.0
+- pkg:composer/loppep/peppol-directory-client@v1.10.0
 - pkg:composer/loppep/peppol-directory-client@v1.2.0
 - pkg:composer/loppep/peppol-directory-client@v1.3.0
 - pkg:composer/loppep/peppol-directory-client@v1.4.0
