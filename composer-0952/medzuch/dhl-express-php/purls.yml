@@ -4,3 +4,6 @@
 - pkg:composer/medzuch/dhl-express-php@v0.3.0
 - pkg:composer/medzuch/dhl-express-php@v0.3.1
 - pkg:composer/medzuch/dhl-express-php@v0.3.2
+- pkg:composer/medzuch/dhl-express-php@v0.4.0
+- pkg:composer/medzuch/dhl-express-php@v0.5.0
+- pkg:composer/medzuch/dhl-express-php@v0.5.1
