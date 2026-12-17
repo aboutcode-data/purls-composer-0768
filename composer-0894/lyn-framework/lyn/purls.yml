@@ -1,4 +1,7 @@
 - pkg:composer/lyn-framework/lyn@v0.1.0
+- pkg:composer/lyn-framework/lyn@v0.10.0
+- pkg:composer/lyn-framework/lyn@v0.11.0
+- pkg:composer/lyn-framework/lyn@v0.11.1
 - pkg:composer/lyn-framework/lyn@v0.2.0
 - pkg:composer/lyn-framework/lyn@v0.2.1
 - pkg:composer/lyn-framework/lyn@v0.2.2
