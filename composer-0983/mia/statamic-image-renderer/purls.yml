@@ -23,3 +23,4 @@
 - pkg:composer/mia/statamic-image-renderer@1.0.8
 - pkg:composer/mia/statamic-image-renderer@1.0.9
 - pkg:composer/mia/statamic-image-renderer@2.0.0
+- pkg:composer/mia/statamic-image-renderer@2.1.0
