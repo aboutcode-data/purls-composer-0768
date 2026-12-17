@@ -2,3 +2,5 @@
 - pkg:composer/marcodiperna/filament-queue-monitor@v1.1.0
 - pkg:composer/marcodiperna/filament-queue-monitor@v1.2.0
 - pkg:composer/marcodiperna/filament-queue-monitor@v1.3.0
+- pkg:composer/marcodiperna/filament-queue-monitor@v1.4.0
+- pkg:composer/marcodiperna/filament-queue-monitor@v1.4.1
