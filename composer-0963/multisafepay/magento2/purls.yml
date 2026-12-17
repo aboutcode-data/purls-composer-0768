@@ -74,3 +74,4 @@
 - pkg:composer/multisafepay/magento2@4.3.0
 - pkg:composer/multisafepay/magento2@4.4.0
 - pkg:composer/multisafepay/magento2@4.4.1
+- pkg:composer/multisafepay/magento2@4.4.2
