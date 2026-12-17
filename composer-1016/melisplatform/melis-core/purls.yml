@@ -161,6 +161,9 @@
 - pkg:composer/melisplatform/melis-core@v6.0.14
 - pkg:composer/melisplatform/melis-core@v6.0.15
 - pkg:composer/melisplatform/melis-core@v6.0.16
+- pkg:composer/melisplatform/melis-core@v6.0.17
+- pkg:composer/melisplatform/melis-core@v6.0.18
+- pkg:composer/melisplatform/melis-core@v6.0.19
 - pkg:composer/melisplatform/melis-core@v6.0.2
 - pkg:composer/melisplatform/melis-core@v6.0.3
 - pkg:composer/melisplatform/melis-core@v6.0.4
