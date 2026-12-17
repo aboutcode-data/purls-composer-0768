@@ -13,5 +13,13 @@
 - pkg:composer/musikhood/auth-client-bundle@v0.3.2
 - pkg:composer/musikhood/auth-client-bundle@v0.6.0
 - pkg:composer/musikhood/auth-client-bundle@v0.7.0
+- pkg:composer/musikhood/auth-client-bundle@v0.7.1
 - pkg:composer/musikhood/auth-client-bundle@v0.8.0
 - pkg:composer/musikhood/auth-client-bundle@v0.8.1
+- pkg:composer/musikhood/auth-client-bundle@v0.8.2
+- pkg:composer/musikhood/auth-client-bundle@v0.8.3
+- pkg:composer/musikhood/auth-client-bundle@v0.8.4
+- pkg:composer/musikhood/auth-client-bundle@v0.8.5
+- pkg:composer/musikhood/auth-client-bundle@v0.8.6
+- pkg:composer/musikhood/auth-client-bundle@v0.8.7
+- pkg:composer/musikhood/auth-client-bundle@v0.8.8
