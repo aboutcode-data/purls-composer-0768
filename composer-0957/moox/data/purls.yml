@@ -6,4 +6,10 @@
 - pkg:composer/moox/data@5.0.1-beta
 - pkg:composer/moox/data@5.0.11
 - pkg:composer/moox/data@5.0.12
+- pkg:composer/moox/data@5.1.1
+- pkg:composer/moox/data@5.2.0
+- pkg:composer/moox/data@5.3.0
+- pkg:composer/moox/data@5.3.1
+- pkg:composer/moox/data@5.3.2
+- pkg:composer/moox/data@5.3.3
 - pkg:composer/moox/data@v4.0.0-beta.1
