@@ -1,2 +1,5 @@
 - pkg:composer/methorz/http-problem-details@v1.0.0
 - pkg:composer/methorz/http-problem-details@v1.1.0
+- pkg:composer/methorz/http-problem-details@v1.2.0
+- pkg:composer/methorz/http-problem-details@v1.3.0
+- pkg:composer/methorz/http-problem-details@v1.3.1
