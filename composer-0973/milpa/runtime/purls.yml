@@ -9,6 +9,8 @@
 - pkg:composer/milpa/runtime@v0.15.0
 - pkg:composer/milpa/runtime@v0.16.0
 - pkg:composer/milpa/runtime@v0.17.0
+- pkg:composer/milpa/runtime@v0.18.0
+- pkg:composer/milpa/runtime@v0.18.1
 - pkg:composer/milpa/runtime@v0.2.0
 - pkg:composer/milpa/runtime@v0.3.0
 - pkg:composer/milpa/runtime@v0.3.1
