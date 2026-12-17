@@ -7,3 +7,4 @@
 - pkg:composer/mediawiki/piwik-integration@v3.1.0
 - pkg:composer/mediawiki/piwik-integration@v4.0.0
 - pkg:composer/mediawiki/piwik-integration@v4.0.1
+- pkg:composer/mediawiki/piwik-integration@v5.0.0
