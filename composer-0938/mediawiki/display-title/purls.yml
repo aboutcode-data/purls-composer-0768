@@ -13,3 +13,7 @@
 - pkg:composer/mediawiki/display-title@4.0.3
 - pkg:composer/mediawiki/display-title@4.1.0
 - pkg:composer/mediawiki/display-title@4.2.0
+- pkg:composer/mediawiki/display-title@4.3.0
+- pkg:composer/mediawiki/display-title@4.4.0
+- pkg:composer/mediawiki/display-title@4.5.0
+- pkg:composer/mediawiki/display-title@4.5.1
