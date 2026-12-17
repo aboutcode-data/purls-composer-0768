@@ -17,3 +17,4 @@
 - pkg:composer/moodlehq/moodle-local_codechecker@v5.2.0
 - pkg:composer/moodlehq/moodle-local_codechecker@v5.2.1
 - pkg:composer/moodlehq/moodle-local_codechecker@v5.2.2
+- pkg:composer/moodlehq/moodle-local_codechecker@v5.3.0

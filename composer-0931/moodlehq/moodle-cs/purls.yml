@@ -1,3 +1,4 @@
+- pkg:composer/moodlehq/moodle-cs@v3.10.0
 - pkg:composer/moodlehq/moodle-cs@v3.2.0
 - pkg:composer/moodlehq/moodle-cs@v3.2.0-beta
 - pkg:composer/moodlehq/moodle-cs@v3.2.1
