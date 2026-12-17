@@ -12,6 +12,7 @@
 - pkg:composer/mikk3lro/atomix-databases@0.2.2
 - pkg:composer/mikk3lro/atomix-databases@0.3.0
 - pkg:composer/mikk3lro/atomix-databases@0.4.0
+- pkg:composer/mikk3lro/atomix-databases@v0.10.0
 - pkg:composer/mikk3lro/atomix-databases@v0.4.1
 - pkg:composer/mikk3lro/atomix-databases@v0.4.2
 - pkg:composer/mikk3lro/atomix-databases@v0.5.0
