@@ -64,3 +64,4 @@
 - pkg:composer/leafs/cli@v5.0.8
 - pkg:composer/leafs/cli@v5.0.9
 - pkg:composer/leafs/cli@v5.1.0
+- pkg:composer/leafs/cli@v5.2.0
