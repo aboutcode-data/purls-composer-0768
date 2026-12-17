@@ -66,6 +66,8 @@
 - pkg:composer/messagebird/sdk@v0.15.0
 - pkg:composer/messagebird/sdk@v0.150.0
 - pkg:composer/messagebird/sdk@v0.151.0
+- pkg:composer/messagebird/sdk@v0.152.0
+- pkg:composer/messagebird/sdk@v0.153.0
 - pkg:composer/messagebird/sdk@v0.16.0
 - pkg:composer/messagebird/sdk@v0.16.1
 - pkg:composer/messagebird/sdk@v0.17.0
