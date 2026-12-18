@@ -48,6 +48,7 @@
 - pkg:composer/orchestra/sidekick@v1.2.21
 - pkg:composer/orchestra/sidekick@v1.2.22
 - pkg:composer/orchestra/sidekick@v1.2.23
+- pkg:composer/orchestra/sidekick@v1.2.24
 - pkg:composer/orchestra/sidekick@v1.2.3
 - pkg:composer/orchestra/sidekick@v1.2.4
 - pkg:composer/orchestra/sidekick@v1.2.5
