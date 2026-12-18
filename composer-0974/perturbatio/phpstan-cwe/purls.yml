@@ -1,0 +1,3 @@
+- pkg:composer/perturbatio/phpstan-cwe@v1.0.0
+- pkg:composer/perturbatio/phpstan-cwe@v1.1.0
+- pkg:composer/perturbatio/phpstan-cwe@v1.2.0

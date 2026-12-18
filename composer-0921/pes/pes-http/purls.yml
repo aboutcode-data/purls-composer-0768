@@ -1,3 +1,8 @@
 - pkg:composer/pes/pes-http@v8.27.0
 - pkg:composer/pes/pes-http@v8.27.1
 - pkg:composer/pes/pes-http@v8.27.2
+- pkg:composer/pes/pes-http@v8.27.3
+- pkg:composer/pes/pes-http@v8.28.0
+- pkg:composer/pes/pes-http@v8.29.0
+- pkg:composer/pes/pes-http@v8.29.1
+- pkg:composer/pes/pes-http@v8.30.0
