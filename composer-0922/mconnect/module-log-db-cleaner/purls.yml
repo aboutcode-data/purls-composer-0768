@@ -1,1 +1,2 @@
 - pkg:composer/mconnect/module-log-db-cleaner@1.0.0
+- pkg:composer/mconnect/module-log-db-cleaner@1.0.1
