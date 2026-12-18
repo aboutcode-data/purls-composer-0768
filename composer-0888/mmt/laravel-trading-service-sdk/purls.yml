@@ -24,3 +24,4 @@
 - pkg:composer/mmt/laravel-trading-service-sdk@v5.0.0.0
 - pkg:composer/mmt/laravel-trading-service-sdk@v5.1.0.0
 - pkg:composer/mmt/laravel-trading-service-sdk@v5.2.0.0
+- pkg:composer/mmt/laravel-trading-service-sdk@v5.2.1.0
