@@ -23,3 +23,6 @@
 - pkg:composer/open-dxp/opendxp@v1.5.4
 - pkg:composer/open-dxp/opendxp@v1.5.5
 - pkg:composer/open-dxp/opendxp@v1.5.6
+- pkg:composer/open-dxp/opendxp@v1.5.7
+- pkg:composer/open-dxp/opendxp@v1.5.8
+- pkg:composer/open-dxp/opendxp@v1.5.9
