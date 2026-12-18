@@ -18,3 +18,5 @@
 - pkg:composer/notagil/integration-sdk@v0.4.5
 - pkg:composer/notagil/integration-sdk@v0.4.6
 - pkg:composer/notagil/integration-sdk@v0.5.0
+- pkg:composer/notagil/integration-sdk@v0.6.0
+- pkg:composer/notagil/integration-sdk@v0.6.1
