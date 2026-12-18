@@ -22,3 +22,4 @@
 - pkg:composer/nl.idaas/openid-server@v0.4.2
 - pkg:composer/nl.idaas/openid-server@v0.4.3
 - pkg:composer/nl.idaas/openid-server@v0.4.4
+- pkg:composer/nl.idaas/openid-server@v0.4.5
