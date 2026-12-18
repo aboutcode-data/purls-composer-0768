@@ -21,3 +21,4 @@
 - pkg:composer/pdffiller/laravel-queue-qless@v1.8.2
 - pkg:composer/pdffiller/laravel-queue-qless@v1.9.0
 - pkg:composer/pdffiller/laravel-queue-qless@v1.9.1
+- pkg:composer/pdffiller/laravel-queue-qless@v2.0.0
