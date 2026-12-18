@@ -6,3 +6,5 @@
 - pkg:composer/mibtech/foundry-bundle@v0.6.0
 - pkg:composer/mibtech/foundry-bundle@v0.7.0
 - pkg:composer/mibtech/foundry-bundle@v0.7.1
+- pkg:composer/mibtech/foundry-bundle@v0.7.2
+- pkg:composer/mibtech/foundry-bundle@v0.8.0
