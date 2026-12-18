@@ -426,6 +426,7 @@
 - pkg:composer/neos/utility-unicode@8.3.21
 - pkg:composer/neos/utility-unicode@8.3.22
 - pkg:composer/neos/utility-unicode@8.3.23
+- pkg:composer/neos/utility-unicode@8.3.24
 - pkg:composer/neos/utility-unicode@8.3.3
 - pkg:composer/neos/utility-unicode@8.3.4
 - pkg:composer/neos/utility-unicode@8.3.5
@@ -442,6 +443,7 @@
 - pkg:composer/neos/utility-unicode@8.4.6
 - pkg:composer/neos/utility-unicode@8.4.7
 - pkg:composer/neos/utility-unicode@8.4.8
+- pkg:composer/neos/utility-unicode@8.4.9
 - pkg:composer/neos/utility-unicode@9.0.0
 - pkg:composer/neos/utility-unicode@9.0.0-beta1
 - pkg:composer/neos/utility-unicode@9.0.0-beta10
@@ -460,6 +462,7 @@
 - pkg:composer/neos/utility-unicode@9.0.1
 - pkg:composer/neos/utility-unicode@9.0.10
 - pkg:composer/neos/utility-unicode@9.0.11
+- pkg:composer/neos/utility-unicode@9.0.12
 - pkg:composer/neos/utility-unicode@9.0.2
 - pkg:composer/neos/utility-unicode@9.0.3
 - pkg:composer/neos/utility-unicode@9.0.4
@@ -475,6 +478,7 @@
 - pkg:composer/neos/utility-unicode@9.1.4
 - pkg:composer/neos/utility-unicode@9.1.5
 - pkg:composer/neos/utility-unicode@9.1.6
+- pkg:composer/neos/utility-unicode@9.1.7
 - pkg:composer/neos/utility-unicode@9.2.0
 - pkg:composer/neos/utility-unicode@9.2.0-beta1
 - pkg:composer/neos/utility-unicode@9.2.0-beta2
@@ -486,3 +490,4 @@
 - pkg:composer/neos/utility-unicode@9.2.2
 - pkg:composer/neos/utility-unicode@9.2.3
 - pkg:composer/neos/utility-unicode@9.2.4
+- pkg:composer/neos/utility-unicode@9.2.5
