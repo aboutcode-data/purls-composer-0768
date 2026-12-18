@@ -10,3 +10,4 @@
 - pkg:composer/nordsec/status-checker@2.0.1
 - pkg:composer/nordsec/status-checker@2.1.0
 - pkg:composer/nordsec/status-checker@2.1.1
+- pkg:composer/nordsec/status-checker@2.2.0
