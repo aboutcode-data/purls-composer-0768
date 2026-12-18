@@ -12,6 +12,9 @@
 - pkg:composer/nothingworks/blade-svg@1.1.0
 - pkg:composer/nothingworks/blade-svg@1.1.1
 - pkg:composer/nothingworks/blade-svg@1.1.2
+- pkg:composer/nothingworks/blade-svg@1.10.0
+- pkg:composer/nothingworks/blade-svg@1.10.1
+- pkg:composer/nothingworks/blade-svg@1.11.0
 - pkg:composer/nothingworks/blade-svg@1.2.0
 - pkg:composer/nothingworks/blade-svg@1.2.1
 - pkg:composer/nothingworks/blade-svg@1.2.2
@@ -29,6 +32,9 @@
 - pkg:composer/nothingworks/blade-svg@1.7.1
 - pkg:composer/nothingworks/blade-svg@1.7.2
 - pkg:composer/nothingworks/blade-svg@1.8.0
+- pkg:composer/nothingworks/blade-svg@1.8.1
+- pkg:composer/nothingworks/blade-svg@1.9.0
+- pkg:composer/nothingworks/blade-svg@1.9.1
 - pkg:composer/nothingworks/blade-svg@v0.1.0
 - pkg:composer/nothingworks/blade-svg@v0.1.1
 - pkg:composer/nothingworks/blade-svg@v0.2.0
