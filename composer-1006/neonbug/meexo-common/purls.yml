@@ -59,6 +59,8 @@
 - pkg:composer/neonbug/meexo-common@0.5.8
 - pkg:composer/neonbug/meexo-common@0.5.9
 - pkg:composer/neonbug/meexo-common@0.6.0
+- pkg:composer/neonbug/meexo-common@0.6.1
+- pkg:composer/neonbug/meexo-common@0.6.2
 - pkg:composer/neonbug/meexo-common@1.0.0
 - pkg:composer/neonbug/meexo-common@1.0.1
 - pkg:composer/neonbug/meexo-common@1.0.10
@@ -78,6 +80,7 @@
 - pkg:composer/neonbug/meexo-common@1.0.23
 - pkg:composer/neonbug/meexo-common@1.0.24
 - pkg:composer/neonbug/meexo-common@1.0.25
+- pkg:composer/neonbug/meexo-common@1.0.26
 - pkg:composer/neonbug/meexo-common@1.0.3
 - pkg:composer/neonbug/meexo-common@1.0.4
 - pkg:composer/neonbug/meexo-common@1.0.5
