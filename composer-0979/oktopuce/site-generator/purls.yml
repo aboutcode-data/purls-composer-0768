@@ -12,3 +12,6 @@
 - pkg:composer/oktopuce/site-generator@3.2.4
 - pkg:composer/oktopuce/site-generator@3.2.6
 - pkg:composer/oktopuce/site-generator@3.2.7
+- pkg:composer/oktopuce/site-generator@4.0.0
+- pkg:composer/oktopuce/site-generator@4.0.2
+- pkg:composer/oktopuce/site-generator@4.0.3
