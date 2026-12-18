@@ -24,3 +24,4 @@
 - pkg:composer/osmaviation/recaptcha@2.3.2
 - pkg:composer/osmaviation/recaptcha@2.3.3
 - pkg:composer/osmaviation/recaptcha@2.3.4
+- pkg:composer/osmaviation/recaptcha@2.4.0
