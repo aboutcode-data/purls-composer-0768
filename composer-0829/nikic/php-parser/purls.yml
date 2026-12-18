@@ -100,6 +100,7 @@
 - pkg:composer/nikic/php-parser@v5.0.1
 - pkg:composer/nikic/php-parser@v5.0.2
 - pkg:composer/nikic/php-parser@v5.1.0
+- pkg:composer/nikic/php-parser@v5.10.0
 - pkg:composer/nikic/php-parser@v5.2.0
 - pkg:composer/nikic/php-parser@v5.3.0
 - pkg:composer/nikic/php-parser@v5.3.1
