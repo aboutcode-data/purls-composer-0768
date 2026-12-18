@@ -1,1 +1,4 @@
+- pkg:composer/magento/magento-zf-db@1.0.0
 - pkg:composer/magento/magento-zf-db@3.21.0
+- pkg:composer/magento/magento-zf-db@3.22.0
+- pkg:composer/magento/magento-zf-db@3.22.1
