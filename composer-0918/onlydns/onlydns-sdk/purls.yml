@@ -1,3 +1,5 @@
 - pkg:composer/onlydns/onlydns-sdk@1.0.1
 - pkg:composer/onlydns/onlydns-sdk@1.0.2
+- pkg:composer/onlydns/onlydns-sdk@1.1.0
+- pkg:composer/onlydns/onlydns-sdk@1.2.0
 - pkg:composer/onlydns/onlydns-sdk@v1.0.0
