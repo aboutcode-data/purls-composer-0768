@@ -20,6 +20,11 @@
 - pkg:composer/oceancodex/wpsp-lite@12.1.80
 - pkg:composer/oceancodex/wpsp-lite@12.1.81
 - pkg:composer/oceancodex/wpsp-lite@12.1.82
+- pkg:composer/oceancodex/wpsp-lite@12.1.83
+- pkg:composer/oceancodex/wpsp-lite@12.1.84
+- pkg:composer/oceancodex/wpsp-lite@12.1.85
+- pkg:composer/oceancodex/wpsp-lite@12.1.86
+- pkg:composer/oceancodex/wpsp-lite@12.1.88
 - pkg:composer/oceancodex/wpsp-lite@13.1.61
 - pkg:composer/oceancodex/wpsp-lite@13.1.63
 - pkg:composer/oceancodex/wpsp-lite@13.1.64
@@ -41,3 +46,8 @@
 - pkg:composer/oceancodex/wpsp-lite@13.1.80
 - pkg:composer/oceancodex/wpsp-lite@13.1.81
 - pkg:composer/oceancodex/wpsp-lite@13.1.82
+- pkg:composer/oceancodex/wpsp-lite@13.1.83
+- pkg:composer/oceancodex/wpsp-lite@13.1.84
+- pkg:composer/oceancodex/wpsp-lite@13.1.85
+- pkg:composer/oceancodex/wpsp-lite@13.1.86
+- pkg:composer/oceancodex/wpsp-lite@13.1.88
