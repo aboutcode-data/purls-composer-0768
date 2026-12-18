@@ -1,3 +1,4 @@
 - pkg:composer/payriff/payriff-php@v0.1.0
 - pkg:composer/payriff/payriff-php@v0.1.1
 - pkg:composer/payriff/payriff-php@v0.2.0
+- pkg:composer/payriff/payriff-php@v0.3.0
