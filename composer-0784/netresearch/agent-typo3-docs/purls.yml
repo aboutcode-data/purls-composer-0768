@@ -41,6 +41,7 @@
 - pkg:composer/netresearch/agent-typo3-docs@v2.20.11
 - pkg:composer/netresearch/agent-typo3-docs@v2.20.12
 - pkg:composer/netresearch/agent-typo3-docs@v2.20.13
+- pkg:composer/netresearch/agent-typo3-docs@v2.20.14
 - pkg:composer/netresearch/agent-typo3-docs@v2.20.2
 - pkg:composer/netresearch/agent-typo3-docs@v2.20.3
 - pkg:composer/netresearch/agent-typo3-docs@v2.20.4
