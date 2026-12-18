@@ -1,4 +1,5 @@
 - pkg:composer/oliweb/laravel-cap@1.21.1
+- pkg:composer/oliweb/laravel-cap@1.21.2
 - pkg:composer/oliweb/laravel-cap@1.4.0
 - pkg:composer/oliweb/laravel-cap@v1.0.0
 - pkg:composer/oliweb/laravel-cap@v1.1.0
@@ -14,6 +15,7 @@
 - pkg:composer/oliweb/laravel-cap@v1.2.0
 - pkg:composer/oliweb/laravel-cap@v1.20.0
 - pkg:composer/oliweb/laravel-cap@v1.21.0
+- pkg:composer/oliweb/laravel-cap@v1.22.0
 - pkg:composer/oliweb/laravel-cap@v1.3.0
 - pkg:composer/oliweb/laravel-cap@v1.5.1
 - pkg:composer/oliweb/laravel-cap@v1.5.2
