@@ -39,6 +39,7 @@
 - pkg:composer/middag-io/wordpress@v2.0.0-rc.12
 - pkg:composer/middag-io/wordpress@v2.0.0-rc.13
 - pkg:composer/middag-io/wordpress@v2.0.0-rc.14
+- pkg:composer/middag-io/wordpress@v2.0.0-rc.15
 - pkg:composer/middag-io/wordpress@v2.0.0-rc.2
 - pkg:composer/middag-io/wordpress@v2.0.0-rc.3
 - pkg:composer/middag-io/wordpress@v2.0.0-rc.4
