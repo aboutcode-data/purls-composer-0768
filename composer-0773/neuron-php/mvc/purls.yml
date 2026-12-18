@@ -126,6 +126,7 @@
 - pkg:composer/neuron-php/mvc@0.9.59
 - pkg:composer/neuron-php/mvc@0.9.6
 - pkg:composer/neuron-php/mvc@0.9.60
+- pkg:composer/neuron-php/mvc@0.9.61
 - pkg:composer/neuron-php/mvc@0.9.7
 - pkg:composer/neuron-php/mvc@0.9.8
 - pkg:composer/neuron-php/mvc@0.9.9
