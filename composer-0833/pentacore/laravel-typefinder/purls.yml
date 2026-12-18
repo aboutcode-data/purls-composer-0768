@@ -32,6 +32,17 @@
 - pkg:composer/pentacore/laravel-typefinder@8.4.0
 - pkg:composer/pentacore/laravel-typefinder@8.4.1
 - pkg:composer/pentacore/laravel-typefinder@8.4.2
+- pkg:composer/pentacore/laravel-typefinder@8.5.0
+- pkg:composer/pentacore/laravel-typefinder@8.6.0
+- pkg:composer/pentacore/laravel-typefinder@8.7.0
+- pkg:composer/pentacore/laravel-typefinder@8.7.1
+- pkg:composer/pentacore/laravel-typefinder@8.7.2
+- pkg:composer/pentacore/laravel-typefinder@8.7.3
+- pkg:composer/pentacore/laravel-typefinder@8.7.4
+- pkg:composer/pentacore/laravel-typefinder@8.7.5
+- pkg:composer/pentacore/laravel-typefinder@8.7.6
+- pkg:composer/pentacore/laravel-typefinder@8.8.0
+- pkg:composer/pentacore/laravel-typefinder@8.8.1
 - pkg:composer/pentacore/laravel-typefinder@v1.0.0
 - pkg:composer/pentacore/laravel-typefinder@v1.0.1
 - pkg:composer/pentacore/laravel-typefinder@v1.1.0
