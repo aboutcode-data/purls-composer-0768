@@ -290,6 +290,7 @@
 - pkg:composer/ouitoulia/skenografia@2.42.5
 - pkg:composer/ouitoulia/skenografia@2.42.6
 - pkg:composer/ouitoulia/skenografia@2.42.7
+- pkg:composer/ouitoulia/skenografia@2.43.0
 - pkg:composer/ouitoulia/skenografia@2.5.0
 - pkg:composer/ouitoulia/skenografia@2.5.1
 - pkg:composer/ouitoulia/skenografia@2.5.3
@@ -308,3 +309,7 @@
 - pkg:composer/ouitoulia/skenografia@2.8.2
 - pkg:composer/ouitoulia/skenografia@2.9.0
 - pkg:composer/ouitoulia/skenografia@2.9.2
+- pkg:composer/ouitoulia/skenografia@3.0.0
+- pkg:composer/ouitoulia/skenografia@3.1.0
+- pkg:composer/ouitoulia/skenografia@3.1.1
+- pkg:composer/ouitoulia/skenografia@3.1.2
