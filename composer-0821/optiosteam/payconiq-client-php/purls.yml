@@ -12,3 +12,7 @@
 - pkg:composer/optiosteam/payconiq-client-php@2.0.1
 - pkg:composer/optiosteam/payconiq-client-php@2.0.2
 - pkg:composer/optiosteam/payconiq-client-php@2.1.1
+- pkg:composer/optiosteam/payconiq-client-php@2.2.0
+- pkg:composer/optiosteam/payconiq-client-php@2.3.0
+- pkg:composer/optiosteam/payconiq-client-php@2.4.0
+- pkg:composer/optiosteam/payconiq-client-php@3.0.0-RC1
