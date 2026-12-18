@@ -28,3 +28,4 @@
 - pkg:composer/nzo/elastic-query-bundle@v3.0.2
 - pkg:composer/nzo/elastic-query-bundle@v3.1.0
 - pkg:composer/nzo/elastic-query-bundle@v3.1.1
+- pkg:composer/nzo/elastic-query-bundle@v4.0.0
