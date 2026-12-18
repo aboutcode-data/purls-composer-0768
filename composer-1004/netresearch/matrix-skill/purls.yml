@@ -44,3 +44,10 @@
 - pkg:composer/netresearch/matrix-skill@v4.4.0
 - pkg:composer/netresearch/matrix-skill@v4.4.1
 - pkg:composer/netresearch/matrix-skill@v4.4.2
+- pkg:composer/netresearch/matrix-skill@v5.0.0
+- pkg:composer/netresearch/matrix-skill@v6.0.0
+- pkg:composer/netresearch/matrix-skill@v6.0.1
+- pkg:composer/netresearch/matrix-skill@v6.1.0
+- pkg:composer/netresearch/matrix-skill@v6.1.1
+- pkg:composer/netresearch/matrix-skill@v6.2.0
+- pkg:composer/netresearch/matrix-skill@v6.2.1

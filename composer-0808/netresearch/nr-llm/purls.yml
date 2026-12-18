@@ -126,6 +126,11 @@
 - pkg:composer/netresearch/nr-llm@v0.53.0
 - pkg:composer/netresearch/nr-llm@v0.54.0
 - pkg:composer/netresearch/nr-llm@v0.55.0
+- pkg:composer/netresearch/nr-llm@v0.55.1
+- pkg:composer/netresearch/nr-llm@v0.55.2
+- pkg:composer/netresearch/nr-llm@v0.55.3
+- pkg:composer/netresearch/nr-llm@v0.55.4
+- pkg:composer/netresearch/nr-llm@v0.55.5
 - pkg:composer/netresearch/nr-llm@v0.6.0
 - pkg:composer/netresearch/nr-llm@v0.7.0
 - pkg:composer/netresearch/nr-llm@v0.8.0
