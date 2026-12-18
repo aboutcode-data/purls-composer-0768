@@ -94,7 +94,13 @@
 - pkg:composer/pantono/authentication@1.0.182
 - pkg:composer/pantono/authentication@1.0.183
 - pkg:composer/pantono/authentication@1.0.184
+- pkg:composer/pantono/authentication@1.0.185
+- pkg:composer/pantono/authentication@1.0.186
+- pkg:composer/pantono/authentication@1.0.187
+- pkg:composer/pantono/authentication@1.0.188
+- pkg:composer/pantono/authentication@1.0.189
 - pkg:composer/pantono/authentication@1.0.19
+- pkg:composer/pantono/authentication@1.0.190
 - pkg:composer/pantono/authentication@1.0.2
 - pkg:composer/pantono/authentication@1.0.20
 - pkg:composer/pantono/authentication@1.0.21
