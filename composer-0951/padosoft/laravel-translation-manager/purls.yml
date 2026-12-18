@@ -21,6 +21,8 @@
 - pkg:composer/padosoft/laravel-translation-manager@2.5.0
 - pkg:composer/padosoft/laravel-translation-manager@2.6.0
 - pkg:composer/padosoft/laravel-translation-manager@2.7.0
+- pkg:composer/padosoft/laravel-translation-manager@2.7.1
+- pkg:composer/padosoft/laravel-translation-manager@2.8.0
 - pkg:composer/padosoft/laravel-translation-manager@v0.1.0
 - pkg:composer/padosoft/laravel-translation-manager@v0.1.1
 - pkg:composer/padosoft/laravel-translation-manager@v0.1.2
