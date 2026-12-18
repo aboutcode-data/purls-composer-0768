@@ -84,6 +84,11 @@
 - pkg:composer/noerd/noerd@v0.17.5
 - pkg:composer/noerd/noerd@v0.18.0
 - pkg:composer/noerd/noerd@v0.18.1
+- pkg:composer/noerd/noerd@v0.18.10
+- pkg:composer/noerd/noerd@v0.18.11
+- pkg:composer/noerd/noerd@v0.18.12
+- pkg:composer/noerd/noerd@v0.18.13
+- pkg:composer/noerd/noerd@v0.18.14
 - pkg:composer/noerd/noerd@v0.18.2
 - pkg:composer/noerd/noerd@v0.18.3
 - pkg:composer/noerd/noerd@v0.18.4
@@ -91,6 +96,7 @@
 - pkg:composer/noerd/noerd@v0.18.6
 - pkg:composer/noerd/noerd@v0.18.7
 - pkg:composer/noerd/noerd@v0.18.8
+- pkg:composer/noerd/noerd@v0.18.9
 - pkg:composer/noerd/noerd@v0.2.1
 - pkg:composer/noerd/noerd@v0.2.10
 - pkg:composer/noerd/noerd@v0.2.11

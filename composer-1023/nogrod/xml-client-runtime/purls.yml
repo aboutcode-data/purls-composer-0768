@@ -23,3 +23,5 @@
 - pkg:composer/nogrod/xml-client-runtime@v0.7.0
 - pkg:composer/nogrod/xml-client-runtime@v0.7.1
 - pkg:composer/nogrod/xml-client-runtime@v0.7.2
+- pkg:composer/nogrod/xml-client-runtime@v0.7.3
+- pkg:composer/nogrod/xml-client-runtime@v0.7.4
