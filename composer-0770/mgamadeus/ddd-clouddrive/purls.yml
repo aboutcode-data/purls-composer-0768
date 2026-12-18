@@ -125,6 +125,8 @@
 - pkg:composer/mgamadeus/ddd-clouddrive@2.24.1
 - pkg:composer/mgamadeus/ddd-clouddrive@2.25.0
 - pkg:composer/mgamadeus/ddd-clouddrive@2.26.0
+- pkg:composer/mgamadeus/ddd-clouddrive@2.27.0
+- pkg:composer/mgamadeus/ddd-clouddrive@2.28.0
 - pkg:composer/mgamadeus/ddd-clouddrive@2.3.0
 - pkg:composer/mgamadeus/ddd-clouddrive@2.4.0
 - pkg:composer/mgamadeus/ddd-clouddrive@2.5.0
