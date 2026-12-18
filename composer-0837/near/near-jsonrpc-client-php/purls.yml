@@ -4,7 +4,14 @@
 - pkg:composer/near/near-jsonrpc-client-php@v0.1.11
 - pkg:composer/near/near-jsonrpc-client-php@v0.1.12
 - pkg:composer/near/near-jsonrpc-client-php@v0.1.13
+- pkg:composer/near/near-jsonrpc-client-php@v0.1.14
+- pkg:composer/near/near-jsonrpc-client-php@v0.1.15
+- pkg:composer/near/near-jsonrpc-client-php@v0.1.16
+- pkg:composer/near/near-jsonrpc-client-php@v0.1.17
+- pkg:composer/near/near-jsonrpc-client-php@v0.1.18
+- pkg:composer/near/near-jsonrpc-client-php@v0.1.19
 - pkg:composer/near/near-jsonrpc-client-php@v0.1.2
+- pkg:composer/near/near-jsonrpc-client-php@v0.1.20
 - pkg:composer/near/near-jsonrpc-client-php@v0.1.3
 - pkg:composer/near/near-jsonrpc-client-php@v0.1.4
 - pkg:composer/near/near-jsonrpc-client-php@v0.1.5
