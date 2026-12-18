@@ -18,3 +18,8 @@
 - pkg:composer/peron/laravel5-amazon-mws@4.1.0
 - pkg:composer/peron/laravel5-amazon-mws@4.2.0
 - pkg:composer/peron/laravel5-amazon-mws@5.0.0
+- pkg:composer/peron/laravel5-amazon-mws@6.0.0
+- pkg:composer/peron/laravel5-amazon-mws@6.0.1
+- pkg:composer/peron/laravel5-amazon-mws@6.0.2
+- pkg:composer/peron/laravel5-amazon-mws@6.0.3
+- pkg:composer/peron/laravel5-amazon-mws@6.1.0
