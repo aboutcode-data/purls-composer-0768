@@ -14,3 +14,7 @@
 - pkg:composer/nvl/payments@v7.5.0
 - pkg:composer/nvl/payments@v7.6.0
 - pkg:composer/nvl/payments@v7.7.0
+- pkg:composer/nvl/payments@v7.7.1
+- pkg:composer/nvl/payments@v8.0.0
+- pkg:composer/nvl/payments@v8.0.1
+- pkg:composer/nvl/payments@v8.1.0
