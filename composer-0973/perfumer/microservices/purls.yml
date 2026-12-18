@@ -61,3 +61,4 @@
 - pkg:composer/perfumer/microservices@v5.5.1
 - pkg:composer/perfumer/microservices@v5.5.2
 - pkg:composer/perfumer/microservices@v5.6.0
+- pkg:composer/perfumer/microservices@v5.6.1
