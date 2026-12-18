@@ -1,3 +1,5 @@
 - pkg:composer/o3-shop/paypal-checkout@v1.0.0
 - pkg:composer/o3-shop/paypal-checkout@v1.0.1
 - pkg:composer/o3-shop/paypal-checkout@v1.7.0
+- pkg:composer/o3-shop/paypal-checkout@v1.7.1
+- pkg:composer/o3-shop/paypal-checkout@v2.0.0-beta1
