@@ -261,3 +261,4 @@
 - pkg:composer/pestphp/pest@v5.3.5
 - pkg:composer/pestphp/pest@v5.3.6
 - pkg:composer/pestphp/pest@v5.3.7
+- pkg:composer/pestphp/pest@v5.4.0
