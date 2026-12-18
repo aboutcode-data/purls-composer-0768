@@ -1122,6 +1122,7 @@
 - pkg:composer/oat-sa/tao-core@v56.17.1
 - pkg:composer/oat-sa/tao-core@v56.18.0
 - pkg:composer/oat-sa/tao-core@v56.18.1
+- pkg:composer/oat-sa/tao-core@v56.18.2
 - pkg:composer/oat-sa/tao-core@v56.2.0
 - pkg:composer/oat-sa/tao-core@v56.2.1
 - pkg:composer/oat-sa/tao-core@v56.2.2
