@@ -33,6 +33,8 @@
 - pkg:composer/open-telemetry/opentelemetry-auto-laravel@1.1.1
 - pkg:composer/open-telemetry/opentelemetry-auto-laravel@1.10.0
 - pkg:composer/open-telemetry/opentelemetry-auto-laravel@1.10.0-beta1
+- pkg:composer/open-telemetry/opentelemetry-auto-laravel@1.11.0
+- pkg:composer/open-telemetry/opentelemetry-auto-laravel@1.12.0
 - pkg:composer/open-telemetry/opentelemetry-auto-laravel@1.2.0
 - pkg:composer/open-telemetry/opentelemetry-auto-laravel@1.2.1
 - pkg:composer/open-telemetry/opentelemetry-auto-laravel@1.2.2

@@ -10,3 +10,4 @@
 - pkg:composer/open-telemetry/opentelemetry-auto-guzzle@1.3.0
 - pkg:composer/open-telemetry/opentelemetry-auto-guzzle@1.4.0
 - pkg:composer/open-telemetry/opentelemetry-auto-guzzle@1.5.0
+- pkg:composer/open-telemetry/opentelemetry-auto-guzzle@1.5.1
