@@ -50,6 +50,8 @@
 - pkg:composer/larabug/larabug@3.8.2
 - pkg:composer/larabug/larabug@3.8.3
 - pkg:composer/larabug/larabug@3.8.4
+- pkg:composer/larabug/larabug@3.9.0
+- pkg:composer/larabug/larabug@3.9.1
 - pkg:composer/larabug/larabug@4.0.0
 - pkg:composer/larabug/larabug@4.0.0-beta.1
 - pkg:composer/larabug/larabug@4.0.0-beta.10
@@ -83,3 +85,5 @@
 - pkg:composer/larabug/larabug@4.2.0
 - pkg:composer/larabug/larabug@4.2.1
 - pkg:composer/larabug/larabug@4.3.0
+- pkg:composer/larabug/larabug@4.4.0
+- pkg:composer/larabug/larabug@4.4.1
