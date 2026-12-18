@@ -9,3 +9,5 @@
 - pkg:composer/padosoft/laravel-ai-finops@v1.6.1
 - pkg:composer/padosoft/laravel-ai-finops@v1.6.2
 - pkg:composer/padosoft/laravel-ai-finops@v1.7.0
+- pkg:composer/padosoft/laravel-ai-finops@v2.0.0
+- pkg:composer/padosoft/laravel-ai-finops@v2.0.1
