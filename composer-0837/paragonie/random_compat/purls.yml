@@ -48,6 +48,7 @@
 - pkg:composer/paragonie/random_compat@v2.0.2
 - pkg:composer/paragonie/random_compat@v2.0.20
 - pkg:composer/paragonie/random_compat@v2.0.21
+- pkg:composer/paragonie/random_compat@v2.0.22
 - pkg:composer/paragonie/random_compat@v2.0.3
 - pkg:composer/paragonie/random_compat@v2.0.4
 - pkg:composer/paragonie/random_compat@v2.0.5
