@@ -473,7 +473,10 @@
 - pkg:composer/remotion/lambda@4.0.545
 - pkg:composer/remotion/lambda@4.0.546
 - pkg:composer/remotion/lambda@4.0.547
+- pkg:composer/remotion/lambda@4.0.548
+- pkg:composer/remotion/lambda@4.0.549
 - pkg:composer/remotion/lambda@4.0.55
+- pkg:composer/remotion/lambda@4.0.550
 - pkg:composer/remotion/lambda@4.0.56
 - pkg:composer/remotion/lambda@4.0.57
 - pkg:composer/remotion/lambda@4.0.58
