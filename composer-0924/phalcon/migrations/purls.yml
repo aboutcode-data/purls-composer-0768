@@ -30,3 +30,4 @@
 - pkg:composer/phalcon/migrations@v2.2.4
 - pkg:composer/phalcon/migrations@v3.0.0
 - pkg:composer/phalcon/migrations@v3.0.1
+- pkg:composer/phalcon/migrations@v5.0.0
