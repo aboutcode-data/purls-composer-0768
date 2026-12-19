@@ -1,4 +1,5 @@
 - pkg:composer/rakko-inc/laravel-graceful-schedule-worker@0.1.0
+- pkg:composer/rakko-inc/laravel-graceful-schedule-worker@0.10.0
 - pkg:composer/rakko-inc/laravel-graceful-schedule-worker@0.2.0
 - pkg:composer/rakko-inc/laravel-graceful-schedule-worker@0.3.0
 - pkg:composer/rakko-inc/laravel-graceful-schedule-worker@0.4.0
@@ -7,3 +8,4 @@
 - pkg:composer/rakko-inc/laravel-graceful-schedule-worker@0.6.0
 - pkg:composer/rakko-inc/laravel-graceful-schedule-worker@0.7.0
 - pkg:composer/rakko-inc/laravel-graceful-schedule-worker@0.8.0
+- pkg:composer/rakko-inc/laravel-graceful-schedule-worker@0.9.0
