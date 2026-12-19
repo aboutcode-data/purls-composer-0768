@@ -8,3 +8,4 @@
 - pkg:composer/rasuvaeff/yii3-outbox-clickhouse@v1.5.0
 - pkg:composer/rasuvaeff/yii3-outbox-clickhouse@v1.6.0
 - pkg:composer/rasuvaeff/yii3-outbox-clickhouse@v1.6.1
+- pkg:composer/rasuvaeff/yii3-outbox-clickhouse@v1.7.0
