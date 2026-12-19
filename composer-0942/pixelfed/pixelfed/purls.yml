@@ -49,6 +49,7 @@
 - pkg:composer/pixelfed/pixelfed@v0.15.0-rc1
 - pkg:composer/pixelfed/pixelfed@v0.15.1
 - pkg:composer/pixelfed/pixelfed@v0.15.2
+- pkg:composer/pixelfed/pixelfed@v0.16.0-beta1
 - pkg:composer/pixelfed/pixelfed@v0.5.9
 - pkg:composer/pixelfed/pixelfed@v0.6.0
 - pkg:composer/pixelfed/pixelfed@v0.6.1
