@@ -27,3 +27,4 @@
 - pkg:composer/php-mock/php-mock@2.6.1
 - pkg:composer/php-mock/php-mock@2.6.2
 - pkg:composer/php-mock/php-mock@2.7.0
+- pkg:composer/php-mock/php-mock@2.7.1
