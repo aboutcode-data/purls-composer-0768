@@ -1,7 +1,9 @@
 - pkg:composer/php-win-ext/rar@v4.0.0
 - pkg:composer/php-win-ext/rar@v4.2.0
 - pkg:composer/php-win-ext/rar@v4.2.1
+- pkg:composer/php-win-ext/rar@v4.3.0
 - pkg:composer/php-win-ext/rar@v4.3.0beta1
 - pkg:composer/php-win-ext/rar@v4.3.0beta2
 - pkg:composer/php-win-ext/rar@v4.3.0beta3
 - pkg:composer/php-win-ext/rar@v4.3.0beta4
+- pkg:composer/php-win-ext/rar@v4.3.0beta5
