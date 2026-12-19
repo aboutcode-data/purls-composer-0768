@@ -23,6 +23,16 @@
 - pkg:composer/ptadmin/core@v0.12.5
 - pkg:composer/ptadmin/core@v0.13.0
 - pkg:composer/ptadmin/core@v0.13.1
+- pkg:composer/ptadmin/core@v0.14.0
+- pkg:composer/ptadmin/core@v0.14.1
+- pkg:composer/ptadmin/core@v0.14.2
+- pkg:composer/ptadmin/core@v0.14.3
+- pkg:composer/ptadmin/core@v0.14.4
+- pkg:composer/ptadmin/core@v0.15.0
+- pkg:composer/ptadmin/core@v0.15.1
+- pkg:composer/ptadmin/core@v0.16.0
+- pkg:composer/ptadmin/core@v0.16.1
+- pkg:composer/ptadmin/core@v0.16.2
 - pkg:composer/ptadmin/core@v0.2.0
 - pkg:composer/ptadmin/core@v0.2.1
 - pkg:composer/ptadmin/core@v0.2.2
