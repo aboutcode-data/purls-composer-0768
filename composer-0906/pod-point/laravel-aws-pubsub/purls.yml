@@ -4,6 +4,8 @@
 - pkg:composer/pod-point/laravel-aws-pubsub@0.0.4
 - pkg:composer/pod-point/laravel-aws-pubsub@0.0.5
 - pkg:composer/pod-point/laravel-aws-pubsub@0.0.6
+- pkg:composer/pod-point/laravel-aws-pubsub@0.0.7
+- pkg:composer/pod-point/laravel-aws-pubsub@0.0.8
 - pkg:composer/pod-point/laravel-aws-pubsub@0.1.0
 - pkg:composer/pod-point/laravel-aws-pubsub@0.1.1
 - pkg:composer/pod-point/laravel-aws-pubsub@0.1.2
@@ -20,3 +22,6 @@
 - pkg:composer/pod-point/laravel-aws-pubsub@0.5.1
 - pkg:composer/pod-point/laravel-aws-pubsub@0.5.2
 - pkg:composer/pod-point/laravel-aws-pubsub@0.6.0
+- pkg:composer/pod-point/laravel-aws-pubsub@0.7.0
+- pkg:composer/pod-point/laravel-aws-pubsub@0.8.0
+- pkg:composer/pod-point/laravel-aws-pubsub@0.8.1
