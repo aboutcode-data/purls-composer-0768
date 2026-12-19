@@ -40,3 +40,4 @@
 - pkg:composer/open-telemetry/opentelemetry-auto-symfony@1.7.0
 - pkg:composer/open-telemetry/opentelemetry-auto-symfony@1.7.1
 - pkg:composer/open-telemetry/opentelemetry-auto-symfony@1.7.2
+- pkg:composer/open-telemetry/opentelemetry-auto-symfony@1.7.3
