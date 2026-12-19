@@ -67,6 +67,7 @@
 - pkg:composer/milpa/agent@v0.53.6
 - pkg:composer/milpa/agent@v0.53.7
 - pkg:composer/milpa/agent@v0.53.8
+- pkg:composer/milpa/agent@v0.54.0
 - pkg:composer/milpa/agent@v0.6.0
 - pkg:composer/milpa/agent@v0.7.0
 - pkg:composer/milpa/agent@v0.8.0
