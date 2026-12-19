@@ -1,2 +1,3 @@
 - pkg:composer/ronappleton/php-geojson@v1.0.0
 - pkg:composer/ronappleton/php-geojson@v1.0.1
+- pkg:composer/ronappleton/php-geojson@v2.0.0
