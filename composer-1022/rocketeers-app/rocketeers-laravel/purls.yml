@@ -49,6 +49,7 @@
 - pkg:composer/rocketeers-app/rocketeers-laravel@v2.24.0
 - pkg:composer/rocketeers-app/rocketeers-laravel@v2.25.0
 - pkg:composer/rocketeers-app/rocketeers-laravel@v2.26.0
+- pkg:composer/rocketeers-app/rocketeers-laravel@v2.26.1
 - pkg:composer/rocketeers-app/rocketeers-laravel@v2.3.0
 - pkg:composer/rocketeers-app/rocketeers-laravel@v2.4.0
 - pkg:composer/rocketeers-app/rocketeers-laravel@v2.5.0
