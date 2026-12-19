@@ -91,6 +91,7 @@
 - pkg:composer/picqer/exact-php-client@v4.0.0
 - pkg:composer/picqer/exact-php-client@v4.1.0
 - pkg:composer/picqer/exact-php-client@v4.10.0
+- pkg:composer/picqer/exact-php-client@v4.11.0
 - pkg:composer/picqer/exact-php-client@v4.2.0
 - pkg:composer/picqer/exact-php-client@v4.3.0
 - pkg:composer/picqer/exact-php-client@v4.3.1
