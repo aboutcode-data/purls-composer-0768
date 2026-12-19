@@ -98,6 +98,7 @@
 - pkg:composer/phpbb/phpbb@3.3.19
 - pkg:composer/phpbb/phpbb@3.3.2
 - pkg:composer/phpbb/phpbb@3.3.2-RC1
+- pkg:composer/phpbb/phpbb@3.3.20
 - pkg:composer/phpbb/phpbb@3.3.3
 - pkg:composer/phpbb/phpbb@3.3.3-RC1
 - pkg:composer/phpbb/phpbb@3.3.4
