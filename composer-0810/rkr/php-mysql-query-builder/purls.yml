@@ -145,3 +145,4 @@
 - pkg:composer/rkr/php-mysql-query-builder@0.6.0
 - pkg:composer/rkr/php-mysql-query-builder@0.6.1
 - pkg:composer/rkr/php-mysql-query-builder@0.6.2
+- pkg:composer/rkr/php-mysql-query-builder@0.6.3
