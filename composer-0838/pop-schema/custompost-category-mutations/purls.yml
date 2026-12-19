@@ -134,6 +134,7 @@
 - pkg:composer/pop-schema/custompost-category-mutations@20.0.1
 - pkg:composer/pop-schema/custompost-category-mutations@20.0.2
 - pkg:composer/pop-schema/custompost-category-mutations@21.0.0
+- pkg:composer/pop-schema/custompost-category-mutations@21.1.0
 - pkg:composer/pop-schema/custompost-category-mutations@3.0.0
 - pkg:composer/pop-schema/custompost-category-mutations@4.0.0
 - pkg:composer/pop-schema/custompost-category-mutations@4.0.1
