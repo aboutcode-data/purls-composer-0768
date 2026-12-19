@@ -1,3 +1,4 @@
 - pkg:composer/poli-page/symfony@v0.13.0
 - pkg:composer/poli-page/symfony@v0.13.1
 - pkg:composer/poli-page/symfony@v0.15.0
+- pkg:composer/poli-page/symfony@v0.17.0
