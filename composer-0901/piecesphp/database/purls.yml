@@ -81,3 +81,4 @@
 - pkg:composer/piecesphp/database@v5.5.1
 - pkg:composer/piecesphp/database@v5.5.2
 - pkg:composer/piecesphp/database@v5.5.3
+- pkg:composer/piecesphp/database@v5.5.4
