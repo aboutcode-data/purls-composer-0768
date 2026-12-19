@@ -3,3 +3,5 @@
 - pkg:composer/run_as_root/ext-magento2-google-shopping-feed@1.6.0
 - pkg:composer/run_as_root/ext-magento2-google-shopping-feed@1.7.0
 - pkg:composer/run_as_root/ext-magento2-google-shopping-feed@1.8.0
+- pkg:composer/run_as_root/ext-magento2-google-shopping-feed@1.8.1
+- pkg:composer/run_as_root/ext-magento2-google-shopping-feed@1.9.0
