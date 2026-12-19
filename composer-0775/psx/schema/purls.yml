@@ -254,3 +254,5 @@
 - pkg:composer/psx/schema@v8.0.6
 - pkg:composer/psx/schema@v8.0.7
 - pkg:composer/psx/schema@v8.0.8
+- pkg:composer/psx/schema@v8.0.9
+- pkg:composer/psx/schema@v8.1.0
