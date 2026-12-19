@@ -455,3 +455,4 @@
 - pkg:composer/roots/wordpress-no-content@7.1.3
 - pkg:composer/roots/wordpress-no-content@7.1.4
 - pkg:composer/roots/wordpress-no-content@7.1.5
+- pkg:composer/roots/wordpress-no-content@7.2
