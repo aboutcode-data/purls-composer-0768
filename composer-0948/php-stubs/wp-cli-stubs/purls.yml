@@ -11,3 +11,4 @@
 - pkg:composer/php-stubs/wp-cli-stubs@v2.7.0
 - pkg:composer/php-stubs/wp-cli-stubs@v2.8.0
 - pkg:composer/php-stubs/wp-cli-stubs@v2.9.0
+- pkg:composer/php-stubs/wp-cli-stubs@v3.0.0
