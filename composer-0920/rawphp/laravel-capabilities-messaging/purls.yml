@@ -9,6 +9,9 @@
 - pkg:composer/rawphp/laravel-capabilities-messaging@v0.10.0
 - pkg:composer/rawphp/laravel-capabilities-messaging@v0.11.0
 - pkg:composer/rawphp/laravel-capabilities-messaging@v0.12.0
+- pkg:composer/rawphp/laravel-capabilities-messaging@v0.13.0
+- pkg:composer/rawphp/laravel-capabilities-messaging@v0.13.1
+- pkg:composer/rawphp/laravel-capabilities-messaging@v0.14.0
 - pkg:composer/rawphp/laravel-capabilities-messaging@v0.2.0
 - pkg:composer/rawphp/laravel-capabilities-messaging@v0.3.0
 - pkg:composer/rawphp/laravel-capabilities-messaging@v0.3.1
