@@ -6,3 +6,5 @@
 - pkg:composer/pronamic/pronamic-pay-worldline-direct-hosted-checkout@v1.5.0
 - pkg:composer/pronamic/pronamic-pay-worldline-direct-hosted-checkout@v1.6.0
 - pkg:composer/pronamic/pronamic-pay-worldline-direct-hosted-checkout@v1.6.1
+- pkg:composer/pronamic/pronamic-pay-worldline-direct-hosted-checkout@v1.6.2
+- pkg:composer/pronamic/pronamic-pay-worldline-direct-hosted-checkout@v1.7.0
