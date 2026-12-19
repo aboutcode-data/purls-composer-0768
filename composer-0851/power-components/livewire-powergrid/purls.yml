@@ -338,3 +338,9 @@
 - pkg:composer/power-components/livewire-powergrid@v7.0.0-beta.8
 - pkg:composer/power-components/livewire-powergrid@v7.0.1
 - pkg:composer/power-components/livewire-powergrid@v7.0.2
+- pkg:composer/power-components/livewire-powergrid@v7.1.0
+- pkg:composer/power-components/livewire-powergrid@v7.1.1
+- pkg:composer/power-components/livewire-powergrid@v7.2.0
+- pkg:composer/power-components/livewire-powergrid@v7.2.1
+- pkg:composer/power-components/livewire-powergrid@v7.3.0
+- pkg:composer/power-components/livewire-powergrid@v7.4.0
