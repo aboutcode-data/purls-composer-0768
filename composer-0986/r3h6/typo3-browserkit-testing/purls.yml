@@ -22,3 +22,4 @@
 - pkg:composer/r3h6/typo3-browserkit-testing@0.7.0-alpha
 - pkg:composer/r3h6/typo3-browserkit-testing@0.7.1-alpha
 - pkg:composer/r3h6/typo3-browserkit-testing@0.7.2-alpha
+- pkg:composer/r3h6/typo3-browserkit-testing@0.8.0
