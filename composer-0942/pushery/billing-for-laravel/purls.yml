@@ -67,6 +67,13 @@
 - pkg:composer/pushery/billing-for-laravel@v0.65.0
 - pkg:composer/pushery/billing-for-laravel@v0.66.0
 - pkg:composer/pushery/billing-for-laravel@v0.67.0
+- pkg:composer/pushery/billing-for-laravel@v0.68.0
+- pkg:composer/pushery/billing-for-laravel@v0.69.0
 - pkg:composer/pushery/billing-for-laravel@v0.7.0
+- pkg:composer/pushery/billing-for-laravel@v0.70.0
+- pkg:composer/pushery/billing-for-laravel@v0.71.0
+- pkg:composer/pushery/billing-for-laravel@v0.72.0
+- pkg:composer/pushery/billing-for-laravel@v0.73.0
+- pkg:composer/pushery/billing-for-laravel@v0.74.0
 - pkg:composer/pushery/billing-for-laravel@v0.8.0
 - pkg:composer/pushery/billing-for-laravel@v0.9.0

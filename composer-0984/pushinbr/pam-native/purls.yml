@@ -204,6 +204,7 @@
 - pkg:composer/pushinbr/pam-native@v1.54.14
 - pkg:composer/pushinbr/pam-native@v1.54.15
 - pkg:composer/pushinbr/pam-native@v1.54.16
+- pkg:composer/pushinbr/pam-native@v1.54.17
 - pkg:composer/pushinbr/pam-native@v1.54.2
 - pkg:composer/pushinbr/pam-native@v1.54.3
 - pkg:composer/pushinbr/pam-native@v1.54.4
@@ -212,6 +213,13 @@
 - pkg:composer/pushinbr/pam-native@v1.54.7
 - pkg:composer/pushinbr/pam-native@v1.54.8
 - pkg:composer/pushinbr/pam-native@v1.54.9
+- pkg:composer/pushinbr/pam-native@v1.55.0
+- pkg:composer/pushinbr/pam-native@v1.55.1
+- pkg:composer/pushinbr/pam-native@v1.56.0
+- pkg:composer/pushinbr/pam-native@v1.57.0
+- pkg:composer/pushinbr/pam-native@v1.58.0
+- pkg:composer/pushinbr/pam-native@v1.59.0
+- pkg:composer/pushinbr/pam-native@v1.59.1
 - pkg:composer/pushinbr/pam-native@v1.6.0
 - pkg:composer/pushinbr/pam-native@v1.6.1
 - pkg:composer/pushinbr/pam-native@v1.7.0
