@@ -10,3 +10,4 @@
 - pkg:composer/resonantcore/anti-csrf@v2.2.0
 - pkg:composer/resonantcore/anti-csrf@v2.2.1
 - pkg:composer/resonantcore/anti-csrf@v2.3.0
+- pkg:composer/resonantcore/anti-csrf@v2.4.0
