@@ -1,1 +1,5 @@
 - pkg:composer/prestashopheaven/runtime-cron@v1.0.0
+- pkg:composer/prestashopheaven/runtime-cron@v1.1.0
+- pkg:composer/prestashopheaven/runtime-cron@v1.2.0
+- pkg:composer/prestashopheaven/runtime-cron@v1.2.1
+- pkg:composer/prestashopheaven/runtime-cron@v1.3.0
