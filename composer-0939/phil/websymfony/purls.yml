@@ -2,3 +2,9 @@
 - pkg:composer/phil/websymfony@0.2.0
 - pkg:composer/phil/websymfony@7.0.0
 - pkg:composer/phil/websymfony@7.0.1
+- pkg:composer/phil/websymfony@8.2.0
+- pkg:composer/phil/websymfony@8.2.0-RC1
+- pkg:composer/phil/websymfony@8.2.0-RC2
+- pkg:composer/phil/websymfony@8.2.0-RC3
+- pkg:composer/phil/websymfony@8.2.1
+- pkg:composer/phil/websymfony@8.2.2

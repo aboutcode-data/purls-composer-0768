@@ -1,3 +1,10 @@
 - pkg:composer/phil/standard-webhooks-bundle@0.1.0-alpha
 - pkg:composer/phil/standard-webhooks-bundle@0.1.1-alpha
 - pkg:composer/phil/standard-webhooks-bundle@0.2.0-alpha
+- pkg:composer/phil/standard-webhooks-bundle@0.3.0-alpha
+- pkg:composer/phil/standard-webhooks-bundle@0.4.0-alpha
+- pkg:composer/phil/standard-webhooks-bundle@0.4.1-alpha
+- pkg:composer/phil/standard-webhooks-bundle@0.4.2-alpha
+- pkg:composer/phil/standard-webhooks-bundle@0.5.0-alpha
+- pkg:composer/phil/standard-webhooks-bundle@0.6.0-alpha
+- pkg:composer/phil/standard-webhooks-bundle@0.7.0-alpha
