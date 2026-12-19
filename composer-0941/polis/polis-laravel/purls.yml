@@ -7,6 +7,7 @@
 - pkg:composer/polis/polis-laravel@v0.14.0
 - pkg:composer/polis/polis-laravel@v0.15.0
 - pkg:composer/polis/polis-laravel@v0.15.1
+- pkg:composer/polis/polis-laravel@v0.16.0
 - pkg:composer/polis/polis-laravel@v0.2.0
 - pkg:composer/polis/polis-laravel@v0.3.0
 - pkg:composer/polis/polis-laravel@v0.4.0
