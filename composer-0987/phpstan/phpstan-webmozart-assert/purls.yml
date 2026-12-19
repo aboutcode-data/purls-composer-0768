@@ -47,3 +47,4 @@
 - pkg:composer/phpstan/phpstan-webmozart-assert@1.2.8
 - pkg:composer/phpstan/phpstan-webmozart-assert@1.2.9
 - pkg:composer/phpstan/phpstan-webmozart-assert@2.0.0
+- pkg:composer/phpstan/phpstan-webmozart-assert@2.0.1

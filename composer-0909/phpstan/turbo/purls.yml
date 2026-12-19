@@ -18,3 +18,4 @@
 - pkg:composer/phpstan/turbo@2.3.5
 - pkg:composer/phpstan/turbo@2.3.6
 - pkg:composer/phpstan/turbo@2.3.7
+- pkg:composer/phpstan/turbo@2.4.0
