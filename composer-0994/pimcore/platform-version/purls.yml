@@ -21,3 +21,4 @@
 - pkg:composer/pimcore/platform-version@v2026.1.1
 - pkg:composer/pimcore/platform-version@v2026.2.0
 - pkg:composer/pimcore/platform-version@v2026.3.0
+- pkg:composer/pimcore/platform-version@v2026.4.0
