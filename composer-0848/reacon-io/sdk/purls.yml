@@ -6,6 +6,7 @@
 - pkg:composer/reacon-io/sdk@v0.5.0-beta.1
 - pkg:composer/reacon-io/sdk@v0.7.0-beta.1
 - pkg:composer/reacon-io/sdk@v1.0.0-beta.1
+- pkg:composer/reacon-io/sdk@v10.0.0-beta.8
 - pkg:composer/reacon-io/sdk@v2.0.0-beta.2
 - pkg:composer/reacon-io/sdk@v2.0.1-beta.1
 - pkg:composer/reacon-io/sdk@v2.0.10-beta.1
