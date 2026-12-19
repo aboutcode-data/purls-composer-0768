@@ -26,6 +26,8 @@
 - pkg:composer/provemark/content-credentials@v0.20.1
 - pkg:composer/provemark/content-credentials@v0.21.0
 - pkg:composer/provemark/content-credentials@v0.22.0
+- pkg:composer/provemark/content-credentials@v0.22.1
+- pkg:composer/provemark/content-credentials@v0.23.0
 - pkg:composer/provemark/content-credentials@v0.3.0
 - pkg:composer/provemark/content-credentials@v0.4.0
 - pkg:composer/provemark/content-credentials@v0.4.1
