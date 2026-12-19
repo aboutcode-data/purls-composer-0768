@@ -4,3 +4,5 @@
 - pkg:composer/programster/pgsql-task-queue@1.0.0-alpha4
 - pkg:composer/programster/pgsql-task-queue@1.0.0-alpha5
 - pkg:composer/programster/pgsql-task-queue@1.0.0-alpha6
+- pkg:composer/programster/pgsql-task-queue@1.0.0-alpha7
+- pkg:composer/programster/pgsql-task-queue@1.0.0-alpha8
