@@ -101,3 +101,4 @@
 - pkg:composer/rafwell/laravel-simplegrid@3.3.5
 - pkg:composer/rafwell/laravel-simplegrid@3.4.0
 - pkg:composer/rafwell/laravel-simplegrid@3.5.0
+- pkg:composer/rafwell/laravel-simplegrid@3.5.1
