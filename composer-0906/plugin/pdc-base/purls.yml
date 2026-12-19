@@ -85,6 +85,7 @@
 - pkg:composer/plugin/pdc-base@v3.2.7
 - pkg:composer/plugin/pdc-base@v3.2.8
 - pkg:composer/plugin/pdc-base@v3.2.9
+- pkg:composer/plugin/pdc-base@v3.20.0
 - pkg:composer/plugin/pdc-base@v3.3.0
 - pkg:composer/plugin/pdc-base@v3.3.1
 - pkg:composer/plugin/pdc-base@v3.3.2

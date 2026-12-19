@@ -45,3 +45,5 @@
 - pkg:composer/plugin/owc-mijn-services@v0.21.0
 - pkg:composer/plugin/owc-mijn-services@v0.22.0
 - pkg:composer/plugin/owc-mijn-services@v0.23.0
+- pkg:composer/plugin/owc-mijn-services@v0.23.1
+- pkg:composer/plugin/owc-mijn-services@v0.24.0
