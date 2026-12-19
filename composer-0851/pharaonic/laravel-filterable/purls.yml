@@ -1,0 +1,4 @@
+- pkg:composer/pharaonic/laravel-filterable@10.0.0
+- pkg:composer/pharaonic/laravel-filterable@11.0.0
+- pkg:composer/pharaonic/laravel-filterable@12.0.0
+- pkg:composer/pharaonic/laravel-filterable@13.0.0

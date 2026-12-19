@@ -9,3 +9,4 @@
 - pkg:composer/phasync/ext-phasync@2.0.7-RC1
 - pkg:composer/phasync/ext-phasync@2.0.8
 - pkg:composer/phasync/ext-phasync@2.0.9
+- pkg:composer/phasync/ext-phasync@2.1.0
