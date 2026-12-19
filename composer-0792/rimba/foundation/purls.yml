@@ -76,6 +76,11 @@
 - pkg:composer/rimba/foundation@v1.4.4
 - pkg:composer/rimba/foundation@v1.4.40
 - pkg:composer/rimba/foundation@v1.4.41
+- pkg:composer/rimba/foundation@v1.4.42
+- pkg:composer/rimba/foundation@v1.4.43
+- pkg:composer/rimba/foundation@v1.4.44
+- pkg:composer/rimba/foundation@v1.4.45
+- pkg:composer/rimba/foundation@v1.4.46
 - pkg:composer/rimba/foundation@v1.4.5
 - pkg:composer/rimba/foundation@v1.4.6
 - pkg:composer/rimba/foundation@v1.4.7
