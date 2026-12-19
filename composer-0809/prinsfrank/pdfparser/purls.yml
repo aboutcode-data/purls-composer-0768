@@ -47,6 +47,13 @@
 - pkg:composer/prinsfrank/pdfparser@v4.0.0
 - pkg:composer/prinsfrank/pdfparser@v4.1.0
 - pkg:composer/prinsfrank/pdfparser@v4.1.1
+- pkg:composer/prinsfrank/pdfparser@v4.10.0
+- pkg:composer/prinsfrank/pdfparser@v4.11.0
 - pkg:composer/prinsfrank/pdfparser@v4.2.0
 - pkg:composer/prinsfrank/pdfparser@v4.3.0
 - pkg:composer/prinsfrank/pdfparser@v4.4.0
+- pkg:composer/prinsfrank/pdfparser@v4.5.0
+- pkg:composer/prinsfrank/pdfparser@v4.6.0
+- pkg:composer/prinsfrank/pdfparser@v4.7.0
+- pkg:composer/prinsfrank/pdfparser@v4.8.0
+- pkg:composer/prinsfrank/pdfparser@v4.9.0
