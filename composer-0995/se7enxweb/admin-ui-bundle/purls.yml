@@ -51,6 +51,7 @@
 - pkg:composer/se7enxweb/admin-ui-bundle@v2.9.22
 - pkg:composer/se7enxweb/admin-ui-bundle@v2.9.23
 - pkg:composer/se7enxweb/admin-ui-bundle@v2.9.24
+- pkg:composer/se7enxweb/admin-ui-bundle@v2.9.25
 - pkg:composer/se7enxweb/admin-ui-bundle@v3.0.0
 - pkg:composer/se7enxweb/admin-ui-bundle@v3.0.1
 - pkg:composer/se7enxweb/admin-ui-bundle@v3.0.2
