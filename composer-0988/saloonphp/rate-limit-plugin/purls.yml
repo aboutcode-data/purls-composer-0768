@@ -16,3 +16,4 @@
 - pkg:composer/saloonphp/rate-limit-plugin@v2.5.1
 - pkg:composer/saloonphp/rate-limit-plugin@v2.5.2
 - pkg:composer/saloonphp/rate-limit-plugin@v2.5.3
+- pkg:composer/saloonphp/rate-limit-plugin@v2.5.4
