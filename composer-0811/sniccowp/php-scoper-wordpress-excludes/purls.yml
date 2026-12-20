@@ -27,3 +27,5 @@
 - pkg:composer/sniccowp/php-scoper-wordpress-excludes@7.0.1
 - pkg:composer/sniccowp/php-scoper-wordpress-excludes@7.1.0
 - pkg:composer/sniccowp/php-scoper-wordpress-excludes@7.1.2
+- pkg:composer/sniccowp/php-scoper-wordpress-excludes@7.1.5
+- pkg:composer/sniccowp/php-scoper-wordpress-excludes@7.2.0
