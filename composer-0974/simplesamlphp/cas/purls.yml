@@ -24,3 +24,4 @@
 - pkg:composer/simplesamlphp/cas@v2.4.0
 - pkg:composer/simplesamlphp/cas@v2.5.0
 - pkg:composer/simplesamlphp/cas@v3.0.0
+- pkg:composer/simplesamlphp/cas@v3.0.1
