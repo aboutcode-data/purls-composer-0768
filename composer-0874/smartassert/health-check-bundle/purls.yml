@@ -3,6 +3,7 @@
 - pkg:composer/smartassert/health-check-bundle@0.3
 - pkg:composer/smartassert/health-check-bundle@1.0
 - pkg:composer/smartassert/health-check-bundle@1.1
+- pkg:composer/smartassert/health-check-bundle@10.0
 - pkg:composer/smartassert/health-check-bundle@2.0
 - pkg:composer/smartassert/health-check-bundle@2.1
 - pkg:composer/smartassert/health-check-bundle@3.0
