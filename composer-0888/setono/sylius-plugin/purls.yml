@@ -9,4 +9,6 @@
 - pkg:composer/setono/sylius-plugin@2.5.0
 - pkg:composer/setono/sylius-plugin@2.5.1
 - pkg:composer/setono/sylius-plugin@2.5.2
+- pkg:composer/setono/sylius-plugin@2.5.3
+- pkg:composer/setono/sylius-plugin@2.6.0
 - pkg:composer/setono/sylius-plugin@v2
