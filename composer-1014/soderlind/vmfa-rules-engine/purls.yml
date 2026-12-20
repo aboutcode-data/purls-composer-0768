@@ -24,3 +24,4 @@
 - pkg:composer/soderlind/vmfa-rules-engine@1.7.3
 - pkg:composer/soderlind/vmfa-rules-engine@1.7.4
 - pkg:composer/soderlind/vmfa-rules-engine@1.8.0
+- pkg:composer/soderlind/vmfa-rules-engine@1.8.2
