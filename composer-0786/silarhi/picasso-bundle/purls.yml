@@ -8,6 +8,12 @@
 - pkg:composer/silarhi/picasso-bundle@v2.0.0
 - pkg:composer/silarhi/picasso-bundle@v2.0.1
 - pkg:composer/silarhi/picasso-bundle@v2.1.0
+- pkg:composer/silarhi/picasso-bundle@v2.10.0
+- pkg:composer/silarhi/picasso-bundle@v2.10.1
+- pkg:composer/silarhi/picasso-bundle@v2.11.0
+- pkg:composer/silarhi/picasso-bundle@v2.12.0
+- pkg:composer/silarhi/picasso-bundle@v2.12.1
+- pkg:composer/silarhi/picasso-bundle@v2.13.0
 - pkg:composer/silarhi/picasso-bundle@v2.2.0
 - pkg:composer/silarhi/picasso-bundle@v2.2.1
 - pkg:composer/silarhi/picasso-bundle@v2.3.0
@@ -16,3 +22,5 @@
 - pkg:composer/silarhi/picasso-bundle@v2.6.0
 - pkg:composer/silarhi/picasso-bundle@v2.7.0
 - pkg:composer/silarhi/picasso-bundle@v2.8.0
+- pkg:composer/silarhi/picasso-bundle@v2.9.0
+- pkg:composer/silarhi/picasso-bundle@v2.9.1
