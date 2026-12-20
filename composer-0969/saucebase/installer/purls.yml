@@ -28,6 +28,15 @@
 - pkg:composer/saucebase/installer@v3.0.0
 - pkg:composer/saucebase/installer@v3.1.0
 - pkg:composer/saucebase/installer@v3.10.0
+- pkg:composer/saucebase/installer@v3.10.1
+- pkg:composer/saucebase/installer@v3.11.0
+- pkg:composer/saucebase/installer@v3.11.1
+- pkg:composer/saucebase/installer@v3.11.2
+- pkg:composer/saucebase/installer@v3.11.3
+- pkg:composer/saucebase/installer@v3.11.4
+- pkg:composer/saucebase/installer@v3.11.5
+- pkg:composer/saucebase/installer@v3.11.6
+- pkg:composer/saucebase/installer@v3.11.7
 - pkg:composer/saucebase/installer@v3.2.0
 - pkg:composer/saucebase/installer@v3.2.1
 - pkg:composer/saucebase/installer@v3.2.2
