@@ -155,6 +155,8 @@
 - pkg:composer/phpolygon/php-vio@2.50.4
 - pkg:composer/phpolygon/php-vio@2.51.0
 - pkg:composer/phpolygon/php-vio@2.51.1
+- pkg:composer/phpolygon/php-vio@2.52.0
+- pkg:composer/phpolygon/php-vio@2.52.1
 - pkg:composer/phpolygon/php-vio@2.6.0
 - pkg:composer/phpolygon/php-vio@2.6.1
 - pkg:composer/phpolygon/php-vio@2.7.0
