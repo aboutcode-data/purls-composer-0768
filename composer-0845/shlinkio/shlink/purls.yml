@@ -160,3 +160,5 @@
 - pkg:composer/shlinkio/shlink@v5.1.7
 - pkg:composer/shlinkio/shlink@v5.1.8
 - pkg:composer/shlinkio/shlink@v5.1.9
+- pkg:composer/shlinkio/shlink@v5.2.0
+- pkg:composer/shlinkio/shlink@v5.2.1
