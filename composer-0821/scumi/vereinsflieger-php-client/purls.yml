@@ -1,2 +1,7 @@
 - pkg:composer/scumi/vereinsflieger-php-client@v0.1.0
 - pkg:composer/scumi/vereinsflieger-php-client@v0.2.0
+- pkg:composer/scumi/vereinsflieger-php-client@v0.3.0
+- pkg:composer/scumi/vereinsflieger-php-client@v0.3.1
+- pkg:composer/scumi/vereinsflieger-php-client@v0.3.2
+- pkg:composer/scumi/vereinsflieger-php-client@v0.3.3
+- pkg:composer/scumi/vereinsflieger-php-client@v0.4.0
