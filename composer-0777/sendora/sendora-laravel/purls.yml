@@ -8,3 +8,5 @@
 - pkg:composer/sendora/sendora-laravel@v1.5.0
 - pkg:composer/sendora/sendora-laravel@v1.5.1
 - pkg:composer/sendora/sendora-laravel@v2.0.0
+- pkg:composer/sendora/sendora-laravel@v2.0.1
+- pkg:composer/sendora/sendora-laravel@v2.0.2
