@@ -73,6 +73,7 @@
 - pkg:composer/php-extended/php-http-client-referrer@9.0.13
 - pkg:composer/php-extended/php-http-client-referrer@9.0.14
 - pkg:composer/php-extended/php-http-client-referrer@9.0.15
+- pkg:composer/php-extended/php-http-client-referrer@9.0.16
 - pkg:composer/php-extended/php-http-client-referrer@9.0.2
 - pkg:composer/php-extended/php-http-client-referrer@9.0.3
 - pkg:composer/php-extended/php-http-client-referrer@9.0.4
