@@ -14,4 +14,6 @@
 - pkg:composer/semitexa/platform-user@2026.10.08.0620
 - pkg:composer/semitexa/platform-user@2026.10.20.0340
 - pkg:composer/semitexa/platform-user@2026.10.29.1052
+- pkg:composer/semitexa/platform-user@2026.12.16.0831
+- pkg:composer/semitexa/platform-user@2026.12.17.1551
 - pkg:composer/semitexa/platform-user@v0.1.3
