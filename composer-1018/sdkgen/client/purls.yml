@@ -21,3 +21,6 @@
 - pkg:composer/sdkgen/client@v2.0.1
 - pkg:composer/sdkgen/client@v2.0.2
 - pkg:composer/sdkgen/client@v2.0.3
+- pkg:composer/sdkgen/client@v2.1.0
+- pkg:composer/sdkgen/client@v2.2.0
+- pkg:composer/sdkgen/client@v2.2.1
