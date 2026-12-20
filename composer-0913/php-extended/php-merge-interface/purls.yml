@@ -107,6 +107,7 @@
 - pkg:composer/php-extended/php-merge-interface@9.0.15
 - pkg:composer/php-extended/php-merge-interface@9.0.16
 - pkg:composer/php-extended/php-merge-interface@9.0.17
+- pkg:composer/php-extended/php-merge-interface@9.0.18
 - pkg:composer/php-extended/php-merge-interface@9.0.2
 - pkg:composer/php-extended/php-merge-interface@9.0.3
 - pkg:composer/php-extended/php-merge-interface@9.0.4
