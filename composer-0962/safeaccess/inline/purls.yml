@@ -15,3 +15,4 @@
 - pkg:composer/safeaccess/inline@0.2.0
 - pkg:composer/safeaccess/inline@0.2.1
 - pkg:composer/safeaccess/inline@0.2.2
+- pkg:composer/safeaccess/inline@v0.3.0
