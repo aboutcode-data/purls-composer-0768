@@ -16,3 +16,4 @@
 - pkg:composer/serdartaylan/laravel-sphinx@v1.7
 - pkg:composer/serdartaylan/laravel-sphinx@v2.0
 - pkg:composer/serdartaylan/laravel-sphinx@v2.1
+- pkg:composer/serdartaylan/laravel-sphinx@v3.0
