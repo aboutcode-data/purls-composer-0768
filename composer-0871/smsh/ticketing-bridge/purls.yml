@@ -20,6 +20,7 @@
 - pkg:composer/smsh/ticketing-bridge@1.0.32
 - pkg:composer/smsh/ticketing-bridge@1.0.34
 - pkg:composer/smsh/ticketing-bridge@1.0.36
+- pkg:composer/smsh/ticketing-bridge@1.0.37
 - pkg:composer/smsh/ticketing-bridge@1.0.4
 - pkg:composer/smsh/ticketing-bridge@1.0.5
 - pkg:composer/smsh/ticketing-bridge@1.0.6
