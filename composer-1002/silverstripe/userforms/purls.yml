@@ -189,4 +189,6 @@
 - pkg:composer/silverstripe/userforms@7.1.2
 - pkg:composer/silverstripe/userforms@7.1.3
 - pkg:composer/silverstripe/userforms@7.1.4
+- pkg:composer/silverstripe/userforms@7.1.5
+- pkg:composer/silverstripe/userforms@7.1.6
 - pkg:composer/silverstripe/userforms@v5.9.2
