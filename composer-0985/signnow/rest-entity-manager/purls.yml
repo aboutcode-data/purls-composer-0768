@@ -11,3 +11,4 @@
 - pkg:composer/signnow/rest-entity-manager@v2.1.1
 - pkg:composer/signnow/rest-entity-manager@v2.2.0
 - pkg:composer/signnow/rest-entity-manager@v2.3.0
+- pkg:composer/signnow/rest-entity-manager@v2.4.0
