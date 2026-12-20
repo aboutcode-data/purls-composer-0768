@@ -5,6 +5,12 @@
 - pkg:composer/shopper/api@v3.0.0-beta.5
 - pkg:composer/shopper/api@v3.0.0-beta.6
 - pkg:composer/shopper/api@v3.0.0-rc.1
+- pkg:composer/shopper/api@v3.0.0-rc.10
+- pkg:composer/shopper/api@v3.0.0-rc.11
+- pkg:composer/shopper/api@v3.0.0-rc.12
+- pkg:composer/shopper/api@v3.0.0-rc.13
+- pkg:composer/shopper/api@v3.0.0-rc.14
+- pkg:composer/shopper/api@v3.0.0-rc.15
 - pkg:composer/shopper/api@v3.0.0-rc.2
 - pkg:composer/shopper/api@v3.0.0-rc.3
 - pkg:composer/shopper/api@v3.0.0-rc.4
