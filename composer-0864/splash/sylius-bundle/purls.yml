@@ -11,3 +11,4 @@
 - pkg:composer/splash/sylius-bundle@2.12.0-RC7
 - pkg:composer/splash/sylius-bundle@2.12.0-RC8
 - pkg:composer/splash/sylius-bundle@2.12.0-RC9
+- pkg:composer/splash/sylius-bundle@2.14.0
