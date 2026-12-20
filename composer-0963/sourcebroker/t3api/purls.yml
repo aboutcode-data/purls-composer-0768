@@ -39,3 +39,4 @@
 - pkg:composer/sourcebroker/t3api@4.1.1
 - pkg:composer/sourcebroker/t3api@4.1.2
 - pkg:composer/sourcebroker/t3api@4.1.3
+- pkg:composer/sourcebroker/t3api@5.0.0
