@@ -41,3 +41,5 @@
 - pkg:composer/small/swoole-entity-manager-core@3.2.2
 - pkg:composer/small/swoole-entity-manager-core@3.3.0
 - pkg:composer/small/swoole-entity-manager-core@3.3.1
+- pkg:composer/small/swoole-entity-manager-core@3.3.2
+- pkg:composer/small/swoole-entity-manager-core@3.4.0
