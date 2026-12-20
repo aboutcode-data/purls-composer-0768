@@ -75,6 +75,8 @@
 - pkg:composer/spryker-shop/company-page@2.40.0
 - pkg:composer/spryker-shop/company-page@2.41.0
 - pkg:composer/spryker-shop/company-page@2.41.1
+- pkg:composer/spryker-shop/company-page@2.42.0
+- pkg:composer/spryker-shop/company-page@2.42.1
 - pkg:composer/spryker-shop/company-page@2.5.0
 - pkg:composer/spryker-shop/company-page@2.6.0
 - pkg:composer/spryker-shop/company-page@2.6.1
