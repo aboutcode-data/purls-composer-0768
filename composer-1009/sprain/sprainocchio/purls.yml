@@ -1,4 +1,16 @@
 - pkg:composer/sprain/sprainocchio@0.1
+- pkg:composer/sprain/sprainocchio@0.10.0
+- pkg:composer/sprain/sprainocchio@0.10.1
+- pkg:composer/sprain/sprainocchio@0.11.0
+- pkg:composer/sprain/sprainocchio@0.11.1
+- pkg:composer/sprain/sprainocchio@0.11.2
+- pkg:composer/sprain/sprainocchio@0.11.3
+- pkg:composer/sprain/sprainocchio@0.12.0
+- pkg:composer/sprain/sprainocchio@0.13.0
+- pkg:composer/sprain/sprainocchio@0.14.0
+- pkg:composer/sprain/sprainocchio@0.15.0
+- pkg:composer/sprain/sprainocchio@0.16.0
+- pkg:composer/sprain/sprainocchio@0.17.0
 - pkg:composer/sprain/sprainocchio@0.2
 - pkg:composer/sprain/sprainocchio@0.2.1
 - pkg:composer/sprain/sprainocchio@0.3.0
