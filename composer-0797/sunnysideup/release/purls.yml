@@ -45,3 +45,7 @@
 - pkg:composer/sunnysideup/release@2.5.2
 - pkg:composer/sunnysideup/release@2.5.3
 - pkg:composer/sunnysideup/release@3.0.0
+- pkg:composer/sunnysideup/release@3.0.1
+- pkg:composer/sunnysideup/release@3.0.2
+- pkg:composer/sunnysideup/release@4.0.0
+- pkg:composer/sunnysideup/release@4.1.0

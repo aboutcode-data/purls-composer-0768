@@ -8,3 +8,6 @@
 - pkg:composer/sunnysideup/sitehost-cache-purge@2.0.2
 - pkg:composer/sunnysideup/sitehost-cache-purge@2.0.3
 - pkg:composer/sunnysideup/sitehost-cache-purge@2.0.4
+- pkg:composer/sunnysideup/sitehost-cache-purge@2.0.5
+- pkg:composer/sunnysideup/sitehost-cache-purge@2.0.6
+- pkg:composer/sunnysideup/sitehost-cache-purge@3.0.0
