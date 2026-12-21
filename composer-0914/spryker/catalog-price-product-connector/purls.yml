@@ -10,3 +10,4 @@
 - pkg:composer/spryker/catalog-price-product-connector@1.4.0
 - pkg:composer/spryker/catalog-price-product-connector@1.5.0
 - pkg:composer/spryker/catalog-price-product-connector@1.6.0
+- pkg:composer/spryker/catalog-price-product-connector@1.7.0
