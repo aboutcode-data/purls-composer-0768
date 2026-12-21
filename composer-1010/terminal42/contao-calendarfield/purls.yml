@@ -21,3 +21,4 @@
 - pkg:composer/terminal42/contao-calendarfield@3.0.2
 - pkg:composer/terminal42/contao-calendarfield@4.0.0
 - pkg:composer/terminal42/contao-calendarfield@4.0.0.beta1
+- pkg:composer/terminal42/contao-calendarfield@4.0.1
