@@ -80,6 +80,8 @@
 - pkg:composer/spryker/transfer@3.45.0
 - pkg:composer/spryker/transfer@3.46.0
 - pkg:composer/spryker/transfer@3.47.0
+- pkg:composer/spryker/transfer@3.48.0
+- pkg:composer/spryker/transfer@3.49.0
 - pkg:composer/spryker/transfer@3.5.0
 - pkg:composer/spryker/transfer@3.5.1
 - pkg:composer/spryker/transfer@3.5.2
