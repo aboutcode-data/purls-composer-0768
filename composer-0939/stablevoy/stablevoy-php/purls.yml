@@ -5,6 +5,9 @@
 - pkg:composer/stablevoy/stablevoy-php@v1.11.0
 - pkg:composer/stablevoy/stablevoy-php@v1.12.0
 - pkg:composer/stablevoy/stablevoy-php@v1.13.0
+- pkg:composer/stablevoy/stablevoy-php@v1.14.0
+- pkg:composer/stablevoy/stablevoy-php@v1.15.0
+- pkg:composer/stablevoy/stablevoy-php@v1.16.0
 - pkg:composer/stablevoy/stablevoy-php@v1.2.0
 - pkg:composer/stablevoy/stablevoy-php@v1.3.0
 - pkg:composer/stablevoy/stablevoy-php@v1.4.0
@@ -13,3 +16,4 @@
 - pkg:composer/stablevoy/stablevoy-php@v1.7.0
 - pkg:composer/stablevoy/stablevoy-php@v1.8.0
 - pkg:composer/stablevoy/stablevoy-php@v1.9.0
+- pkg:composer/stablevoy/stablevoy-php@v2.0.0
