@@ -318,6 +318,8 @@
 - pkg:composer/survos/meili-bundle@2.45.47
 - pkg:composer/survos/meili-bundle@2.45.49
 - pkg:composer/survos/meili-bundle@2.45.91
+- pkg:composer/survos/meili-bundle@2.46.0
+- pkg:composer/survos/meili-bundle@2.46.17
 - pkg:composer/survos/meili-bundle@2.5.0
 - pkg:composer/survos/meili-bundle@2.5.1
 - pkg:composer/survos/meili-bundle@2.5.2
