@@ -24,7 +24,11 @@
 - pkg:composer/spryker/oauth@2.15.0
 - pkg:composer/spryker/oauth@2.16.0
 - pkg:composer/spryker/oauth@2.17.0
+- pkg:composer/spryker/oauth@2.18.0
+- pkg:composer/spryker/oauth@2.19.0
 - pkg:composer/spryker/oauth@2.2.0
+- pkg:composer/spryker/oauth@2.20.0
+- pkg:composer/spryker/oauth@2.21.0
 - pkg:composer/spryker/oauth@2.3.0
 - pkg:composer/spryker/oauth@2.4.0
 - pkg:composer/spryker/oauth@2.4.1
