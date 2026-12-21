@@ -1,5 +1,6 @@
 - pkg:composer/subugoe/find@0.7.0
 - pkg:composer/subugoe/find@0.8b
+- pkg:composer/subugoe/find@13.0.0
 - pkg:composer/subugoe/find@2.1.0
 - pkg:composer/subugoe/find@3.0.0
 - pkg:composer/subugoe/find@3.1.0
