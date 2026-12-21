@@ -95,3 +95,5 @@
 - pkg:composer/sulu/product-base-bundle@0.9.7
 - pkg:composer/sulu/product-base-bundle@0.9.8
 - pkg:composer/sulu/product-base-bundle@0.9.9
+- pkg:composer/sulu/product-base-bundle@1.0.0-RC1
+- pkg:composer/sulu/product-base-bundle@1.0.0-RC2
