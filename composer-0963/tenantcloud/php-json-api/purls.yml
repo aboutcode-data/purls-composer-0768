@@ -40,3 +40,4 @@
 - pkg:composer/tenantcloud/php-json-api@v7.0.0
 - pkg:composer/tenantcloud/php-json-api@v7.0.1
 - pkg:composer/tenantcloud/php-json-api@v7.0.2
+- pkg:composer/tenantcloud/php-json-api@v7.0.3
