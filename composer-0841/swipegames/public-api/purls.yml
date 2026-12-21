@@ -10,6 +10,10 @@
 - pkg:composer/swipegames/public-api@v1.10.7
 - pkg:composer/swipegames/public-api@v1.10.8
 - pkg:composer/swipegames/public-api@v1.10.9
+- pkg:composer/swipegames/public-api@v1.11.0
+- pkg:composer/swipegames/public-api@v1.11.1
+- pkg:composer/swipegames/public-api@v1.12.0
+- pkg:composer/swipegames/public-api@v1.12.1
 - pkg:composer/swipegames/public-api@v1.2.14
 - pkg:composer/swipegames/public-api@v1.2.15
 - pkg:composer/swipegames/public-api@v1.2.16
