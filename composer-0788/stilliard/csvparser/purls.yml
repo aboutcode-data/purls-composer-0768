@@ -19,3 +19,4 @@
 - pkg:composer/stilliard/csvparser@v1.4.3
 - pkg:composer/stilliard/csvparser@v1.4.4
 - pkg:composer/stilliard/csvparser@v1.5.0
+- pkg:composer/stilliard/csvparser@v1.6.0
