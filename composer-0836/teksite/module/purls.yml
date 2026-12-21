@@ -16,6 +16,7 @@
 - pkg:composer/teksite/module@3.0.7
 - pkg:composer/teksite/module@3.0.8
 - pkg:composer/teksite/module@3.0.9
+- pkg:composer/teksite/module@4.0.0
 - pkg:composer/teksite/module@v0.0.2
 - pkg:composer/teksite/module@v0.0.3
 - pkg:composer/teksite/module@v0.0.4
