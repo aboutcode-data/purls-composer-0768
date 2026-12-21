@@ -44,6 +44,7 @@
 - pkg:composer/slim/slim@3.13.2
 - pkg:composer/slim/slim@3.13.3
 - pkg:composer/slim/slim@3.13.4
+- pkg:composer/slim/slim@3.13.5
 - pkg:composer/slim/slim@3.2.0
 - pkg:composer/slim/slim@3.2.1
 - pkg:composer/slim/slim@3.2.2
@@ -75,6 +76,7 @@
 - pkg:composer/slim/slim@4.16.0
 - pkg:composer/slim/slim@4.16.1
 - pkg:composer/slim/slim@4.16.2
+- pkg:composer/slim/slim@4.16.3
 - pkg:composer/slim/slim@4.2.0
 - pkg:composer/slim/slim@4.3.0
 - pkg:composer/slim/slim@4.4.0
