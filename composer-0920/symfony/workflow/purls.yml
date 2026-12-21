@@ -350,6 +350,7 @@
 - pkg:composer/symfony/workflow@v7.4.0-RC3
 - pkg:composer/symfony/workflow@v7.4.20
 - pkg:composer/symfony/workflow@v7.4.24
+- pkg:composer/symfony/workflow@v7.4.26
 - pkg:composer/symfony/workflow@v7.4.3
 - pkg:composer/symfony/workflow@v7.4.4
 - pkg:composer/symfony/workflow@v7.4.6
@@ -369,7 +370,11 @@
 - pkg:composer/symfony/workflow@v8.1.0-BETA1
 - pkg:composer/symfony/workflow@v8.1.0-BETA3
 - pkg:composer/symfony/workflow@v8.1.12
+- pkg:composer/symfony/workflow@v8.1.14
 - pkg:composer/symfony/workflow@v8.1.8
+- pkg:composer/symfony/workflow@v8.2.0
 - pkg:composer/symfony/workflow@v8.2.0-BETA1
 - pkg:composer/symfony/workflow@v8.2.0-BETA2
 - pkg:composer/symfony/workflow@v8.2.0-RC1
+- pkg:composer/symfony/workflow@v8.2.1
+- pkg:composer/symfony/workflow@v8.2.2

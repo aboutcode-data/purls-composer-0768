@@ -43,6 +43,8 @@
 - pkg:composer/symfony/ux-twig-component@v2.34.0
 - pkg:composer/symfony/ux-twig-component@v2.35.0
 - pkg:composer/symfony/ux-twig-component@v2.36.0
+- pkg:composer/symfony/ux-twig-component@v2.36.4
+- pkg:composer/symfony/ux-twig-component@v2.36.5
 - pkg:composer/symfony/ux-twig-component@v2.4.0
 - pkg:composer/symfony/ux-twig-component@v2.5.0
 - pkg:composer/symfony/ux-twig-component@v2.6.0
@@ -64,3 +66,5 @@
 - pkg:composer/symfony/ux-twig-component@v3.6.0
 - pkg:composer/symfony/ux-twig-component@v3.7.0
 - pkg:composer/symfony/ux-twig-component@v3.8.0
+- pkg:composer/symfony/ux-twig-component@v3.9.0
+- pkg:composer/symfony/ux-twig-component@v3.9.1

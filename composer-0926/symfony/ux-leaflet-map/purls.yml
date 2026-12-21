@@ -26,6 +26,7 @@
 - pkg:composer/symfony/ux-leaflet-map@v2.34.0
 - pkg:composer/symfony/ux-leaflet-map@v2.35.0
 - pkg:composer/symfony/ux-leaflet-map@v2.36.0
+- pkg:composer/symfony/ux-leaflet-map@v2.36.4
 - pkg:composer/symfony/ux-leaflet-map@v3.0.0
 - pkg:composer/symfony/ux-leaflet-map@v3.1.0
 - pkg:composer/symfony/ux-leaflet-map@v3.2.0
@@ -36,3 +37,4 @@
 - pkg:composer/symfony/ux-leaflet-map@v3.6.0
 - pkg:composer/symfony/ux-leaflet-map@v3.7.0
 - pkg:composer/symfony/ux-leaflet-map@v3.8.0
+- pkg:composer/symfony/ux-leaflet-map@v3.9.0

@@ -5,6 +5,8 @@
 - pkg:composer/symfony/ux-toolkit@v2.36.0
 - pkg:composer/symfony/ux-toolkit@v2.36.1
 - pkg:composer/symfony/ux-toolkit@v2.36.3
+- pkg:composer/symfony/ux-toolkit@v2.36.4
+- pkg:composer/symfony/ux-toolkit@v2.36.5
 - pkg:composer/symfony/ux-toolkit@v3.0.0
 - pkg:composer/symfony/ux-toolkit@v3.1.0
 - pkg:composer/symfony/ux-toolkit@v3.2.0
@@ -16,3 +18,5 @@
 - pkg:composer/symfony/ux-toolkit@v3.7.0
 - pkg:composer/symfony/ux-toolkit@v3.7.1
 - pkg:composer/symfony/ux-toolkit@v3.8.0
+- pkg:composer/symfony/ux-toolkit@v3.9.0
+- pkg:composer/symfony/ux-toolkit@v3.9.1
