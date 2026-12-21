@@ -47,6 +47,7 @@
 - pkg:composer/softspring/translatable-bundle@v5.5.12
 - pkg:composer/softspring/translatable-bundle@v5.5.13
 - pkg:composer/softspring/translatable-bundle@v5.5.14
+- pkg:composer/softspring/translatable-bundle@v5.5.15
 - pkg:composer/softspring/translatable-bundle@v5.5.2
 - pkg:composer/softspring/translatable-bundle@v5.5.3
 - pkg:composer/softspring/translatable-bundle@v5.5.4
@@ -56,6 +57,7 @@
 - pkg:composer/softspring/translatable-bundle@v5.5.8
 - pkg:composer/softspring/translatable-bundle@v5.5.9
 - pkg:composer/softspring/translatable-bundle@v5.6.0
+- pkg:composer/softspring/translatable-bundle@v5.6.1
 - pkg:composer/softspring/translatable-bundle@v6.0.0
 - pkg:composer/softspring/translatable-bundle@v6.0.0-rc1
 - pkg:composer/softspring/translatable-bundle@v6.0.0-rc2
@@ -65,4 +67,6 @@
 - pkg:composer/softspring/translatable-bundle@v6.0.4
 - pkg:composer/softspring/translatable-bundle@v6.0.5
 - pkg:composer/softspring/translatable-bundle@v6.0.6
+- pkg:composer/softspring/translatable-bundle@v6.0.7
 - pkg:composer/softspring/translatable-bundle@v6.1.0-alpha1
+- pkg:composer/softspring/translatable-bundle@v6.1.0-alpha2
