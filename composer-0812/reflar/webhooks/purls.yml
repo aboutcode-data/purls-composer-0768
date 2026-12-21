@@ -42,5 +42,6 @@
 - pkg:composer/reflar/webhooks@2.0.0-beta.1
 - pkg:composer/reflar/webhooks@2.0.0-beta.2
 - pkg:composer/reflar/webhooks@2.0.0-beta.3
+- pkg:composer/reflar/webhooks@2.0.1
 - pkg:composer/reflar/webhooks@v0.1.0
 - pkg:composer/reflar/webhooks@v0.1.1
