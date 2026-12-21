@@ -200,3 +200,4 @@
 - pkg:composer/stockinthechannel/import@v4.6.8
 - pkg:composer/stockinthechannel/import@v4.7.0
 - pkg:composer/stockinthechannel/import@v4.7.1
+- pkg:composer/stockinthechannel/import@v5.0.0
