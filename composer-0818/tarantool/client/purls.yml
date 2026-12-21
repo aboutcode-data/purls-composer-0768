@@ -2,6 +2,7 @@
 - pkg:composer/tarantool/client@v0.10.0
 - pkg:composer/tarantool/client@v0.10.1
 - pkg:composer/tarantool/client@v0.11.0
+- pkg:composer/tarantool/client@v0.12.0
 - pkg:composer/tarantool/client@v0.2.0
 - pkg:composer/tarantool/client@v0.3.0
 - pkg:composer/tarantool/client@v0.4.0
