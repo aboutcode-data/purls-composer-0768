@@ -81,3 +81,5 @@
 - pkg:composer/sunnysideup/automated-content-management@5.9.1
 - pkg:composer/sunnysideup/automated-content-management@5.9.2
 - pkg:composer/sunnysideup/automated-content-management@6.0.0
+- pkg:composer/sunnysideup/automated-content-management@7.0.0
+- pkg:composer/sunnysideup/automated-content-management@8.0.0
