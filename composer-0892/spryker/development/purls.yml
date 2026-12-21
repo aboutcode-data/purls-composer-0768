@@ -146,6 +146,7 @@
 - pkg:composer/spryker/development@3.6.1
 - pkg:composer/spryker/development@3.6.2
 - pkg:composer/spryker/development@3.6.3
+- pkg:composer/spryker/development@3.60.0
 - pkg:composer/spryker/development@3.7.0
 - pkg:composer/spryker/development@3.7.1
 - pkg:composer/spryker/development@3.7.2
