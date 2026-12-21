@@ -19,6 +19,7 @@
 - pkg:composer/symfony/mailtrap-mailer@v8.1.0-BETA3
 - pkg:composer/symfony/mailtrap-mailer@v8.1.12
 - pkg:composer/symfony/mailtrap-mailer@v8.1.7
+- pkg:composer/symfony/mailtrap-mailer@v8.2.0
 - pkg:composer/symfony/mailtrap-mailer@v8.2.0-BETA1
 - pkg:composer/symfony/mailtrap-mailer@v8.2.0-BETA2
 - pkg:composer/symfony/mailtrap-mailer@v8.2.0-RC1
