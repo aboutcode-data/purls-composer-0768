@@ -47,3 +47,4 @@
 - pkg:composer/swag/swag-extension-store@6.0.0
 - pkg:composer/swag/swag-extension-store@7.0.0
 - pkg:composer/swag/swag-extension-store@7.0.1
+- pkg:composer/swag/swag-extension-store@7.0.2
