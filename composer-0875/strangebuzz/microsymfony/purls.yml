@@ -41,3 +41,6 @@
 - pkg:composer/strangebuzz/microsymfony@8.0.8
 - pkg:composer/strangebuzz/microsymfony@8.1.0
 - pkg:composer/strangebuzz/microsymfony@8.1.1
+- pkg:composer/strangebuzz/microsymfony@8.1.13
+- pkg:composer/strangebuzz/microsymfony@8.2.0
+- pkg:composer/strangebuzz/microsymfony@8.2.2
