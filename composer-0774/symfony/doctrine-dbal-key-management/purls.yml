@@ -1,2 +1,4 @@
+- pkg:composer/symfony/doctrine-dbal-key-management@v8.2.0
 - pkg:composer/symfony/doctrine-dbal-key-management@v8.2.0-BETA1
 - pkg:composer/symfony/doctrine-dbal-key-management@v8.2.0-RC1
+- pkg:composer/symfony/doctrine-dbal-key-management@v8.2.1
