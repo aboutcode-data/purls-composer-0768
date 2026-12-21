@@ -68,3 +68,4 @@
 - pkg:composer/sundata/php-utilities@v7.2.1
 - pkg:composer/sundata/php-utilities@v7.2.2
 - pkg:composer/sundata/php-utilities@v7.3.0
+- pkg:composer/sundata/php-utilities@v7.4.0
