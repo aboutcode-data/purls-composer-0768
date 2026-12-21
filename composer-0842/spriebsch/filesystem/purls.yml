@@ -6,3 +6,4 @@
 - pkg:composer/spriebsch/filesystem@1.0.6
 - pkg:composer/spriebsch/filesystem@1.0.7
 - pkg:composer/spriebsch/filesystem@1.0.8
+- pkg:composer/spriebsch/filesystem@2.0.0
