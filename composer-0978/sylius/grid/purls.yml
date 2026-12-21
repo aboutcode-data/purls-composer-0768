@@ -79,6 +79,9 @@
 - pkg:composer/sylius/grid@v1.16.0-RC.1
 - pkg:composer/sylius/grid@v1.16.0-RC.2
 - pkg:composer/sylius/grid@v1.16.1
+- pkg:composer/sylius/grid@v1.16.3
+- pkg:composer/sylius/grid@v1.17.0-ALPHA.1
+- pkg:composer/sylius/grid@v1.17.0-ALPHA.2
 - pkg:composer/sylius/grid@v1.2.0
 - pkg:composer/sylius/grid@v1.2.0-BETA
 - pkg:composer/sylius/grid@v1.2.0-RC
