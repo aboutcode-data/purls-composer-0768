@@ -1,0 +1,4 @@
+- pkg:composer/tkotosz/cloudevents-outbox@0.1.0
+- pkg:composer/tkotosz/cloudevents-outbox@0.1.1
+- pkg:composer/tkotosz/cloudevents-outbox@0.1.2
+- pkg:composer/tkotosz/cloudevents-outbox@0.2.0
