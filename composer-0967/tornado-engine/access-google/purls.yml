@@ -11,3 +11,4 @@
 - pkg:composer/tornado-engine/access-google@v0.8.1
 - pkg:composer/tornado-engine/access-google@v0.8.2
 - pkg:composer/tornado-engine/access-google@v0.8.3
+- pkg:composer/tornado-engine/access-google@v0.9.0
