@@ -3,6 +3,8 @@
 - pkg:composer/tweakwise/magento2-tweakwise@v11.1.0
 - pkg:composer/tweakwise/magento2-tweakwise@v11.2.0
 - pkg:composer/tweakwise/magento2-tweakwise@v11.2.1
+- pkg:composer/tweakwise/magento2-tweakwise@v11.2.2
+- pkg:composer/tweakwise/magento2-tweakwise@v11.2.3
 - pkg:composer/tweakwise/magento2-tweakwise@v5.0.0
 - pkg:composer/tweakwise/magento2-tweakwise@v5.0.0-alpha
 - pkg:composer/tweakwise/magento2-tweakwise@v5.0.1
