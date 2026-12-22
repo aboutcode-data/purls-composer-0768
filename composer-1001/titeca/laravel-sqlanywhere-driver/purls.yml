@@ -5,3 +5,4 @@
 - pkg:composer/titeca/laravel-sqlanywhere-driver@1.2
 - pkg:composer/titeca/laravel-sqlanywhere-driver@1.2.1
 - pkg:composer/titeca/laravel-sqlanywhere-driver@1.3.0
+- pkg:composer/titeca/laravel-sqlanywhere-driver@v1.4.0
