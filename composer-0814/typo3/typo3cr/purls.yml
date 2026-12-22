@@ -486,6 +486,7 @@
 - pkg:composer/typo3/typo3cr@8.3.34
 - pkg:composer/typo3/typo3cr@8.3.35
 - pkg:composer/typo3/typo3cr@8.3.36
+- pkg:composer/typo3/typo3cr@8.3.37
 - pkg:composer/typo3/typo3cr@8.3.4
 - pkg:composer/typo3/typo3cr@8.3.5
 - pkg:composer/typo3/typo3cr@8.3.6
@@ -494,6 +495,7 @@
 - pkg:composer/typo3/typo3cr@8.3.9
 - pkg:composer/typo3/typo3cr@8.4.0
 - pkg:composer/typo3/typo3cr@8.4.1
+- pkg:composer/typo3/typo3cr@8.4.10
 - pkg:composer/typo3/typo3cr@8.4.2
 - pkg:composer/typo3/typo3cr@8.4.3
 - pkg:composer/typo3/typo3cr@8.4.4

@@ -187,6 +187,8 @@
 - pkg:composer/typo3/cms-setup@v13.4.39
 - pkg:composer/typo3/cms-setup@v13.4.4
 - pkg:composer/typo3/cms-setup@v13.4.40
+- pkg:composer/typo3/cms-setup@v13.4.41
+- pkg:composer/typo3/cms-setup@v13.4.42
 - pkg:composer/typo3/cms-setup@v13.4.5
 - pkg:composer/typo3/cms-setup@v13.4.6
 - pkg:composer/typo3/cms-setup@v13.4.7
