@@ -5,3 +5,4 @@
 - pkg:composer/sinemacula/laravel-mfa@v0.5.0
 - pkg:composer/sinemacula/laravel-mfa@v0.6.0
 - pkg:composer/sinemacula/laravel-mfa@v0.6.1
+- pkg:composer/sinemacula/laravel-mfa@v0.7.0
