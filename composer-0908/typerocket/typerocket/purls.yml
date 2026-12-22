@@ -74,3 +74,7 @@
 - pkg:composer/typerocket/typerocket@v6.0.0-alpha
 - pkg:composer/typerocket/typerocket@v6.1.0
 - pkg:composer/typerocket/typerocket@v6.1.1
+- pkg:composer/typerocket/typerocket@v7.0.0
+- pkg:composer/typerocket/typerocket@v7.0.0-rc.1
+- pkg:composer/typerocket/typerocket@v7.0.0-rc.2
+- pkg:composer/typerocket/typerocket@v7.0.1
