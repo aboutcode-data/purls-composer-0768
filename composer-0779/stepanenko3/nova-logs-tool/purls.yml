@@ -28,3 +28,5 @@
 - pkg:composer/stepanenko3/nova-logs-tool@v2.2.3
 - pkg:composer/stepanenko3/nova-logs-tool@v2.3.0
 - pkg:composer/stepanenko3/nova-logs-tool@v3.0.0
+- pkg:composer/stepanenko3/nova-logs-tool@v4.0.0
+- pkg:composer/stepanenko3/nova-logs-tool@v4.1.0

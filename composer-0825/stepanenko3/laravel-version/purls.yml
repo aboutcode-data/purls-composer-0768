@@ -2,3 +2,4 @@
 - pkg:composer/stepanenko3/laravel-version@v1.4.1
 - pkg:composer/stepanenko3/laravel-version@v1.4.2
 - pkg:composer/stepanenko3/laravel-version@v1.4.3
+- pkg:composer/stepanenko3/laravel-version@v2.0.0
