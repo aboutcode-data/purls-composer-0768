@@ -170,9 +170,12 @@
 - pkg:composer/tecnickcom/tcpdf@7.0.32
 - pkg:composer/tecnickcom/tcpdf@7.0.33
 - pkg:composer/tecnickcom/tcpdf@7.0.34
+- pkg:composer/tecnickcom/tcpdf@7.0.35
 - pkg:composer/tecnickcom/tcpdf@7.0.4
 - pkg:composer/tecnickcom/tcpdf@7.0.5
 - pkg:composer/tecnickcom/tcpdf@7.0.6
 - pkg:composer/tecnickcom/tcpdf@7.0.7
 - pkg:composer/tecnickcom/tcpdf@7.0.8
 - pkg:composer/tecnickcom/tcpdf@7.0.9
+- pkg:composer/tecnickcom/tcpdf@7.1.0
+- pkg:composer/tecnickcom/tcpdf@7.1.1
