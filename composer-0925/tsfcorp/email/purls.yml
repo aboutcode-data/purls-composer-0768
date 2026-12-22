@@ -24,6 +24,7 @@
 - pkg:composer/tsfcorp/email@v10.0.2
 - pkg:composer/tsfcorp/email@v10.0.3
 - pkg:composer/tsfcorp/email@v10.0.4
+- pkg:composer/tsfcorp/email@v10.0.5
 - pkg:composer/tsfcorp/email@v2.0.0
 - pkg:composer/tsfcorp/email@v2.0.1
 - pkg:composer/tsfcorp/email@v2.0.2
