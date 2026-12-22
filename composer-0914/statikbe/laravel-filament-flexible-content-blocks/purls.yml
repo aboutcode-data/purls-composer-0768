@@ -78,6 +78,7 @@
 - pkg:composer/statikbe/laravel-filament-flexible-content-blocks@v3.1.5
 - pkg:composer/statikbe/laravel-filament-flexible-content-blocks@v3.1.6
 - pkg:composer/statikbe/laravel-filament-flexible-content-blocks@v3.1.7
+- pkg:composer/statikbe/laravel-filament-flexible-content-blocks@v3.1.8
 - pkg:composer/statikbe/laravel-filament-flexible-content-blocks@v4.0.0
 - pkg:composer/statikbe/laravel-filament-flexible-content-blocks@v4.0.1
 - pkg:composer/statikbe/laravel-filament-flexible-content-blocks@v4.0.2
@@ -97,3 +98,4 @@
 - pkg:composer/statikbe/laravel-filament-flexible-content-blocks@v4.4.0
 - pkg:composer/statikbe/laravel-filament-flexible-content-blocks@v4.4.1
 - pkg:composer/statikbe/laravel-filament-flexible-content-blocks@v4.5.0
+- pkg:composer/statikbe/laravel-filament-flexible-content-blocks@v4.5.1
