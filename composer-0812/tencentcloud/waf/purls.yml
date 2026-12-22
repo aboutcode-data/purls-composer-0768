@@ -528,6 +528,7 @@
 - pkg:composer/tencentcloud/waf@3.0.1723
 - pkg:composer/tencentcloud/waf@3.0.1724
 - pkg:composer/tencentcloud/waf@3.0.1725
+- pkg:composer/tencentcloud/waf@3.0.1726
 - pkg:composer/tencentcloud/waf@3.0.349
 - pkg:composer/tencentcloud/waf@3.0.350
 - pkg:composer/tencentcloud/waf@3.0.351
