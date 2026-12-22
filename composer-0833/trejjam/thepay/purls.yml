@@ -23,3 +23,6 @@
 - pkg:composer/trejjam/thepay@v4.0.1
 - pkg:composer/trejjam/thepay@v4.0.1-rc0
 - pkg:composer/trejjam/thepay@v4.0.2
+- pkg:composer/trejjam/thepay@v4.1.0
+- pkg:composer/trejjam/thepay@v4.1.1
+- pkg:composer/trejjam/thepay@v5.0.0
