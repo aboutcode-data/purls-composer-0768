@@ -3,3 +3,4 @@
 - pkg:composer/sameoldnick/laravel-ntfy@v2.1.0
 - pkg:composer/sameoldnick/laravel-ntfy@v2.2.0
 - pkg:composer/sameoldnick/laravel-ntfy@v2.3.0
+- pkg:composer/sameoldnick/laravel-ntfy@v3.0.0
