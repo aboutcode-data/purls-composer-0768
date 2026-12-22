@@ -228,3 +228,6 @@
 - pkg:composer/tecnickcom/tc-lib-pdf@8.92.1
 - pkg:composer/tecnickcom/tc-lib-pdf@8.93.0
 - pkg:composer/tecnickcom/tc-lib-pdf@8.93.3
+- pkg:composer/tecnickcom/tc-lib-pdf@8.94.0
+- pkg:composer/tecnickcom/tc-lib-pdf@8.95.0
+- pkg:composer/tecnickcom/tc-lib-pdf@8.95.1
