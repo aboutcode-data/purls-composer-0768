@@ -15,6 +15,10 @@
 - pkg:composer/thedoctor0/filament-datatable@v1.0.3
 - pkg:composer/thedoctor0/filament-datatable@v1.0.9
 - pkg:composer/thedoctor0/filament-datatable@v1.1.0
+- pkg:composer/thedoctor0/filament-datatable@v1.10.0
+- pkg:composer/thedoctor0/filament-datatable@v1.10.1
+- pkg:composer/thedoctor0/filament-datatable@v1.10.2
+- pkg:composer/thedoctor0/filament-datatable@v1.10.3
 - pkg:composer/thedoctor0/filament-datatable@v1.2.0
 - pkg:composer/thedoctor0/filament-datatable@v1.2.1
 - pkg:composer/thedoctor0/filament-datatable@v1.3.0
@@ -31,3 +35,9 @@
 - pkg:composer/thedoctor0/filament-datatable@v1.7.0
 - pkg:composer/thedoctor0/filament-datatable@v1.7.1
 - pkg:composer/thedoctor0/filament-datatable@v1.8.0
+- pkg:composer/thedoctor0/filament-datatable@v1.9.0
+- pkg:composer/thedoctor0/filament-datatable@v1.9.1
+- pkg:composer/thedoctor0/filament-datatable@v1.9.2
+- pkg:composer/thedoctor0/filament-datatable@v1.9.3
+- pkg:composer/thedoctor0/filament-datatable@v1.9.4
+- pkg:composer/thedoctor0/filament-datatable@v1.9.5
