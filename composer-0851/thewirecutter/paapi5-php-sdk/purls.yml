@@ -9,3 +9,5 @@
 - pkg:composer/thewirecutter/paapi5-php-sdk@v1.3.0
 - pkg:composer/thewirecutter/paapi5-php-sdk@v2.0.0
 - pkg:composer/thewirecutter/paapi5-php-sdk@v2.1.0
+- pkg:composer/thewirecutter/paapi5-php-sdk@v2.2.0
+- pkg:composer/thewirecutter/paapi5-php-sdk@v2.3.0
