@@ -40,6 +40,7 @@
 - pkg:composer/studio-design/studio-auth-php@v0.12.1-rc.203
 - pkg:composer/studio-design/studio-auth-php@v0.12.1-rc.204
 - pkg:composer/studio-design/studio-auth-php@v0.12.1-rc.205
+- pkg:composer/studio-design/studio-auth-php@v0.12.1-rc.206
 - pkg:composer/studio-design/studio-auth-php@v0.2.11
 - pkg:composer/studio-design/studio-auth-php@v0.2.12
 - pkg:composer/studio-design/studio-auth-php@v0.2.13
