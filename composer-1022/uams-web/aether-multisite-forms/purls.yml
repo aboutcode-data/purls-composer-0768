@@ -1,5 +1,7 @@
 - pkg:composer/uams-web/aether-multisite-forms@v0.1.0
 - pkg:composer/uams-web/aether-multisite-forms@v0.1.1
+- pkg:composer/uams-web/aether-multisite-forms@v0.10.0
+- pkg:composer/uams-web/aether-multisite-forms@v0.10.1
 - pkg:composer/uams-web/aether-multisite-forms@v0.2.0
 - pkg:composer/uams-web/aether-multisite-forms@v0.3.0
 - pkg:composer/uams-web/aether-multisite-forms@v0.4.0
@@ -13,3 +15,4 @@
 - pkg:composer/uams-web/aether-multisite-forms@v0.8.0
 - pkg:composer/uams-web/aether-multisite-forms@v0.8.1
 - pkg:composer/uams-web/aether-multisite-forms@v0.8.2
+- pkg:composer/uams-web/aether-multisite-forms@v0.9.0

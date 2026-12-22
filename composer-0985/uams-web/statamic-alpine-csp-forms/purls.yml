@@ -4,3 +4,7 @@
 - pkg:composer/uams-web/statamic-alpine-csp-forms@v0.3.1
 - pkg:composer/uams-web/statamic-alpine-csp-forms@v0.3.2
 - pkg:composer/uams-web/statamic-alpine-csp-forms@v0.3.3
+- pkg:composer/uams-web/statamic-alpine-csp-forms@v0.4.0
+- pkg:composer/uams-web/statamic-alpine-csp-forms@v0.4.1
+- pkg:composer/uams-web/statamic-alpine-csp-forms@v0.4.2
+- pkg:composer/uams-web/statamic-alpine-csp-forms@v0.4.3

@@ -1,0 +1,6 @@
+- pkg:composer/uams-web/patches-statamic-cms@v1.0.0
+- pkg:composer/uams-web/patches-statamic-cms@v1.1.0
+- pkg:composer/uams-web/patches-statamic-cms@v1.2.0
+- pkg:composer/uams-web/patches-statamic-cms@v1.3.0
+- pkg:composer/uams-web/patches-statamic-cms@v1.4.0
+- pkg:composer/uams-web/patches-statamic-cms@v1.5.0
