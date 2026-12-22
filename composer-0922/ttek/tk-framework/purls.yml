@@ -224,6 +224,8 @@
 - pkg:composer/ttek/tk-framework@8.0.96
 - pkg:composer/ttek/tk-framework@8.0.98
 - pkg:composer/ttek/tk-framework@8.1.0
+- pkg:composer/ttek/tk-framework@8.1.10
 - pkg:composer/ttek/tk-framework@8.1.2
 - pkg:composer/ttek/tk-framework@8.1.4
 - pkg:composer/ttek/tk-framework@8.1.6
+- pkg:composer/ttek/tk-framework@8.1.8
