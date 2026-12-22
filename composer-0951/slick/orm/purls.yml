@@ -3,3 +3,4 @@
 - pkg:composer/slick/orm@v2.1.0
 - pkg:composer/slick/orm@v2.2.0
 - pkg:composer/slick/orm@v2.3.0
+- pkg:composer/slick/orm@v3.0.0
