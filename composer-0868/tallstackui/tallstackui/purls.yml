@@ -257,6 +257,7 @@
 - pkg:composer/tallstackui/tallstackui@v3.5.9
 - pkg:composer/tallstackui/tallstackui@v4.0.0
 - pkg:composer/tallstackui/tallstackui@v4.1.0
+- pkg:composer/tallstackui/tallstackui@v4.10.0
 - pkg:composer/tallstackui/tallstackui@v4.2.0
 - pkg:composer/tallstackui/tallstackui@v4.2.1
 - pkg:composer/tallstackui/tallstackui@v4.2.2
