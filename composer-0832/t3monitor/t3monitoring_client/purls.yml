@@ -9,6 +9,7 @@
 - pkg:composer/t3monitor/t3monitoring_client@11.0.0
 - pkg:composer/t3monitor/t3monitoring_client@11.0.2
 - pkg:composer/t3monitor/t3monitoring_client@11.0.3
+- pkg:composer/t3monitor/t3monitoring_client@11.0.4
 - pkg:composer/t3monitor/t3monitoring_client@9.0.0
 - pkg:composer/t3monitor/t3monitoring_client@9.0.2
 - pkg:composer/t3monitor/t3monitoring_client@9.0.3
