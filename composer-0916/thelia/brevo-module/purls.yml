@@ -26,3 +26,4 @@
 - pkg:composer/thelia/brevo-module@1.1.9
 - pkg:composer/thelia/brevo-module@2.0.0
 - pkg:composer/thelia/brevo-module@2.0.1
+- pkg:composer/thelia/brevo-module@2.0.2

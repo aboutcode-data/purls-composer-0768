@@ -44,6 +44,14 @@
 - pkg:composer/thelia/cms-module@2.42.2
 - pkg:composer/thelia/cms-module@2.42.3
 - pkg:composer/thelia/cms-module@2.42.4
+- pkg:composer/thelia/cms-module@2.42.5
+- pkg:composer/thelia/cms-module@2.42.6
+- pkg:composer/thelia/cms-module@2.43.0
+- pkg:composer/thelia/cms-module@2.43.1
+- pkg:composer/thelia/cms-module@2.43.2
+- pkg:composer/thelia/cms-module@2.43.3
+- pkg:composer/thelia/cms-module@2.43.4
+- pkg:composer/thelia/cms-module@2.43.5
 - pkg:composer/thelia/cms-module@2.5.0
 - pkg:composer/thelia/cms-module@2.6.0
 - pkg:composer/thelia/cms-module@2.6.1
@@ -57,3 +65,6 @@
 - pkg:composer/thelia/cms-module@2.8.3
 - pkg:composer/thelia/cms-module@2.8.4
 - pkg:composer/thelia/cms-module@2.9.0
+- pkg:composer/thelia/cms-module@3.0.0
+- pkg:composer/thelia/cms-module@3.1.0
+- pkg:composer/thelia/cms-module@3.1.1
