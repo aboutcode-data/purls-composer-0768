@@ -14,6 +14,7 @@
 - pkg:composer/wexample/symfony-content@4.0.14
 - pkg:composer/wexample/symfony-content@4.0.15
 - pkg:composer/wexample/symfony-content@4.0.16
+- pkg:composer/wexample/symfony-content@4.0.17
 - pkg:composer/wexample/symfony-content@4.0.2
 - pkg:composer/wexample/symfony-content@4.0.3
 - pkg:composer/wexample/symfony-content@4.0.4
@@ -22,3 +23,5 @@
 - pkg:composer/wexample/symfony-content@4.0.7
 - pkg:composer/wexample/symfony-content@4.0.8
 - pkg:composer/wexample/symfony-content@4.0.9
+- pkg:composer/wexample/symfony-content@5.0.0
+- pkg:composer/wexample/symfony-content@6.0.0

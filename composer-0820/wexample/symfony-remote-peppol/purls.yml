@@ -8,3 +8,5 @@
 - pkg:composer/wexample/symfony-remote-peppol@2.0.6
 - pkg:composer/wexample/symfony-remote-peppol@2.0.7
 - pkg:composer/wexample/symfony-remote-peppol@3.0.0
+- pkg:composer/wexample/symfony-remote-peppol@3.0.1
+- pkg:composer/wexample/symfony-remote-peppol@4.0.0

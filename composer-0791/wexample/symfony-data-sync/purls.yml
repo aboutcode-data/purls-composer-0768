@@ -149,3 +149,6 @@
 - pkg:composer/wexample/symfony-data-sync@3.1.5
 - pkg:composer/wexample/symfony-data-sync@3.1.6
 - pkg:composer/wexample/symfony-data-sync@3.1.7
+- pkg:composer/wexample/symfony-data-sync@3.1.8
+- pkg:composer/wexample/symfony-data-sync@3.2.0
+- pkg:composer/wexample/symfony-data-sync@3.3.0

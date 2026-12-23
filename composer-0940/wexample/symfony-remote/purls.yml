@@ -17,3 +17,5 @@
 - pkg:composer/wexample/symfony-remote@2.2.0
 - pkg:composer/wexample/symfony-remote@2.3.0
 - pkg:composer/wexample/symfony-remote@2.4.0
+- pkg:composer/wexample/symfony-remote@2.4.1
+- pkg:composer/wexample/symfony-remote@3.0.0
