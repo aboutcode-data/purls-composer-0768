@@ -67,11 +67,13 @@
 - pkg:composer/verbb/snipcart@1.6.0
 - pkg:composer/verbb/snipcart@1.6.1
 - pkg:composer/verbb/snipcart@1.7.0
+- pkg:composer/verbb/snipcart@1.7.1
 - pkg:composer/verbb/snipcart@2.0.0
 - pkg:composer/verbb/snipcart@2.1.0
 - pkg:composer/verbb/snipcart@2.1.1
 - pkg:composer/verbb/snipcart@2.1.10
 - pkg:composer/verbb/snipcart@2.1.11
+- pkg:composer/verbb/snipcart@2.1.12
 - pkg:composer/verbb/snipcart@2.1.2
 - pkg:composer/verbb/snipcart@2.1.3
 - pkg:composer/verbb/snipcart@2.1.4
@@ -99,3 +101,4 @@
 - pkg:composer/verbb/snipcart@3.0.8
 - pkg:composer/verbb/snipcart@3.0.9
 - pkg:composer/verbb/snipcart@3.1.0
+- pkg:composer/verbb/snipcart@3.2.0
