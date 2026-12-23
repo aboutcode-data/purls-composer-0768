@@ -24,3 +24,9 @@
 - pkg:composer/wearesho-team/yii-token-registration@3.2.0
 - pkg:composer/wearesho-team/yii-token-registration@3.2.1
 - pkg:composer/wearesho-team/yii-token-registration@3.2.2
+- pkg:composer/wearesho-team/yii-token-registration@4.0.0
+- pkg:composer/wearesho-team/yii-token-registration@4.1.0
+- pkg:composer/wearesho-team/yii-token-registration@5.0.0
+- pkg:composer/wearesho-team/yii-token-registration@5.0.0-beta
+- pkg:composer/wearesho-team/yii-token-registration@5.1.0
+- pkg:composer/wearesho-team/yii-token-registration@5.2.0
