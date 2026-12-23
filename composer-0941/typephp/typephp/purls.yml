@@ -66,6 +66,7 @@
 - pkg:composer/typephp/typephp@v0.16.0
 - pkg:composer/typephp/typephp@v0.16.1
 - pkg:composer/typephp/typephp@v0.16.2
+- pkg:composer/typephp/typephp@v0.16.3
 - pkg:composer/typephp/typephp@v0.2.0
 - pkg:composer/typephp/typephp@v0.2.1
 - pkg:composer/typephp/typephp@v0.2.2
