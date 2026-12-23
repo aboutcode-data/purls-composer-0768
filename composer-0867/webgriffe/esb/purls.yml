@@ -25,3 +25,5 @@
 - pkg:composer/webgriffe/esb@v2.0.0
 - pkg:composer/webgriffe/esb@v2.1.0
 - pkg:composer/webgriffe/esb@v2.2.0
+- pkg:composer/webgriffe/esb@v2.9.0
+- pkg:composer/webgriffe/esb@v2.9.1
