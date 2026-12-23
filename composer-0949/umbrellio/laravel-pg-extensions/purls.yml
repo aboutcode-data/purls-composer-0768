@@ -68,4 +68,13 @@
 - pkg:composer/umbrellio/laravel-pg-extensions@7.0.2
 - pkg:composer/umbrellio/laravel-pg-extensions@7.1.0
 - pkg:composer/umbrellio/laravel-pg-extensions@7.2.0
+- pkg:composer/umbrellio/laravel-pg-extensions@7.3.0
+- pkg:composer/umbrellio/laravel-pg-extensions@7.3.1
+- pkg:composer/umbrellio/laravel-pg-extensions@7.3.2
+- pkg:composer/umbrellio/laravel-pg-extensions@7.3.3
+- pkg:composer/umbrellio/laravel-pg-extensions@7.3.4
 - pkg:composer/umbrellio/laravel-pg-extensions@8.0.0
+- pkg:composer/umbrellio/laravel-pg-extensions@8.0.1
+- pkg:composer/umbrellio/laravel-pg-extensions@8.1.0
+- pkg:composer/umbrellio/laravel-pg-extensions@8.1.1
+- pkg:composer/umbrellio/laravel-pg-extensions@8.2.0
