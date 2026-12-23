@@ -2,3 +2,4 @@
 - pkg:composer/tixelrocks/laravel-safe-logger@0.2
 - pkg:composer/tixelrocks/laravel-safe-logger@0.3
 - pkg:composer/tixelrocks/laravel-safe-logger@0.4
+- pkg:composer/tixelrocks/laravel-safe-logger@0.4.1
