@@ -179,3 +179,4 @@
 - pkg:composer/tecnickcom/tcpdf@7.0.9
 - pkg:composer/tecnickcom/tcpdf@7.1.0
 - pkg:composer/tecnickcom/tcpdf@7.1.1
+- pkg:composer/tecnickcom/tcpdf@7.1.2
