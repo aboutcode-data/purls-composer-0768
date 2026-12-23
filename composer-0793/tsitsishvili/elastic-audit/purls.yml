@@ -27,3 +27,4 @@
 - pkg:composer/tsitsishvili/elastic-audit@v6.1.1
 - pkg:composer/tsitsishvili/elastic-audit@v6.1.2
 - pkg:composer/tsitsishvili/elastic-audit@v6.1.3
+- pkg:composer/tsitsishvili/elastic-audit@v7.0.0
