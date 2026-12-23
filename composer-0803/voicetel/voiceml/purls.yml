@@ -12,6 +12,15 @@
 - pkg:composer/voicetel/voiceml@v0.6.2
 - pkg:composer/voicetel/voiceml@v0.6.3
 - pkg:composer/voicetel/voiceml@v0.6.4
+- pkg:composer/voicetel/voiceml@v0.9.11
+- pkg:composer/voicetel/voiceml@v0.9.12
+- pkg:composer/voicetel/voiceml@v0.9.13
+- pkg:composer/voicetel/voiceml@v0.9.16
+- pkg:composer/voicetel/voiceml@v0.9.17
+- pkg:composer/voicetel/voiceml@v0.9.18
+- pkg:composer/voicetel/voiceml@v0.9.19
 - pkg:composer/voicetel/voiceml@v0.9.3
 - pkg:composer/voicetel/voiceml@v0.9.4
 - pkg:composer/voicetel/voiceml@v0.9.5
+- pkg:composer/voicetel/voiceml@v0.9.8
+- pkg:composer/voicetel/voiceml@v0.9.9
