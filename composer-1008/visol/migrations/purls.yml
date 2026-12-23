@@ -5,3 +5,4 @@
 - pkg:composer/visol/migrations@4.0.0
 - pkg:composer/visol/migrations@4.1.0
 - pkg:composer/visol/migrations@5.0.0
+- pkg:composer/visol/migrations@6.0.0
