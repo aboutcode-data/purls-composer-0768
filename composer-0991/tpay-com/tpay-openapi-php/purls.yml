@@ -49,3 +49,4 @@
 - pkg:composer/tpay-com/tpay-openapi-php@2.5.2
 - pkg:composer/tpay-com/tpay-openapi-php@2.5.3
 - pkg:composer/tpay-com/tpay-openapi-php@2.6.0
+- pkg:composer/tpay-com/tpay-openapi-php@3.0.0
