@@ -111,3 +111,5 @@
 - pkg:composer/vinou/site-builder@4.6.1
 - pkg:composer/vinou/site-builder@4.7.0
 - pkg:composer/vinou/site-builder@4.7.1
+- pkg:composer/vinou/site-builder@4.8.0
+- pkg:composer/vinou/site-builder@5.0.0
