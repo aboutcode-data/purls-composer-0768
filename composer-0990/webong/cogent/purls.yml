@@ -11,6 +11,15 @@
 - pkg:composer/webong/cogent@v0.14.2
 - pkg:composer/webong/cogent@v0.14.3
 - pkg:composer/webong/cogent@v0.14.4
+- pkg:composer/webong/cogent@v0.14.5
+- pkg:composer/webong/cogent@v0.14.6
+- pkg:composer/webong/cogent@v0.14.7
+- pkg:composer/webong/cogent@v0.14.8
+- pkg:composer/webong/cogent@v0.14.9
+- pkg:composer/webong/cogent@v0.15.0
+- pkg:composer/webong/cogent@v0.15.1
+- pkg:composer/webong/cogent@v0.16.0
+- pkg:composer/webong/cogent@v0.17.0
 - pkg:composer/webong/cogent@v0.2.0
 - pkg:composer/webong/cogent@v0.3.0
 - pkg:composer/webong/cogent@v0.4.0
