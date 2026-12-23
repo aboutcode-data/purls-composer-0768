@@ -13,6 +13,8 @@
 - pkg:composer/westng/oceanengine-sdk-php@4.0.2
 - pkg:composer/westng/oceanengine-sdk-php@4.0.3
 - pkg:composer/westng/oceanengine-sdk-php@4.0.5
+- pkg:composer/westng/oceanengine-sdk-php@4.1.0
+- pkg:composer/westng/oceanengine-sdk-php@4.2.0
 - pkg:composer/westng/oceanengine-sdk-php@v1.0.0
 - pkg:composer/westng/oceanengine-sdk-php@v1.0.1
 - pkg:composer/westng/oceanengine-sdk-php@v1.0.2
