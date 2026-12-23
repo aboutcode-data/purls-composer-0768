@@ -80,6 +80,17 @@
 - pkg:composer/webpatser/fledge-framework@v13.45.0.1
 - pkg:composer/webpatser/fledge-framework@v13.45.0.2
 - pkg:composer/webpatser/fledge-framework@v13.45.0.3
+- pkg:composer/webpatser/fledge-framework@v13.46.0.1
+- pkg:composer/webpatser/fledge-framework@v13.46.0.2
+- pkg:composer/webpatser/fledge-framework@v13.46.0.3
+- pkg:composer/webpatser/fledge-framework@v13.47.0.1
+- pkg:composer/webpatser/fledge-framework@v13.47.0.2
+- pkg:composer/webpatser/fledge-framework@v13.47.0.3
+- pkg:composer/webpatser/fledge-framework@v13.48.0.1
+- pkg:composer/webpatser/fledge-framework@v13.48.0.2
+- pkg:composer/webpatser/fledge-framework@v13.48.0.3
+- pkg:composer/webpatser/fledge-framework@v13.49.0.1
+- pkg:composer/webpatser/fledge-framework@v13.49.0.2
 - pkg:composer/webpatser/fledge-framework@v13.5.0.1
 - pkg:composer/webpatser/fledge-framework@v13.5.0.2
 - pkg:composer/webpatser/fledge-framework@v13.6.0.1
