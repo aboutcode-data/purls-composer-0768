@@ -107,7 +107,11 @@
 - pkg:composer/voku/anti-xss@4.1.49
 - pkg:composer/voku/anti-xss@4.1.5
 - pkg:composer/voku/anti-xss@4.1.50
+- pkg:composer/voku/anti-xss@4.1.51
 - pkg:composer/voku/anti-xss@4.1.6
 - pkg:composer/voku/anti-xss@4.1.7
 - pkg:composer/voku/anti-xss@4.1.8
 - pkg:composer/voku/anti-xss@4.1.9
+- pkg:composer/voku/anti-xss@4.2.0
+- pkg:composer/voku/anti-xss@4.2.1
+- pkg:composer/voku/anti-xss@4.2.2
