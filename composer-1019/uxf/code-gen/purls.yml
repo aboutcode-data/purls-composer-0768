@@ -246,4 +246,6 @@
 - pkg:composer/uxf/code-gen@3.90.0
 - pkg:composer/uxf/code-gen@3.91.0
 - pkg:composer/uxf/code-gen@3.91.1
+- pkg:composer/uxf/code-gen@3.93.0
+- pkg:composer/uxf/code-gen@3.94.2
 - pkg:composer/uxf/code-gen@v1.0.0
