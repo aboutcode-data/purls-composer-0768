@@ -45,3 +45,5 @@
 - pkg:composer/wbengine/wbengine@v6.6.0
 - pkg:composer/wbengine/wbengine@v6.7.0
 - pkg:composer/wbengine/wbengine@v6.7.1
+- pkg:composer/wbengine/wbengine@v6.8.0
+- pkg:composer/wbengine/wbengine@v6.9.0
