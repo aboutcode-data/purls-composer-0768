@@ -28,7 +28,9 @@
 - pkg:composer/wackowiki/wackowiki@6.0.36
 - pkg:composer/wackowiki/wackowiki@6.0.37
 - pkg:composer/wackowiki/wackowiki@6.0.38
+- pkg:composer/wackowiki/wackowiki@6.0.39
 - pkg:composer/wackowiki/wackowiki@6.0.4
+- pkg:composer/wackowiki/wackowiki@6.0.40
 - pkg:composer/wackowiki/wackowiki@6.0.5
 - pkg:composer/wackowiki/wackowiki@6.0.6
 - pkg:composer/wackowiki/wackowiki@6.0.7
@@ -58,6 +60,8 @@
 - pkg:composer/wackowiki/wackowiki@6.1.28
 - pkg:composer/wackowiki/wackowiki@6.1.29
 - pkg:composer/wackowiki/wackowiki@6.1.3
+- pkg:composer/wackowiki/wackowiki@6.1.30
+- pkg:composer/wackowiki/wackowiki@6.1.31
 - pkg:composer/wackowiki/wackowiki@6.1.4
 - pkg:composer/wackowiki/wackowiki@6.1.5
 - pkg:composer/wackowiki/wackowiki@6.1.6
@@ -66,6 +70,10 @@
 - pkg:composer/wackowiki/wackowiki@6.1.9
 - pkg:composer/wackowiki/wackowiki@6.2.0
 - pkg:composer/wackowiki/wackowiki@6.2.1
+- pkg:composer/wackowiki/wackowiki@6.2.2
+- pkg:composer/wackowiki/wackowiki@6.2.3
 - pkg:composer/wackowiki/wackowiki@6.3.0
 - pkg:composer/wackowiki/wackowiki@6.3.1
 - pkg:composer/wackowiki/wackowiki@6.3.2
+- pkg:composer/wackowiki/wackowiki@6.3.3
+- pkg:composer/wackowiki/wackowiki@6.3.4
