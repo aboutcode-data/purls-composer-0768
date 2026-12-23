@@ -31,3 +31,5 @@
 - pkg:composer/werkstattl/openblogware@5.3.3
 - pkg:composer/werkstattl/openblogware@5.3.4
 - pkg:composer/werkstattl/openblogware@5.3.5
+- pkg:composer/werkstattl/openblogware@5.4.0
+- pkg:composer/werkstattl/openblogware@5.5.0
