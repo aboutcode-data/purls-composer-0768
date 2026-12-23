@@ -31,6 +31,7 @@
 - pkg:composer/vrok/symfony-addons@3.8.0
 - pkg:composer/vrok/symfony-addons@4.0.0
 - pkg:composer/vrok/symfony-addons@4.1.0
+- pkg:composer/vrok/symfony-addons@4.2.0
 - pkg:composer/vrok/symfony-addons@v1.0.0
 - pkg:composer/vrok/symfony-addons@v1.1.0
 - pkg:composer/vrok/symfony-addons@v1.1.1
