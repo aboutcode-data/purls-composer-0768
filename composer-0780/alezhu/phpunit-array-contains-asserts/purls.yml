@@ -7,6 +7,7 @@
 - pkg:composer/alezhu/phpunit-array-contains-asserts@11.0.0
 - pkg:composer/alezhu/phpunit-array-contains-asserts@12.0.0
 - pkg:composer/alezhu/phpunit-array-contains-asserts@13.0.0
+- pkg:composer/alezhu/phpunit-array-contains-asserts@13.0.1
 - pkg:composer/alezhu/phpunit-array-contains-asserts@8.0.0
 - pkg:composer/alezhu/phpunit-array-contains-asserts@8.0.1
 - pkg:composer/alezhu/phpunit-array-contains-asserts@8.0.2
