@@ -13,3 +13,5 @@
 - pkg:composer/ajshort/silverstripe-addressable@5.0.1
 - pkg:composer/ajshort/silverstripe-addressable@5.0.2
 - pkg:composer/ajshort/silverstripe-addressable@5.0.3
+- pkg:composer/ajshort/silverstripe-addressable@5.1.0
+- pkg:composer/ajshort/silverstripe-addressable@5.2.0
