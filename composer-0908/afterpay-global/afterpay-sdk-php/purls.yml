@@ -25,3 +25,4 @@
 - pkg:composer/afterpay-global/afterpay-sdk-php@1.6.2
 - pkg:composer/afterpay-global/afterpay-sdk-php@1.7.0
 - pkg:composer/afterpay-global/afterpay-sdk-php@1.8.0
+- pkg:composer/afterpay-global/afterpay-sdk-php@1.8.1
