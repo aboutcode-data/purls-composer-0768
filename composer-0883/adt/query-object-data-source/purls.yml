@@ -31,3 +31,5 @@
 - pkg:composer/adt/query-object-data-source@v2.7
 - pkg:composer/adt/query-object-data-source@v3.0
 - pkg:composer/adt/query-object-data-source@v3.0.1
+- pkg:composer/adt/query-object-data-source@v3.0.2
+- pkg:composer/adt/query-object-data-source@v3.1.0
