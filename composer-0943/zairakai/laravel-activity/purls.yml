@@ -5,6 +5,9 @@
 - pkg:composer/zairakai/laravel-activity@4.1.0
 - pkg:composer/zairakai/laravel-activity@4.1.1
 - pkg:composer/zairakai/laravel-activity@4.1.2
+- pkg:composer/zairakai/laravel-activity@4.1.3
+- pkg:composer/zairakai/laravel-activity@4.1.4
+- pkg:composer/zairakai/laravel-activity@5.0.0
 - pkg:composer/zairakai/laravel-activity@v1.0.0
 - pkg:composer/zairakai/laravel-activity@v1.0.1
 - pkg:composer/zairakai/laravel-activity@v2.0.0
