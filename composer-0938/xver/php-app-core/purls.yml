@@ -12,6 +12,8 @@
 - pkg:composer/xver/php-app-core@1.0.9
 - pkg:composer/xver/php-app-core@2.0.0
 - pkg:composer/xver/php-app-core@2.0.1
+- pkg:composer/xver/php-app-core@2.0.10
+- pkg:composer/xver/php-app-core@2.0.11
 - pkg:composer/xver/php-app-core@2.0.2
 - pkg:composer/xver/php-app-core@2.0.3
 - pkg:composer/xver/php-app-core@2.0.4
@@ -19,3 +21,4 @@
 - pkg:composer/xver/php-app-core@2.0.6
 - pkg:composer/xver/php-app-core@2.0.7
 - pkg:composer/xver/php-app-core@2.0.8
+- pkg:composer/xver/php-app-core@2.0.9
