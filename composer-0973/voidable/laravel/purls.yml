@@ -91,6 +91,12 @@
 - pkg:composer/voidable/laravel@v0.58.1
 - pkg:composer/voidable/laravel@v0.59.0
 - pkg:composer/voidable/laravel@v0.59.1
+- pkg:composer/voidable/laravel@v0.59.2
+- pkg:composer/voidable/laravel@v0.59.3
+- pkg:composer/voidable/laravel@v0.59.4
+- pkg:composer/voidable/laravel@v0.60.0
+- pkg:composer/voidable/laravel@v0.60.1
+- pkg:composer/voidable/laravel@v0.60.2
 - pkg:composer/voidable/laravel@v0.8.0
 - pkg:composer/voidable/laravel@v0.8.1
 - pkg:composer/voidable/laravel@v0.9.0
