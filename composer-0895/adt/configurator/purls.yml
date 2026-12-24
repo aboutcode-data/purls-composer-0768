@@ -53,6 +53,12 @@
 - pkg:composer/adt/configurator@v6.7.1
 - pkg:composer/adt/configurator@v7.0.0
 - pkg:composer/adt/configurator@v7.1.0
+- pkg:composer/adt/configurator@v7.10.0
+- pkg:composer/adt/configurator@v7.11.0
+- pkg:composer/adt/configurator@v7.12.0
+- pkg:composer/adt/configurator@v7.13.0
+- pkg:composer/adt/configurator@v7.14.0
+- pkg:composer/adt/configurator@v7.14.1
 - pkg:composer/adt/configurator@v7.2.0
 - pkg:composer/adt/configurator@v7.2.1
 - pkg:composer/adt/configurator@v7.3.0

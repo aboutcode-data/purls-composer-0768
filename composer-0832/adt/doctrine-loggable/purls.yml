@@ -49,3 +49,4 @@
 - pkg:composer/adt/doctrine-loggable@v4.3
 - pkg:composer/adt/doctrine-loggable@v4.4
 - pkg:composer/adt/doctrine-loggable@v4.5
+- pkg:composer/adt/doctrine-loggable@v4.5.1
