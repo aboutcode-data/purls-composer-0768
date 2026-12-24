@@ -15,3 +15,8 @@
 - pkg:composer/16bitsrl/fattureincloud-cli@v1.3.0
 - pkg:composer/16bitsrl/fattureincloud-cli@v1.4.0
 - pkg:composer/16bitsrl/fattureincloud-cli@v1.4.1
+- pkg:composer/16bitsrl/fattureincloud-cli@v1.4.2
+- pkg:composer/16bitsrl/fattureincloud-cli@v1.5.0
+- pkg:composer/16bitsrl/fattureincloud-cli@v2.0.0
+- pkg:composer/16bitsrl/fattureincloud-cli@v2.0.0-rc.2
+- pkg:composer/16bitsrl/fattureincloud-cli@v2.0.1
