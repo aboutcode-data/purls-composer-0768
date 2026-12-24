@@ -7,5 +7,6 @@
 - pkg:composer/adriansuter/php-autoload-override@2.0
 - pkg:composer/adriansuter/php-autoload-override@2.1
 - pkg:composer/adriansuter/php-autoload-override@2.2
+- pkg:composer/adriansuter/php-autoload-override@2.3
 - pkg:composer/adriansuter/php-autoload-override@v0.1-alpha
 - pkg:composer/adriansuter/php-autoload-override@v0.1-beta
