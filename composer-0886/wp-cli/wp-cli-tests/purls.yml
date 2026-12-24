@@ -149,3 +149,9 @@
 - pkg:composer/wp-cli/wp-cli-tests@v5.5.3
 - pkg:composer/wp-cli/wp-cli-tests@v5.5.4
 - pkg:composer/wp-cli/wp-cli-tests@v5.6.0
+- pkg:composer/wp-cli/wp-cli-tests@v5.6.1
+- pkg:composer/wp-cli/wp-cli-tests@v5.6.2
+- pkg:composer/wp-cli/wp-cli-tests@v5.7.0
+- pkg:composer/wp-cli/wp-cli-tests@v5.7.1
+- pkg:composer/wp-cli/wp-cli-tests@v5.7.2
+- pkg:composer/wp-cli/wp-cli-tests@v5.7.3

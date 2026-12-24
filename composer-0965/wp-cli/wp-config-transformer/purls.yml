@@ -25,3 +25,4 @@
 - pkg:composer/wp-cli/wp-config-transformer@v1.4.6
 - pkg:composer/wp-cli/wp-config-transformer@v1.4.7
 - pkg:composer/wp-cli/wp-config-transformer@v1.4.8
+- pkg:composer/wp-cli/wp-config-transformer@v1.4.9
