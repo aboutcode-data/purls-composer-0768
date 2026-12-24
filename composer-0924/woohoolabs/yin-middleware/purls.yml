@@ -20,3 +20,5 @@
 - pkg:composer/woohoolabs/yin-middleware@4.1.1
 - pkg:composer/woohoolabs/yin-middleware@4.2.0
 - pkg:composer/woohoolabs/yin-middleware@4.2.1
+- pkg:composer/woohoolabs/yin-middleware@5.0.0-beta1
+- pkg:composer/woohoolabs/yin-middleware@5.0.0-beta2
