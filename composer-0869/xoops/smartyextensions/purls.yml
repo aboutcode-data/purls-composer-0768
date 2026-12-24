@@ -3,6 +3,10 @@
 - pkg:composer/xoops/smartyextensions@v1.3.0
 - pkg:composer/xoops/smartyextensions@v1.3.0-Beta1
 - pkg:composer/xoops/smartyextensions@v1.3.0-Beta2
+- pkg:composer/xoops/smartyextensions@v2.0.0
 - pkg:composer/xoops/smartyextensions@v2.0.0-Beta1
 - pkg:composer/xoops/smartyextensions@v2.0.0-Beta2
 - pkg:composer/xoops/smartyextensions@v2.0.0-Beta3
+- pkg:composer/xoops/smartyextensions@v2.0.0-RC1
+- pkg:composer/xoops/smartyextensions@v2.0.0-RC2
+- pkg:composer/xoops/smartyextensions@v2.0.0-RC3

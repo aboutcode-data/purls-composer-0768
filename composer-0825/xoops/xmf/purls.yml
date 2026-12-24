@@ -64,6 +64,7 @@
 - pkg:composer/xoops/xmf@v1.3.1-beta1
 - pkg:composer/xoops/xmf@v1.3.2
 - pkg:composer/xoops/xmf@v1.3.3
+- pkg:composer/xoops/xmf@v1.3.4
 - pkg:composer/xoops/xmf@v1.3.4-Beta1
 - pkg:composer/xoops/xmf@v1.3.4-RC1
 - pkg:composer/xoops/xmf@v1.3.4-RC2
@@ -71,3 +72,9 @@
 - pkg:composer/xoops/xmf@v1.3.4-RC4
 - pkg:composer/xoops/xmf@v1.3.4-RC5
 - pkg:composer/xoops/xmf@v1.3.4-RC6
+- pkg:composer/xoops/xmf@v1.4.0
+- pkg:composer/xoops/xmf@v1.4.1
+- pkg:composer/xoops/xmf@v1.4.2
+- pkg:composer/xoops/xmf@v1.5.0
+- pkg:composer/xoops/xmf@v1.6.0
+- pkg:composer/xoops/xmf@v1.6.1
