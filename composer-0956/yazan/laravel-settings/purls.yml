@@ -1,1 +1,4 @@
 - pkg:composer/yazan/laravel-settings@v1.0
+- pkg:composer/yazan/laravel-settings@v1.1.0
+- pkg:composer/yazan/laravel-settings@v1.1.1
+- pkg:composer/yazan/laravel-settings@v1.2.0
