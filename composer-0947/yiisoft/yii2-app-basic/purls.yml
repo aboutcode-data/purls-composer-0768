@@ -42,6 +42,7 @@
 - pkg:composer/yiisoft/yii2-app-basic@2.0.53
 - pkg:composer/yiisoft/yii2-app-basic@2.0.54
 - pkg:composer/yiisoft/yii2-app-basic@2.0.55
+- pkg:composer/yiisoft/yii2-app-basic@2.0.56
 - pkg:composer/yiisoft/yii2-app-basic@2.0.6
 - pkg:composer/yiisoft/yii2-app-basic@2.0.7
 - pkg:composer/yiisoft/yii2-app-basic@2.0.8
