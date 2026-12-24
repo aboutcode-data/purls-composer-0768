@@ -25,3 +25,4 @@
 - pkg:composer/wexample/symfony-content@4.0.9
 - pkg:composer/wexample/symfony-content@5.0.0
 - pkg:composer/wexample/symfony-content@6.0.0
+- pkg:composer/wexample/symfony-content@7.0.0

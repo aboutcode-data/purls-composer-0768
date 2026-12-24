@@ -12,3 +12,4 @@
 - pkg:composer/wexample/symfony-remote-pdf-factory@2.0.8
 - pkg:composer/wexample/symfony-remote-pdf-factory@2.0.9
 - pkg:composer/wexample/symfony-remote-pdf-factory@3.0.0
+- pkg:composer/wexample/symfony-remote-pdf-factory@3.0.1

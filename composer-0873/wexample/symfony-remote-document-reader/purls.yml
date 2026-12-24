@@ -12,3 +12,4 @@
 - pkg:composer/wexample/symfony-remote-document-reader@3.0.2
 - pkg:composer/wexample/symfony-remote-document-reader@3.0.3
 - pkg:composer/wexample/symfony-remote-document-reader@4.0.0
+- pkg:composer/wexample/symfony-remote-document-reader@4.0.1
