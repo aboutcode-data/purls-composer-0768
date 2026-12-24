@@ -78,3 +78,4 @@
 - pkg:composer/xoops/xmf@v1.5.0
 - pkg:composer/xoops/xmf@v1.6.0
 - pkg:composer/xoops/xmf@v1.6.1
+- pkg:composer/xoops/xmf@v1.6.2
