@@ -36,3 +36,4 @@
 - pkg:composer/wnx/laravel-backup-restore@v1.9.7
 - pkg:composer/wnx/laravel-backup-restore@v2.0.0
 - pkg:composer/wnx/laravel-backup-restore@v2.1.0
+- pkg:composer/wnx/laravel-backup-restore@v2.1.1
