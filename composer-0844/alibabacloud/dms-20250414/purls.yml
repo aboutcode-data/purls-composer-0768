@@ -72,3 +72,6 @@
 - pkg:composer/alibabacloud/dms-20250414@4.7.0
 - pkg:composer/alibabacloud/dms-20250414@5.0.0
 - pkg:composer/alibabacloud/dms-20250414@5.0.1
+- pkg:composer/alibabacloud/dms-20250414@5.0.2
+- pkg:composer/alibabacloud/dms-20250414@5.0.3
+- pkg:composer/alibabacloud/dms-20250414@5.1.0
