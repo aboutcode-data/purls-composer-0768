@@ -76,3 +76,4 @@
 - pkg:composer/adyen/adyen-shopware5@5.1.4
 - pkg:composer/adyen/adyen-shopware5@5.2.0
 - pkg:composer/adyen/adyen-shopware5@5.3.0
+- pkg:composer/adyen/adyen-shopware5@5.3.2
