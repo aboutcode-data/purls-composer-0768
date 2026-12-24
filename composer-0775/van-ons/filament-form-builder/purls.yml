@@ -56,3 +56,5 @@
 - pkg:composer/van-ons/filament-form-builder@v3.0.0
 - pkg:composer/van-ons/filament-form-builder@v3.1.0
 - pkg:composer/van-ons/filament-form-builder@v3.1.1
+- pkg:composer/van-ons/filament-form-builder@v3.2.0
+- pkg:composer/van-ons/filament-form-builder@v3.2.1
