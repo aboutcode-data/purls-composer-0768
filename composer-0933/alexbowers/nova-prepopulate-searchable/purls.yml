@@ -1,2 +1,9 @@
+- pkg:composer/alexbowers/nova-prepopulate-searchable@1.2.0
+- pkg:composer/alexbowers/nova-prepopulate-searchable@1.3.0
+- pkg:composer/alexbowers/nova-prepopulate-searchable@1.3.1
+- pkg:composer/alexbowers/nova-prepopulate-searchable@1.3.2
+- pkg:composer/alexbowers/nova-prepopulate-searchable@2.0.0
+- pkg:composer/alexbowers/nova-prepopulate-searchable@2.0.1
+- pkg:composer/alexbowers/nova-prepopulate-searchable@3.0.0
 - pkg:composer/alexbowers/nova-prepopulate-searchable@v1.0.0
 - pkg:composer/alexbowers/nova-prepopulate-searchable@v1.0.1
