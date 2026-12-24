@@ -1,2 +1,3 @@
 - pkg:composer/actualizer/order-invoice-number-filter@1.0.0
 - pkg:composer/actualizer/order-invoice-number-filter@1.0.1
+- pkg:composer/actualizer/order-invoice-number-filter@1.1.0
