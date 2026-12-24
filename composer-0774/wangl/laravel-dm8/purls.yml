@@ -8,3 +8,6 @@
 - pkg:composer/wangl/laravel-dm8@v1.0.7
 - pkg:composer/wangl/laravel-dm8@v1.0.8
 - pkg:composer/wangl/laravel-dm8@v1.0.9
+- pkg:composer/wangl/laravel-dm8@v1.1.0
+- pkg:composer/wangl/laravel-dm8@v1.1.1
+- pkg:composer/wangl/laravel-dm8@v2.0.0
