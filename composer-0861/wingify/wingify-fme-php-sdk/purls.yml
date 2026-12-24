@@ -5,4 +5,6 @@
 - pkg:composer/wingify/wingify-fme-php-sdk@2.15.0
 - pkg:composer/wingify/wingify-fme-php-sdk@2.15.1
 - pkg:composer/wingify/wingify-fme-php-sdk@2.20.0
+- pkg:composer/wingify/wingify-fme-php-sdk@2.25.0
+- pkg:composer/wingify/wingify-fme-php-sdk@2.30.0
 - pkg:composer/wingify/wingify-fme-php-sdk@2.5.0
