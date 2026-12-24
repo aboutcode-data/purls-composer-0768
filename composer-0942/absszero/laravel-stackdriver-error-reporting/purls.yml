@@ -23,3 +23,4 @@
 - pkg:composer/absszero/laravel-stackdriver-error-reporting@v1.9.4
 - pkg:composer/absszero/laravel-stackdriver-error-reporting@v1.9.5
 - pkg:composer/absszero/laravel-stackdriver-error-reporting@v1.9.6
+- pkg:composer/absszero/laravel-stackdriver-error-reporting@v2.0.0
