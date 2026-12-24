@@ -14,3 +14,5 @@
 - pkg:composer/a2way/laravel-tenant-migrate@v1.8.0
 - pkg:composer/a2way/laravel-tenant-migrate@v1.9.0
 - pkg:composer/a2way/laravel-tenant-migrate@v1.9.1
+- pkg:composer/a2way/laravel-tenant-migrate@v2.0.0
+- pkg:composer/a2way/laravel-tenant-migrate@v2.1.0
