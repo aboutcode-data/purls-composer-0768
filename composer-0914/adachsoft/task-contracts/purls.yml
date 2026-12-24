@@ -7,3 +7,5 @@
 - pkg:composer/adachsoft/task-contracts@v3.0.0-rc.2
 - pkg:composer/adachsoft/task-contracts@v3.0.0-rc.3
 - pkg:composer/adachsoft/task-contracts@v3.0.1
+- pkg:composer/adachsoft/task-contracts@v3.1.0
+- pkg:composer/adachsoft/task-contracts@v3.2.0
