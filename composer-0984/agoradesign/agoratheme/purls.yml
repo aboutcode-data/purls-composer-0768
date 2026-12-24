@@ -97,6 +97,7 @@
 - pkg:composer/agoradesign/agoratheme@3.1.0
 - pkg:composer/agoradesign/agoratheme@3.1.1
 - pkg:composer/agoradesign/agoratheme@3.2.0
+- pkg:composer/agoradesign/agoratheme@3.3.0
 - pkg:composer/agoradesign/agoratheme@4.0.0
 - pkg:composer/agoradesign/agoratheme@4.0.1
 - pkg:composer/agoradesign/agoratheme@4.0.2
@@ -147,6 +148,8 @@
 - pkg:composer/agoradesign/agoratheme@5.4.1
 - pkg:composer/agoradesign/agoratheme@5.4.2
 - pkg:composer/agoradesign/agoratheme@5.4.3
+- pkg:composer/agoradesign/agoratheme@5.5.0
+- pkg:composer/agoradesign/agoratheme@6.0.0
 - pkg:composer/agoradesign/agoratheme@6.0.0-alpha1
 - pkg:composer/agoradesign/agoratheme@6.0.0-alpha10
 - pkg:composer/agoradesign/agoratheme@6.0.0-alpha11
@@ -183,3 +186,6 @@
 - pkg:composer/agoradesign/agoratheme@6.0.0-alpha7
 - pkg:composer/agoradesign/agoratheme@6.0.0-alpha8
 - pkg:composer/agoradesign/agoratheme@6.0.0-alpha9
+- pkg:composer/agoradesign/agoratheme@6.1.0
+- pkg:composer/agoradesign/agoratheme@6.1.1
+- pkg:composer/agoradesign/agoratheme@6.1.2
