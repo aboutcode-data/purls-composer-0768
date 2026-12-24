@@ -66,6 +66,10 @@
 - pkg:composer/alibabacloud/cloudauth-intl-20220809@3.23.0
 - pkg:composer/alibabacloud/cloudauth-intl-20220809@3.23.1
 - pkg:composer/alibabacloud/cloudauth-intl-20220809@3.23.2
+- pkg:composer/alibabacloud/cloudauth-intl-20220809@3.24.0
+- pkg:composer/alibabacloud/cloudauth-intl-20220809@3.25.0
+- pkg:composer/alibabacloud/cloudauth-intl-20220809@3.26.0
+- pkg:composer/alibabacloud/cloudauth-intl-20220809@3.26.1
 - pkg:composer/alibabacloud/cloudauth-intl-20220809@3.3.0
 - pkg:composer/alibabacloud/cloudauth-intl-20220809@3.4.0
 - pkg:composer/alibabacloud/cloudauth-intl-20220809@3.4.1
