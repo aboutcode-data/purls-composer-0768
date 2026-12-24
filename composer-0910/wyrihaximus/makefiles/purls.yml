@@ -37,6 +37,9 @@
 - pkg:composer/wyrihaximus/makefiles@0.15.9
 - pkg:composer/wyrihaximus/makefiles@0.16.0
 - pkg:composer/wyrihaximus/makefiles@0.16.1
+- pkg:composer/wyrihaximus/makefiles@0.16.2
+- pkg:composer/wyrihaximus/makefiles@0.16.3
+- pkg:composer/wyrihaximus/makefiles@0.16.4
 - pkg:composer/wyrihaximus/makefiles@0.2.0
 - pkg:composer/wyrihaximus/makefiles@0.3.0
 - pkg:composer/wyrihaximus/makefiles@0.3.1
