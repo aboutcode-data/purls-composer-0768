@@ -154,9 +154,12 @@
 - pkg:composer/ayecode/wp-ayecode-ui@0.2.59
 - pkg:composer/ayecode/wp-ayecode-ui@0.2.6
 - pkg:composer/ayecode/wp-ayecode-ui@0.2.60
+- pkg:composer/ayecode/wp-ayecode-ui@0.2.61
+- pkg:composer/ayecode/wp-ayecode-ui@0.2.62
 - pkg:composer/ayecode/wp-ayecode-ui@0.2.8
 - pkg:composer/ayecode/wp-ayecode-ui@0.2.9
 - pkg:composer/ayecode/wp-ayecode-ui@0.3.0
 - pkg:composer/ayecode/wp-ayecode-ui@3.0.0-beta
 - pkg:composer/ayecode/wp-ayecode-ui@3.0.1-beta
 - pkg:composer/ayecode/wp-ayecode-ui@3.0.2-beta
+- pkg:composer/ayecode/wp-ayecode-ui@3.0.3-beta
