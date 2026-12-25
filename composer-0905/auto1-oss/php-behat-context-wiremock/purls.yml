@@ -4,3 +4,4 @@
 - pkg:composer/auto1-oss/php-behat-context-wiremock@v1.0.3
 - pkg:composer/auto1-oss/php-behat-context-wiremock@v1.1.0
 - pkg:composer/auto1-oss/php-behat-context-wiremock@v1.1.1
+- pkg:composer/auto1-oss/php-behat-context-wiremock@v1.1.2
