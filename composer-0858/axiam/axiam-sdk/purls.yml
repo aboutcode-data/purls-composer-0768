@@ -53,3 +53,10 @@
 - pkg:composer/axiam/axiam-sdk@v1.4.1
 - pkg:composer/axiam/axiam-sdk@v1.4.2
 - pkg:composer/axiam/axiam-sdk@v1.5.0
+- pkg:composer/axiam/axiam-sdk@v1.5.1
+- pkg:composer/axiam/axiam-sdk@v1.5.5
+- pkg:composer/axiam/axiam-sdk@v1.5.6
+- pkg:composer/axiam/axiam-sdk@v1.5.7
+- pkg:composer/axiam/axiam-sdk@v1.6.0
+- pkg:composer/axiam/axiam-sdk@v1.7.0
+- pkg:composer/axiam/axiam-sdk@v1.7.1
