@@ -29,3 +29,8 @@
 - pkg:composer/automattic/jetpack-podcast@v2.2.7
 - pkg:composer/automattic/jetpack-podcast@v2.2.8
 - pkg:composer/automattic/jetpack-podcast@v2.2.9
+- pkg:composer/automattic/jetpack-podcast@v2.3.0
+- pkg:composer/automattic/jetpack-podcast@v2.3.1
+- pkg:composer/automattic/jetpack-podcast@v2.3.2
+- pkg:composer/automattic/jetpack-podcast@v2.3.3
+- pkg:composer/automattic/jetpack-podcast@v2.4.0

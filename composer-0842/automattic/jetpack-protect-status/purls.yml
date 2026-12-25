@@ -10,6 +10,8 @@
 - pkg:composer/automattic/jetpack-protect-status@v0.11.0
 - pkg:composer/automattic/jetpack-protect-status@v0.11.1
 - pkg:composer/automattic/jetpack-protect-status@v0.11.2
+- pkg:composer/automattic/jetpack-protect-status@v0.11.3
+- pkg:composer/automattic/jetpack-protect-status@v0.11.4
 - pkg:composer/automattic/jetpack-protect-status@v0.2.0
 - pkg:composer/automattic/jetpack-protect-status@v0.2.1
 - pkg:composer/automattic/jetpack-protect-status@v0.2.2
