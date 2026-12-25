@@ -1,4 +1,5 @@
 - pkg:composer/amazeeio/healthz-php@v0.0.1
+- pkg:composer/amazeeio/healthz-php@v0.0.10
 - pkg:composer/amazeeio/healthz-php@v0.0.2
 - pkg:composer/amazeeio/healthz-php@v0.0.3
 - pkg:composer/amazeeio/healthz-php@v0.0.4
