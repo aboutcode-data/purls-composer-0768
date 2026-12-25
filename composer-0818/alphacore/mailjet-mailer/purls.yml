@@ -1,2 +1,3 @@
 - pkg:composer/alphacore/mailjet-mailer@v2.2.0.1
 - pkg:composer/alphacore/mailjet-mailer@v2.2.1
+- pkg:composer/alphacore/mailjet-mailer@v3.0.0
