@@ -72,6 +72,7 @@
 - pkg:composer/alibabacloud/sas-20181203@12.2.1
 - pkg:composer/alibabacloud/sas-20181203@12.2.2
 - pkg:composer/alibabacloud/sas-20181203@12.2.3
+- pkg:composer/alibabacloud/sas-20181203@12.2.4
 - pkg:composer/alibabacloud/sas-20181203@2.0.0
 - pkg:composer/alibabacloud/sas-20181203@2.1.0
 - pkg:composer/alibabacloud/sas-20181203@2.1.1
