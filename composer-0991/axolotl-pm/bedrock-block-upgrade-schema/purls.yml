@@ -25,3 +25,4 @@
 - pkg:composer/axolotl-pm/bedrock-block-upgrade-schema@5.4.0
 - pkg:composer/axolotl-pm/bedrock-block-upgrade-schema@5.4.1
 - pkg:composer/axolotl-pm/bedrock-block-upgrade-schema@5.5.0
+- pkg:composer/axolotl-pm/bedrock-block-upgrade-schema@5.6.0
