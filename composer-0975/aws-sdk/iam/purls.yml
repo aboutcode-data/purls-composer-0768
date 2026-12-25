@@ -1,0 +1,2 @@
+- pkg:composer/aws-sdk/iam@4.0.0-alpha.1
+- pkg:composer/aws-sdk/iam@4.0.0-alpha.2
