@@ -1,1 +1,5 @@
 - pkg:composer/arga/laravel-line@1.0.0
+- pkg:composer/arga/laravel-line@2.0.0
+- pkg:composer/arga/laravel-line@2.1.0
+- pkg:composer/arga/laravel-line@2.2.0
+- pkg:composer/arga/laravel-line@2.3.0
