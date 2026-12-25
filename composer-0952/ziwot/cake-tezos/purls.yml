@@ -5,6 +5,8 @@
 - pkg:composer/ziwot/cake-tezos@v0.0.14
 - pkg:composer/ziwot/cake-tezos@v0.0.15
 - pkg:composer/ziwot/cake-tezos@v0.0.16
+- pkg:composer/ziwot/cake-tezos@v0.0.17
+- pkg:composer/ziwot/cake-tezos@v0.0.18
 - pkg:composer/ziwot/cake-tezos@v0.0.2
 - pkg:composer/ziwot/cake-tezos@v0.0.3
 - pkg:composer/ziwot/cake-tezos@v0.0.4
