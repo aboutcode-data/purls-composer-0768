@@ -11,6 +11,11 @@
 - pkg:composer/apartejs/laravel@v0.15.1
 - pkg:composer/apartejs/laravel@v0.16.0
 - pkg:composer/apartejs/laravel@v0.16.1
+- pkg:composer/apartejs/laravel@v0.16.2
+- pkg:composer/apartejs/laravel@v0.16.3
+- pkg:composer/apartejs/laravel@v0.16.4
+- pkg:composer/apartejs/laravel@v0.16.5
+- pkg:composer/apartejs/laravel@v0.16.6
 - pkg:composer/apartejs/laravel@v0.2.0
 - pkg:composer/apartejs/laravel@v0.2.1
 - pkg:composer/apartejs/laravel@v0.3.0
