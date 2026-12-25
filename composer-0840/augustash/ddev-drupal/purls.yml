@@ -79,5 +79,6 @@
 - pkg:composer/augustash/ddev-drupal@1.1.7
 - pkg:composer/augustash/ddev-drupal@1.1.70
 - pkg:composer/augustash/ddev-drupal@1.1.71
+- pkg:composer/augustash/ddev-drupal@1.1.72
 - pkg:composer/augustash/ddev-drupal@1.1.8
 - pkg:composer/augustash/ddev-drupal@1.1.9
