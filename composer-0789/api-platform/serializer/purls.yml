@@ -165,6 +165,8 @@
 - pkg:composer/api-platform/serializer@v4.3.2
 - pkg:composer/api-platform/serializer@v4.3.20
 - pkg:composer/api-platform/serializer@v4.3.21
+- pkg:composer/api-platform/serializer@v4.3.22
+- pkg:composer/api-platform/serializer@v4.3.23
 - pkg:composer/api-platform/serializer@v4.3.3
 - pkg:composer/api-platform/serializer@v4.3.4
 - pkg:composer/api-platform/serializer@v4.3.5
@@ -183,6 +185,7 @@
 - pkg:composer/api-platform/serializer@v4.4.1
 - pkg:composer/api-platform/serializer@v4.4.10
 - pkg:composer/api-platform/serializer@v4.4.11
+- pkg:composer/api-platform/serializer@v4.4.12
 - pkg:composer/api-platform/serializer@v4.4.2
 - pkg:composer/api-platform/serializer@v4.4.3
 - pkg:composer/api-platform/serializer@v4.4.4
@@ -200,6 +203,10 @@
 - pkg:composer/api-platform/serializer@v5.0.1
 - pkg:composer/api-platform/serializer@v5.0.10
 - pkg:composer/api-platform/serializer@v5.0.11
+- pkg:composer/api-platform/serializer@v5.0.12
+- pkg:composer/api-platform/serializer@v5.0.13
+- pkg:composer/api-platform/serializer@v5.0.14
+- pkg:composer/api-platform/serializer@v5.0.15
 - pkg:composer/api-platform/serializer@v5.0.2
 - pkg:composer/api-platform/serializer@v5.0.3
 - pkg:composer/api-platform/serializer@v5.0.4
@@ -208,4 +215,6 @@
 - pkg:composer/api-platform/serializer@v5.0.7
 - pkg:composer/api-platform/serializer@v5.0.8
 - pkg:composer/api-platform/serializer@v5.0.9
+- pkg:composer/api-platform/serializer@v5.1.0
 - pkg:composer/api-platform/serializer@v5.1.0-alpha.1
+- pkg:composer/api-platform/serializer@v5.1.0-beta.1
