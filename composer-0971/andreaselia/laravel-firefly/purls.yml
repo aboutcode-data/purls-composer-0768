@@ -14,3 +14,9 @@
 - pkg:composer/andreaselia/laravel-firefly@v1.8.0
 - pkg:composer/andreaselia/laravel-firefly@v1.9.0
 - pkg:composer/andreaselia/laravel-firefly@v1.9.1
+- pkg:composer/andreaselia/laravel-firefly@v2.0.0
+- pkg:composer/andreaselia/laravel-firefly@v3.0.0
+- pkg:composer/andreaselia/laravel-firefly@v4.0.0
+- pkg:composer/andreaselia/laravel-firefly@v4.1.0
+- pkg:composer/andreaselia/laravel-firefly@v4.2.0
+- pkg:composer/andreaselia/laravel-firefly@v5.0.0
