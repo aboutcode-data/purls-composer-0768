@@ -71,13 +71,17 @@
 - pkg:composer/altis/sso@26.0.0-beta.2
 - pkg:composer/altis/sso@26.0.1
 - pkg:composer/altis/sso@26.0.2
+- pkg:composer/altis/sso@26.0.3
 - pkg:composer/altis/sso@27.0.0
 - pkg:composer/altis/sso@27.0.0-beta.1
 - pkg:composer/altis/sso@27.0.1
+- pkg:composer/altis/sso@27.0.2
 - pkg:composer/altis/sso@28.0.0
 - pkg:composer/altis/sso@28.0.0-beta.1
+- pkg:composer/altis/sso@28.0.1
 - pkg:composer/altis/sso@29.0.0
 - pkg:composer/altis/sso@29.0.0-beta.1
+- pkg:composer/altis/sso@29.0.1
 - pkg:composer/altis/sso@3.0.0
 - pkg:composer/altis/sso@3.0.0-beta1
 - pkg:composer/altis/sso@3.0.0-beta2
