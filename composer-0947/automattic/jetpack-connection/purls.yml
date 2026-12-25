@@ -416,6 +416,16 @@
 - pkg:composer/automattic/jetpack-connection@v9.19.1
 - pkg:composer/automattic/jetpack-connection@v9.2.0
 - pkg:composer/automattic/jetpack-connection@v9.20.0
+- pkg:composer/automattic/jetpack-connection@v9.20.1
+- pkg:composer/automattic/jetpack-connection@v9.21.0
+- pkg:composer/automattic/jetpack-connection@v9.21.1
+- pkg:composer/automattic/jetpack-connection@v9.21.2
+- pkg:composer/automattic/jetpack-connection@v9.21.3
+- pkg:composer/automattic/jetpack-connection@v9.22.0
+- pkg:composer/automattic/jetpack-connection@v9.23.0
+- pkg:composer/automattic/jetpack-connection@v9.23.1
+- pkg:composer/automattic/jetpack-connection@v9.23.2
+- pkg:composer/automattic/jetpack-connection@v9.24.0
 - pkg:composer/automattic/jetpack-connection@v9.3.0
 - pkg:composer/automattic/jetpack-connection@v9.4.0
 - pkg:composer/automattic/jetpack-connection@v9.5.0
