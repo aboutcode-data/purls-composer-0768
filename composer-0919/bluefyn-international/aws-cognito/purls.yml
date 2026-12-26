@@ -19,3 +19,4 @@
 - pkg:composer/bluefyn-international/aws-cognito@v0.9.5
 - pkg:composer/bluefyn-international/aws-cognito@v0.9.6
 - pkg:composer/bluefyn-international/aws-cognito@v0.9.7
+- pkg:composer/bluefyn-international/aws-cognito@v1.0.0
