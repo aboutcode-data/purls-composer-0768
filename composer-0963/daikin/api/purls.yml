@@ -14,3 +14,6 @@
 - pkg:composer/daikin/api@3.4.0
 - pkg:composer/daikin/api@3.5.0
 - pkg:composer/daikin/api@3.6.0
+- pkg:composer/daikin/api@4.0.0
+- pkg:composer/daikin/api@4.1.0
+- pkg:composer/daikin/api@4.2.0
