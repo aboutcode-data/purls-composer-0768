@@ -37,3 +37,5 @@
 - pkg:composer/contao-bootstrap/core@3.1.2
 - pkg:composer/contao-bootstrap/core@3.2.0
 - pkg:composer/contao-bootstrap/core@3.2.1
+- pkg:composer/contao-bootstrap/core@3.3.0
+- pkg:composer/contao-bootstrap/core@3.4.0
