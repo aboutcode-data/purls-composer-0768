@@ -3,3 +3,6 @@
 - pkg:composer/devdome/devdome-redirect-manager@1.5.6
 - pkg:composer/devdome/devdome-redirect-manager@1.5.7
 - pkg:composer/devdome/devdome-redirect-manager@1.5.9
+- pkg:composer/devdome/devdome-redirect-manager@1.6.0
+- pkg:composer/devdome/devdome-redirect-manager@1.6.1
+- pkg:composer/devdome/devdome-redirect-manager@1.6.2
