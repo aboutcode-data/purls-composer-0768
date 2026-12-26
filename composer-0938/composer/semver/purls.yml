@@ -39,3 +39,5 @@
 - pkg:composer/composer/semver@3.5.1
 - pkg:composer/composer/semver@3.5.2
 - pkg:composer/composer/semver@3.6.0
+- pkg:composer/composer/semver@3.6.1
+- pkg:composer/composer/semver@3.6.2

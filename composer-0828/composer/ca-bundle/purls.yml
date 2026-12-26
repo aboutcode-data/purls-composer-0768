@@ -42,6 +42,7 @@
 - pkg:composer/composer/ca-bundle@1.4.14
 - pkg:composer/composer/ca-bundle@1.4.15
 - pkg:composer/composer/ca-bundle@1.4.16
+- pkg:composer/composer/ca-bundle@1.4.17
 - pkg:composer/composer/ca-bundle@1.4.2
 - pkg:composer/composer/ca-bundle@1.4.3
 - pkg:composer/composer/ca-bundle@1.4.4
@@ -67,3 +68,4 @@
 - pkg:composer/composer/ca-bundle@1.5.9
 - pkg:composer/composer/ca-bundle@1.6.0
 - pkg:composer/composer/ca-bundle@1.6.1
+- pkg:composer/composer/ca-bundle@1.6.2
