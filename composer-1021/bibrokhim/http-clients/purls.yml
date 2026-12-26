@@ -14,6 +14,7 @@
 - pkg:composer/bibrokhim/http-clients@1.11.0
 - pkg:composer/bibrokhim/http-clients@1.12.0
 - pkg:composer/bibrokhim/http-clients@1.12.1
+- pkg:composer/bibrokhim/http-clients@1.12.2
 - pkg:composer/bibrokhim/http-clients@1.13.0
 - pkg:composer/bibrokhim/http-clients@1.13.1
 - pkg:composer/bibrokhim/http-clients@1.14.0
@@ -115,4 +116,5 @@
 - pkg:composer/bibrokhim/http-clients@2.4.1
 - pkg:composer/bibrokhim/http-clients@2.4.2
 - pkg:composer/bibrokhim/http-clients@2.4.3
+- pkg:composer/bibrokhim/http-clients@2.5.0
 - pkg:composer/bibrokhim/http-clients@v1.10.0
