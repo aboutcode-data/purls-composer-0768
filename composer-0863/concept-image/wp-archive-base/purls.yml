@@ -30,3 +30,4 @@
 - pkg:composer/concept-image/wp-archive-base@3.1.4
 - pkg:composer/concept-image/wp-archive-base@4.0.0
 - pkg:composer/concept-image/wp-archive-base@4.0.1
+- pkg:composer/concept-image/wp-archive-base@5.0.0
