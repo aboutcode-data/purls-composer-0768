@@ -26,3 +26,11 @@
 - pkg:composer/browser-grpc/eventbus-grpc@v0.49.1
 - pkg:composer/browser-grpc/eventbus-grpc@v0.50.0
 - pkg:composer/browser-grpc/eventbus-grpc@v0.51.0
+- pkg:composer/browser-grpc/eventbus-grpc@v0.52.0
+- pkg:composer/browser-grpc/eventbus-grpc@v0.53.0
+- pkg:composer/browser-grpc/eventbus-grpc@v0.54.0
+- pkg:composer/browser-grpc/eventbus-grpc@v0.56.0
+- pkg:composer/browser-grpc/eventbus-grpc@v0.56.1
+- pkg:composer/browser-grpc/eventbus-grpc@v0.57.0
+- pkg:composer/browser-grpc/eventbus-grpc@v0.58.0
+- pkg:composer/browser-grpc/eventbus-grpc@v0.58.1
