@@ -2,6 +2,11 @@
 - pkg:composer/dealerweb/einvoice@v1.1.0
 - pkg:composer/dealerweb/einvoice@v1.1.1
 - pkg:composer/dealerweb/einvoice@v1.1.2
+- pkg:composer/dealerweb/einvoice@v1.10.0
+- pkg:composer/dealerweb/einvoice@v1.10.1
+- pkg:composer/dealerweb/einvoice@v1.11.0
+- pkg:composer/dealerweb/einvoice@v1.12.0
+- pkg:composer/dealerweb/einvoice@v1.13.0
 - pkg:composer/dealerweb/einvoice@v1.2.0
 - pkg:composer/dealerweb/einvoice@v1.2.1
 - pkg:composer/dealerweb/einvoice@v1.2.2
@@ -9,3 +14,8 @@
 - pkg:composer/dealerweb/einvoice@v1.3.0
 - pkg:composer/dealerweb/einvoice@v1.4.0
 - pkg:composer/dealerweb/einvoice@v1.5.0
+- pkg:composer/dealerweb/einvoice@v1.6.0
+- pkg:composer/dealerweb/einvoice@v1.6.1
+- pkg:composer/dealerweb/einvoice@v1.7.0
+- pkg:composer/dealerweb/einvoice@v1.8.0
+- pkg:composer/dealerweb/einvoice@v1.9.0
