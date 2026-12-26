@@ -77,6 +77,7 @@
 - pkg:composer/bherila/auth-laravel@v0.35.0
 - pkg:composer/bherila/auth-laravel@v0.35.1
 - pkg:composer/bherila/auth-laravel@v0.35.2
+- pkg:composer/bherila/auth-laravel@v0.35.3
 - pkg:composer/bherila/auth-laravel@v0.4.0
 - pkg:composer/bherila/auth-laravel@v0.4.1
 - pkg:composer/bherila/auth-laravel@v0.4.2
