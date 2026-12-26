@@ -1,3 +1,4 @@
 - pkg:composer/depage/mail@1.4.0
 - pkg:composer/depage/mail@1.4.1
 - pkg:composer/depage/mail@1.4.2
+- pkg:composer/depage/mail@v2.0.1
