@@ -86,6 +86,7 @@
 - pkg:composer/buckaroo/magento2@v1.56.3
 - pkg:composer/buckaroo/magento2@v1.56.4
 - pkg:composer/buckaroo/magento2@v1.56.5
+- pkg:composer/buckaroo/magento2@v1.56.6
 - pkg:composer/buckaroo/magento2@v1.7.3
 - pkg:composer/buckaroo/magento2@v1.8.0
 - pkg:composer/buckaroo/magento2@v1.8.1
@@ -108,10 +109,17 @@
 - pkg:composer/buckaroo/magento2@v2.5.0
 - pkg:composer/buckaroo/magento2@v2.5.1
 - pkg:composer/buckaroo/magento2@v2.6.0
+- pkg:composer/buckaroo/magento2@v2.6.1
 - pkg:composer/buckaroo/magento2@v2.7.0
 - pkg:composer/buckaroo/magento2@v2.7.1
 - pkg:composer/buckaroo/magento2@v2.7.2
+- pkg:composer/buckaroo/magento2@v2.7.2.1
 - pkg:composer/buckaroo/magento2@v2.7.3
 - pkg:composer/buckaroo/magento2@v2.7.4
 - pkg:composer/buckaroo/magento2@v2.7.5
 - pkg:composer/buckaroo/magento2@v2.7.6
+- pkg:composer/buckaroo/magento2@v2.7.7
+- pkg:composer/buckaroo/magento2@v2.7.8
+- pkg:composer/buckaroo/magento2@v2.8.0
+- pkg:composer/buckaroo/magento2@v2.8.1
+- pkg:composer/buckaroo/magento2@v2.8.2
