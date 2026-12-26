@@ -150,6 +150,10 @@
 - pkg:composer/blutrixx/generator-engine@v3.26.0
 - pkg:composer/blutrixx/generator-engine@v3.27.0
 - pkg:composer/blutrixx/generator-engine@v3.28.0
+- pkg:composer/blutrixx/generator-engine@v3.29.0
+- pkg:composer/blutrixx/generator-engine@v3.30.0
+- pkg:composer/blutrixx/generator-engine@v3.30.1
+- pkg:composer/blutrixx/generator-engine@v3.31.0
 - pkg:composer/blutrixx/generator-engine@v3.4.25
 - pkg:composer/blutrixx/generator-engine@v3.4.26
 - pkg:composer/blutrixx/generator-engine@v3.4.27
