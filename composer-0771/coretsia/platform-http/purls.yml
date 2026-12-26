@@ -1,3 +1,4 @@
 - pkg:composer/coretsia/platform-http@v0.13.0
 - pkg:composer/coretsia/platform-http@v0.14.0
 - pkg:composer/coretsia/platform-http@v0.15.0
+- pkg:composer/coretsia/platform-http@v0.16.0
