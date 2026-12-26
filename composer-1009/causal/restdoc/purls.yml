@@ -5,3 +5,4 @@
 - pkg:composer/causal/restdoc@1.7.0
 - pkg:composer/causal/restdoc@2.0.0
 - pkg:composer/causal/restdoc@2.1.0
+- pkg:composer/causal/restdoc@3.0.0

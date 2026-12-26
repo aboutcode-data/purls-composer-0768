@@ -25,3 +25,4 @@
 - pkg:composer/causal/ig_ldap_sso_auth@4.0.2
 - pkg:composer/causal/ig_ldap_sso_auth@4.1.0
 - pkg:composer/causal/ig_ldap_sso_auth@4.2.0
+- pkg:composer/causal/ig_ldap_sso_auth@4.3.0
