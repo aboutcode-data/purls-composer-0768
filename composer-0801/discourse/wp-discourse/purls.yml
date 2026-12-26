@@ -154,3 +154,4 @@
 - pkg:composer/discourse/wp-discourse@2.6.4
 - pkg:composer/discourse/wp-discourse@2.6.5
 - pkg:composer/discourse/wp-discourse@2.6.6
+- pkg:composer/discourse/wp-discourse@2.6.7
