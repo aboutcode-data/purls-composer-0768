@@ -53,3 +53,7 @@
 - pkg:composer/bnomei/kirby3-handlebars@3.6.0
 - pkg:composer/bnomei/kirby3-handlebars@4.0.0
 - pkg:composer/bnomei/kirby3-handlebars@5.0.0
+- pkg:composer/bnomei/kirby3-handlebars@5.1.0
+- pkg:composer/bnomei/kirby3-handlebars@5.1.1
+- pkg:composer/bnomei/kirby3-handlebars@5.2.0
+- pkg:composer/bnomei/kirby3-handlebars@6.0.0
