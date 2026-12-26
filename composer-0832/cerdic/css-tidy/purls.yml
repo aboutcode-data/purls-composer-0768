@@ -1,3 +1,6 @@
+- pkg:composer/cerdic/css-tidy@3.0.0
+- pkg:composer/cerdic/css-tidy@3.1.0
+- pkg:composer/cerdic/css-tidy@3.1.1
 - pkg:composer/cerdic/css-tidy@v1.5.1
 - pkg:composer/cerdic/css-tidy@v1.5.2
 - pkg:composer/cerdic/css-tidy@v1.5.3
@@ -22,3 +25,4 @@
 - pkg:composer/cerdic/css-tidy@v2.1.0
 - pkg:composer/cerdic/css-tidy@v2.2.0
 - pkg:composer/cerdic/css-tidy@v2.2.1
+- pkg:composer/cerdic/css-tidy@v2.2.2
