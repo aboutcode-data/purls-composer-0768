@@ -158,6 +158,10 @@
 - pkg:composer/c975l/payment-bundle@v6.42.0
 - pkg:composer/c975l/payment-bundle@v6.42.1
 - pkg:composer/c975l/payment-bundle@v6.42.2
+- pkg:composer/c975l/payment-bundle@v6.42.3
+- pkg:composer/c975l/payment-bundle@v6.43.0
+- pkg:composer/c975l/payment-bundle@v6.43.1
+- pkg:composer/c975l/payment-bundle@v6.43.2
 - pkg:composer/c975l/payment-bundle@v6.5.0
 - pkg:composer/c975l/payment-bundle@v6.6.0
 - pkg:composer/c975l/payment-bundle@v6.7.0
