@@ -1,3 +1,7 @@
 - pkg:composer/cubear/cds_base@0.1.0
 - pkg:composer/cubear/cds_base@v0.1.1
 - pkg:composer/cubear/cds_base@v0.2.0
+- pkg:composer/cubear/cds_base@v0.2.1-beta1
+- pkg:composer/cubear/cds_base@v0.2.1-beta2
+- pkg:composer/cubear/cds_base@v0.3.0-beta1
+- pkg:composer/cubear/cds_base@v0.3.0-beta2

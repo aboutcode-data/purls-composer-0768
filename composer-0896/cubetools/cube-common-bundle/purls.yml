@@ -54,6 +54,12 @@
 - pkg:composer/cubetools/cube-common-bundle@1.9.2
 - pkg:composer/cubetools/cube-common-bundle@1.9.20
 - pkg:composer/cubetools/cube-common-bundle@1.9.21
+- pkg:composer/cubetools/cube-common-bundle@1.9.22
+- pkg:composer/cubetools/cube-common-bundle@1.9.23
+- pkg:composer/cubetools/cube-common-bundle@1.9.24
+- pkg:composer/cubetools/cube-common-bundle@1.9.25
+- pkg:composer/cubetools/cube-common-bundle@1.9.26
+- pkg:composer/cubetools/cube-common-bundle@1.9.27
 - pkg:composer/cubetools/cube-common-bundle@1.9.3
 - pkg:composer/cubetools/cube-common-bundle@1.9.4
 - pkg:composer/cubetools/cube-common-bundle@1.9.5
