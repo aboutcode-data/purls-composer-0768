@@ -2108,6 +2108,8 @@
 - pkg:composer/automattic/blocks-engine-php-transformer@v0.65.71
 - pkg:composer/automattic/blocks-engine-php-transformer@v0.65.72
 - pkg:composer/automattic/blocks-engine-php-transformer@v0.65.73
+- pkg:composer/automattic/blocks-engine-php-transformer@v0.65.74
+- pkg:composer/automattic/blocks-engine-php-transformer@v0.65.75
 - pkg:composer/automattic/blocks-engine-php-transformer@v0.65.8
 - pkg:composer/automattic/blocks-engine-php-transformer@v0.65.9
 - pkg:composer/automattic/blocks-engine-php-transformer@v0.7.0
