@@ -17,3 +17,5 @@
 - pkg:composer/beebmx/kirby-env@5.2.2
 - pkg:composer/beebmx/kirby-env@6.0.0
 - pkg:composer/beebmx/kirby-env@6.0.1
+- pkg:composer/beebmx/kirby-env@6.1.0
+- pkg:composer/beebmx/kirby-env@6.1.1
