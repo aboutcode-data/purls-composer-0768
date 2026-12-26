@@ -51,6 +51,7 @@
 - pkg:composer/cesargb/laravel-magiclink@v2.28.0
 - pkg:composer/cesargb/laravel-magiclink@v2.28.1
 - pkg:composer/cesargb/laravel-magiclink@v2.29.0
+- pkg:composer/cesargb/laravel-magiclink@v2.29.1
 - pkg:composer/cesargb/laravel-magiclink@v2.3.0
 - pkg:composer/cesargb/laravel-magiclink@v2.4.0
 - pkg:composer/cesargb/laravel-magiclink@v2.5.0
