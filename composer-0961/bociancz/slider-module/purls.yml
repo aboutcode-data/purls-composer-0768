@@ -12,6 +12,7 @@
 - pkg:composer/bociancz/slider-module@0.4.6
 - pkg:composer/bociancz/slider-module@3.1.0
 - pkg:composer/bociancz/slider-module@v0.4.7
+- pkg:composer/bociancz/slider-module@v13.0
 - pkg:composer/bociancz/slider-module@v2.0.0
 - pkg:composer/bociancz/slider-module@v2.0.1
 - pkg:composer/bociancz/slider-module@v2.1.0
@@ -26,3 +27,4 @@
 - pkg:composer/bociancz/slider-module@v3.4.0
 - pkg:composer/bociancz/slider-module@v3.4.1
 - pkg:composer/bociancz/slider-module@v3.4.2
+- pkg:composer/bociancz/slider-module@v9.0

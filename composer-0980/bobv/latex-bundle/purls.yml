@@ -72,3 +72,5 @@
 - pkg:composer/bobv/latex-bundle@v7.3.0
 - pkg:composer/bobv/latex-bundle@v7.3.1
 - pkg:composer/bobv/latex-bundle@v7.3.2
+- pkg:composer/bobv/latex-bundle@v7.3.3
+- pkg:composer/bobv/latex-bundle@v7.3.4
