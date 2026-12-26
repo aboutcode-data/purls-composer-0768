@@ -111,6 +111,8 @@
 - pkg:composer/digitalpulsebe/craft-deepl-translator@2.32.0
 - pkg:composer/digitalpulsebe/craft-deepl-translator@2.32.1
 - pkg:composer/digitalpulsebe/craft-deepl-translator@2.33.0
+- pkg:composer/digitalpulsebe/craft-deepl-translator@2.33.1
+- pkg:composer/digitalpulsebe/craft-deepl-translator@2.33.2
 - pkg:composer/digitalpulsebe/craft-deepl-translator@2.4.0
 - pkg:composer/digitalpulsebe/craft-deepl-translator@2.5.0
 - pkg:composer/digitalpulsebe/craft-deepl-translator@2.5.1
