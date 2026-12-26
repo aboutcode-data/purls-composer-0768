@@ -1,1 +1,6 @@
 - pkg:composer/buu-lam/a-frame@v3.0.0-alpha
+- pkg:composer/buu-lam/a-frame@v74.0.0
+- pkg:composer/buu-lam/a-frame@v74.1.0
+- pkg:composer/buu-lam/a-frame@v74.2.0
+- pkg:composer/buu-lam/a-frame@v80.0.0
+- pkg:composer/buu-lam/a-frame@v82.0.0
