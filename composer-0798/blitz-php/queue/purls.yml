@@ -1,2 +1,4 @@
 - pkg:composer/blitz-php/queue@0.1
 - pkg:composer/blitz-php/queue@0.2
+- pkg:composer/blitz-php/queue@1.0.0
+- pkg:composer/blitz-php/queue@1.0.1

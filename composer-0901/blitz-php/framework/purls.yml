@@ -40,3 +40,8 @@
 - pkg:composer/blitz-php/framework@1.0.7-rc
 - pkg:composer/blitz-php/framework@1.0.8-rc
 - pkg:composer/blitz-php/framework@1.0.9-rc
+- pkg:composer/blitz-php/framework@1.1.0
+- pkg:composer/blitz-php/framework@1.1.1
+- pkg:composer/blitz-php/framework@1.1.2
+- pkg:composer/blitz-php/framework@1.2.0
+- pkg:composer/blitz-php/framework@1.3.0
