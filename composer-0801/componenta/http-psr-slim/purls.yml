@@ -3,3 +3,4 @@
 - pkg:composer/componenta/http-psr-slim@v1.0.2
 - pkg:composer/componenta/http-psr-slim@v1.1.0
 - pkg:composer/componenta/http-psr-slim@v2.0.0
+- pkg:composer/componenta/http-psr-slim@v2.0.1

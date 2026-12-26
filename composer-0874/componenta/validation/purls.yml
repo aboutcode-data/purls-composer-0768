@@ -6,3 +6,5 @@
 - pkg:composer/componenta/validation@v3.1.0
 - pkg:composer/componenta/validation@v3.2.0
 - pkg:composer/componenta/validation@v4.0.0
+- pkg:composer/componenta/validation@v4.1.0
+- pkg:composer/componenta/validation@v4.1.1
