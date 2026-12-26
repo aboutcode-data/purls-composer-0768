@@ -69,8 +69,14 @@
 - pkg:composer/c975l/purchasecredits-bundle@v5.7.3
 - pkg:composer/c975l/purchasecredits-bundle@v5.8.0
 - pkg:composer/c975l/purchasecredits-bundle@v5.8.1
+- pkg:composer/c975l/purchasecredits-bundle@v5.8.10
+- pkg:composer/c975l/purchasecredits-bundle@v5.8.11
+- pkg:composer/c975l/purchasecredits-bundle@v5.8.12
 - pkg:composer/c975l/purchasecredits-bundle@v5.8.2
 - pkg:composer/c975l/purchasecredits-bundle@v5.8.3
 - pkg:composer/c975l/purchasecredits-bundle@v5.8.4
 - pkg:composer/c975l/purchasecredits-bundle@v5.8.5
 - pkg:composer/c975l/purchasecredits-bundle@v5.8.6
+- pkg:composer/c975l/purchasecredits-bundle@v5.8.7
+- pkg:composer/c975l/purchasecredits-bundle@v5.8.8
+- pkg:composer/c975l/purchasecredits-bundle@v5.8.9
