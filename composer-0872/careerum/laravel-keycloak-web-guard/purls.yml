@@ -9,3 +9,5 @@
 - pkg:composer/careerum/laravel-keycloak-web-guard@v3.5.0
 - pkg:composer/careerum/laravel-keycloak-web-guard@v3.5.1
 - pkg:composer/careerum/laravel-keycloak-web-guard@v3.5.2
+- pkg:composer/careerum/laravel-keycloak-web-guard@v3.6.0
+- pkg:composer/careerum/laravel-keycloak-web-guard@v3.7.0
