@@ -18,3 +18,4 @@
 - pkg:composer/berlioz/cli-core@v3.3.2
 - pkg:composer/berlioz/cli-core@v3.4.0
 - pkg:composer/berlioz/cli-core@v3.5.0
+- pkg:composer/berlioz/cli-core@v3.5.1
