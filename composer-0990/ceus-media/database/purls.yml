@@ -22,3 +22,4 @@
 - pkg:composer/ceus-media/database@0.7.0
 - pkg:composer/ceus-media/database@0.7.1
 - pkg:composer/ceus-media/database@0.7.2
+- pkg:composer/ceus-media/database@0.8.0
