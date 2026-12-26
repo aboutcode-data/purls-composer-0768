@@ -4,3 +4,5 @@
 - pkg:composer/chrisjenkinson/dynamo-db-read-model@v1.0
 - pkg:composer/chrisjenkinson/dynamo-db-read-model@v2.0
 - pkg:composer/chrisjenkinson/dynamo-db-read-model@v2.1
+- pkg:composer/chrisjenkinson/dynamo-db-read-model@v2.2
+- pkg:composer/chrisjenkinson/dynamo-db-read-model@v2.3
