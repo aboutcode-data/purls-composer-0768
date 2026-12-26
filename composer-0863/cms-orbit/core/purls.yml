@@ -20,6 +20,10 @@
 - pkg:composer/cms-orbit/core@4.6.2
 - pkg:composer/cms-orbit/core@4.7.0
 - pkg:composer/cms-orbit/core@4.7.1
+- pkg:composer/cms-orbit/core@4.7.10
+- pkg:composer/cms-orbit/core@4.7.11
+- pkg:composer/cms-orbit/core@4.7.12
+- pkg:composer/cms-orbit/core@4.7.13
 - pkg:composer/cms-orbit/core@4.7.2
 - pkg:composer/cms-orbit/core@4.7.3
 - pkg:composer/cms-orbit/core@4.7.4
