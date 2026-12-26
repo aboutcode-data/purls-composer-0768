@@ -17,3 +17,4 @@
 - pkg:composer/crowdsec/lapi-client@v3.6.0
 - pkg:composer/crowdsec/lapi-client@v3.7.0
 - pkg:composer/crowdsec/lapi-client@v3.7.1
+- pkg:composer/crowdsec/lapi-client@v3.8.0

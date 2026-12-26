@@ -71,3 +71,4 @@
 - pkg:composer/crowdsec/bouncer@v4.2.0
 - pkg:composer/crowdsec/bouncer@v4.3.0
 - pkg:composer/crowdsec/bouncer@v4.3.1
+- pkg:composer/crowdsec/bouncer@v4.4.0
