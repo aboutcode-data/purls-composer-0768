@@ -43,3 +43,5 @@
 - pkg:composer/datatables.net/datatables.net@3.1.4
 - pkg:composer/datatables.net/datatables.net@3.1.5
 - pkg:composer/datatables.net/datatables.net@3.1.6
+- pkg:composer/datatables.net/datatables.net@3.1.7
+- pkg:composer/datatables.net/datatables.net@3.1.8
