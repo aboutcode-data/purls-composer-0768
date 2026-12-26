@@ -38,3 +38,4 @@
 - pkg:composer/boldsign/boldsign-php@v3.3.4
 - pkg:composer/boldsign/boldsign-php@v4.0.0
 - pkg:composer/boldsign/boldsign-php@v4.0.0-beta.0
+- pkg:composer/boldsign/boldsign-php@v4.0.1
