@@ -2,3 +2,4 @@
 - pkg:composer/braunson/fatsecret-laravel@5.0
 - pkg:composer/braunson/fatsecret-laravel@5.0.1
 - pkg:composer/braunson/fatsecret-laravel@5.1.0
+- pkg:composer/braunson/fatsecret-laravel@6.0.0
