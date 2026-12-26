@@ -1,3 +1,4 @@
 - pkg:composer/componenta/auth-recovery-code@v1.0.0
 - pkg:composer/componenta/auth-recovery-code@v2.0.0
 - pkg:composer/componenta/auth-recovery-code@v3.0.0
+- pkg:composer/componenta/auth-recovery-code@v3.1.0

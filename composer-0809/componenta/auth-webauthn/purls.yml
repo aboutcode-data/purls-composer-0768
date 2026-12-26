@@ -1,3 +1,4 @@
 - pkg:composer/componenta/auth-webauthn@v1.0.0
 - pkg:composer/componenta/auth-webauthn@v2.0.0
 - pkg:composer/componenta/auth-webauthn@v3.0.0
+- pkg:composer/componenta/auth-webauthn@v4.0.0
