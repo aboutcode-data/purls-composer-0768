@@ -12,3 +12,4 @@
 - pkg:composer/bluetree-service/symfony-console-style@0.8.0.0
 - pkg:composer/bluetree-service/symfony-console-style@0.8.1.0
 - pkg:composer/bluetree-service/symfony-console-style@0.8.2.0
+- pkg:composer/bluetree-service/symfony-console-style@0.8.3.0
