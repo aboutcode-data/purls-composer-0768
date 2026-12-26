@@ -25,6 +25,7 @@
 - pkg:composer/cboxdk/laravel-id-client@v0.19.13
 - pkg:composer/cboxdk/laravel-id-client@v0.19.14
 - pkg:composer/cboxdk/laravel-id-client@v0.19.15
+- pkg:composer/cboxdk/laravel-id-client@v0.19.16
 - pkg:composer/cboxdk/laravel-id-client@v0.19.2
 - pkg:composer/cboxdk/laravel-id-client@v0.19.3
 - pkg:composer/cboxdk/laravel-id-client@v0.19.4
