@@ -19,6 +19,7 @@
 - pkg:composer/davidhirtz/yii2-config@3.4.1
 - pkg:composer/davidhirtz/yii2-config@3.5.0
 - pkg:composer/davidhirtz/yii2-config@3.6.0
+- pkg:composer/davidhirtz/yii2-config@3.7.0
 - pkg:composer/davidhirtz/yii2-config@v1.0.1
 - pkg:composer/davidhirtz/yii2-config@v1.1.0
 - pkg:composer/davidhirtz/yii2-config@v1.1.1
