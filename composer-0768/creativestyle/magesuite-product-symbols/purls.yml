@@ -41,6 +41,7 @@
 - pkg:composer/creativestyle/magesuite-product-symbols@v1.4.9
 - pkg:composer/creativestyle/magesuite-product-symbols@v1.5.0
 - pkg:composer/creativestyle/magesuite-product-symbols@v1.5.1
+- pkg:composer/creativestyle/magesuite-product-symbols@v1.5.10
 - pkg:composer/creativestyle/magesuite-product-symbols@v1.5.2
 - pkg:composer/creativestyle/magesuite-product-symbols@v1.5.3
 - pkg:composer/creativestyle/magesuite-product-symbols@v1.5.4
@@ -48,3 +49,4 @@
 - pkg:composer/creativestyle/magesuite-product-symbols@v1.5.6
 - pkg:composer/creativestyle/magesuite-product-symbols@v1.5.7
 - pkg:composer/creativestyle/magesuite-product-symbols@v1.5.8
+- pkg:composer/creativestyle/magesuite-product-symbols@v1.5.9
