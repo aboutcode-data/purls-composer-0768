@@ -10,3 +10,5 @@
 - pkg:composer/camurphy/bootstrap-menu-bundle@1.4.0
 - pkg:composer/camurphy/bootstrap-menu-bundle@1.5.0
 - pkg:composer/camurphy/bootstrap-menu-bundle@1.6.0
+- pkg:composer/camurphy/bootstrap-menu-bundle@1.7.0
+- pkg:composer/camurphy/bootstrap-menu-bundle@2.0.0
