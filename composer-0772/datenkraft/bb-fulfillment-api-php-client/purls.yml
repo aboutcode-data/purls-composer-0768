@@ -48,6 +48,7 @@
 - pkg:composer/datenkraft/bb-fulfillment-api-php-client@v2.3.146
 - pkg:composer/datenkraft/bb-fulfillment-api-php-client@v2.3.147
 - pkg:composer/datenkraft/bb-fulfillment-api-php-client@v2.3.148
+- pkg:composer/datenkraft/bb-fulfillment-api-php-client@v2.3.149
 - pkg:composer/datenkraft/bb-fulfillment-api-php-client@v2.4.10
 - pkg:composer/datenkraft/bb-fulfillment-api-php-client@v2.4.11
 - pkg:composer/datenkraft/bb-fulfillment-api-php-client@v2.4.12
@@ -68,7 +69,9 @@
 - pkg:composer/datenkraft/bb-fulfillment-api-php-client@v2.4.27
 - pkg:composer/datenkraft/bb-fulfillment-api-php-client@v2.4.28
 - pkg:composer/datenkraft/bb-fulfillment-api-php-client@v2.4.29
+- pkg:composer/datenkraft/bb-fulfillment-api-php-client@v2.4.30
 - pkg:composer/datenkraft/bb-fulfillment-api-php-client@v2.5.0
 - pkg:composer/datenkraft/bb-fulfillment-api-php-client@v2.5.1
 - pkg:composer/datenkraft/bb-fulfillment-api-php-client@v2.5.2
 - pkg:composer/datenkraft/bb-fulfillment-api-php-client@v2.5.3
+- pkg:composer/datenkraft/bb-fulfillment-api-php-client@v2.5.4
