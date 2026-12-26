@@ -23,3 +23,5 @@
 - pkg:composer/byte-kitsune/mago-doctrine-query-budget@v1.1.2
 - pkg:composer/byte-kitsune/mago-doctrine-query-budget@v1.2.0
 - pkg:composer/byte-kitsune/mago-doctrine-query-budget@v1.2.0-RC1
+- pkg:composer/byte-kitsune/mago-doctrine-query-budget@v1.2.1
+- pkg:composer/byte-kitsune/mago-doctrine-query-budget@v1.2.2
