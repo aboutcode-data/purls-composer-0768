@@ -19,3 +19,8 @@
 - pkg:composer/codebar-ag/laravel-beekeeper@v13.0.0
 - pkg:composer/codebar-ag/laravel-beekeeper@v13.1.0
 - pkg:composer/codebar-ag/laravel-beekeeper@v13.2.0
+- pkg:composer/codebar-ag/laravel-beekeeper@v13.3.0
+- pkg:composer/codebar-ag/laravel-beekeeper@v14.0.0
+- pkg:composer/codebar-ag/laravel-beekeeper@v14.1.0
+- pkg:composer/codebar-ag/laravel-beekeeper@v14.2.0
+- pkg:composer/codebar-ag/laravel-beekeeper@v14.3.0

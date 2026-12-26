@@ -6,6 +6,7 @@
 - pkg:composer/codebar-ag/laravel-microsoft-azure@v0.13.0
 - pkg:composer/codebar-ag/laravel-microsoft-azure@v0.14.0
 - pkg:composer/codebar-ag/laravel-microsoft-azure@v0.15.0
+- pkg:composer/codebar-ag/laravel-microsoft-azure@v0.16.0
 - pkg:composer/codebar-ag/laravel-microsoft-azure@v0.2.0
 - pkg:composer/codebar-ag/laravel-microsoft-azure@v0.3.0
 - pkg:composer/codebar-ag/laravel-microsoft-azure@v0.4.0
@@ -20,3 +21,7 @@
 - pkg:composer/codebar-ag/laravel-microsoft-azure@v1.2
 - pkg:composer/codebar-ag/laravel-microsoft-azure@v1.3
 - pkg:composer/codebar-ag/laravel-microsoft-azure@v1.4
+- pkg:composer/codebar-ag/laravel-microsoft-azure@v14.0.0
+- pkg:composer/codebar-ag/laravel-microsoft-azure@v14.1.0
+- pkg:composer/codebar-ag/laravel-microsoft-azure@v14.2.0
+- pkg:composer/codebar-ag/laravel-microsoft-azure@v14.3.0
