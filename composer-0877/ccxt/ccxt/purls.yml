@@ -574,3 +574,6 @@
 - pkg:composer/ccxt/ccxt@v4.5.94
 - pkg:composer/ccxt/ccxt@v4.5.95
 - pkg:composer/ccxt/ccxt@v4.5.96
+- pkg:composer/ccxt/ccxt@v4.5.97
+- pkg:composer/ccxt/ccxt@v4.5.98
+- pkg:composer/ccxt/ccxt@v4.5.99
