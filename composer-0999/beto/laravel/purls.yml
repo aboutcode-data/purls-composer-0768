@@ -9,3 +9,6 @@
 - pkg:composer/beto/laravel@2.0.0
 - pkg:composer/beto/laravel@2.0.1
 - pkg:composer/beto/laravel@2.0.2
+- pkg:composer/beto/laravel@3.0.0
+- pkg:composer/beto/laravel@3.1.0
+- pkg:composer/beto/laravel@3.2.0
