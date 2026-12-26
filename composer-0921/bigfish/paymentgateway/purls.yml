@@ -46,6 +46,8 @@
 - pkg:composer/bigfish/paymentgateway@3.7.0
 - pkg:composer/bigfish/paymentgateway@3.8.0
 - pkg:composer/bigfish/paymentgateway@3.9.0
+- pkg:composer/bigfish/paymentgateway@4.0.0
+- pkg:composer/bigfish/paymentgateway@4.1.0
 - pkg:composer/bigfish/paymentgateway@v2.0.0
 - pkg:composer/bigfish/paymentgateway@v2.1.0
 - pkg:composer/bigfish/paymentgateway@v2.2.0
