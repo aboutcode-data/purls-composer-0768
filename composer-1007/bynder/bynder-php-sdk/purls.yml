@@ -28,3 +28,4 @@
 - pkg:composer/bynder/bynder-php-sdk@2.2.7
 - pkg:composer/bynder/bynder-php-sdk@2.2.8
 - pkg:composer/bynder/bynder-php-sdk@2.2.9
+- pkg:composer/bynder/bynder-php-sdk@2.3.0
