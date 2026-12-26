@@ -1,0 +1,4 @@
+- pkg:composer/careem/hyperstore-php@1.0.0
+- pkg:composer/careem/hyperstore-php@2.0.0
+- pkg:composer/careem/hyperstore-php@2.3.11
+- pkg:composer/careem/hyperstore-php@99.9.9
