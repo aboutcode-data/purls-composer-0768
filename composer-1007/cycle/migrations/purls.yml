@@ -26,3 +26,4 @@
 - pkg:composer/cycle/migrations@v4.2.6
 - pkg:composer/cycle/migrations@v4.3.0
 - pkg:composer/cycle/migrations@v4.4.0
+- pkg:composer/cycle/migrations@v4.4.1
