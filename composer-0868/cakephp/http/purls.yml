@@ -153,3 +153,4 @@
 - pkg:composer/cakephp/http@5.4.3
 - pkg:composer/cakephp/http@5.4.4
 - pkg:composer/cakephp/http@5.4.5
+- pkg:composer/cakephp/http@5.4.6

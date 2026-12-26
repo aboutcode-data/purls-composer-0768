@@ -146,3 +146,4 @@
 - pkg:composer/cakephp/bake@3.7.1
 - pkg:composer/cakephp/bake@3.8.0
 - pkg:composer/cakephp/bake@3.8.1
+- pkg:composer/cakephp/bake@3.8.2
