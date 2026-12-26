@@ -10,3 +10,7 @@
 - pkg:composer/brimmar/phpstan-rustlike-option-extension@v2.0.8
 - pkg:composer/brimmar/phpstan-rustlike-option-extension@v2.0.9
 - pkg:composer/brimmar/phpstan-rustlike-option-extension@v3.0.0
+- pkg:composer/brimmar/phpstan-rustlike-option-extension@v3.0.1
+- pkg:composer/brimmar/phpstan-rustlike-option-extension@v3.0.2
+- pkg:composer/brimmar/phpstan-rustlike-option-extension@v3.0.3
+- pkg:composer/brimmar/phpstan-rustlike-option-extension@v3.0.4

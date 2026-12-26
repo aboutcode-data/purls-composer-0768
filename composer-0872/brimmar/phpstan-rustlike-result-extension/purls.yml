@@ -10,3 +10,5 @@
 - pkg:composer/brimmar/phpstan-rustlike-result-extension@v2.0.8
 - pkg:composer/brimmar/phpstan-rustlike-result-extension@v2.0.9
 - pkg:composer/brimmar/phpstan-rustlike-result-extension@v3.0.0
+- pkg:composer/brimmar/phpstan-rustlike-result-extension@v3.0.1
+- pkg:composer/brimmar/phpstan-rustlike-result-extension@v3.0.2
