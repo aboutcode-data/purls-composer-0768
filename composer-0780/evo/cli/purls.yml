@@ -7,3 +7,4 @@
 - pkg:composer/evo/cli@2.2.1
 - pkg:composer/evo/cli@2.2.2
 - pkg:composer/evo/cli@2.3.0
+- pkg:composer/evo/cli@3.0.0
