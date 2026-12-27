@@ -84,6 +84,15 @@
 - pkg:composer/fed/ewma@0.24.6
 - pkg:composer/fed/ewma@0.25.0
 - pkg:composer/fed/ewma@0.25.1
+- pkg:composer/fed/ewma@0.25.10
+- pkg:composer/fed/ewma@0.25.2
+- pkg:composer/fed/ewma@0.25.3
+- pkg:composer/fed/ewma@0.25.4
+- pkg:composer/fed/ewma@0.25.5
+- pkg:composer/fed/ewma@0.25.6
+- pkg:composer/fed/ewma@0.25.7
+- pkg:composer/fed/ewma@0.25.8
+- pkg:composer/fed/ewma@0.25.9
 - pkg:composer/fed/ewma@0.3.0
 - pkg:composer/fed/ewma@0.4.0
 - pkg:composer/fed/ewma@0.5.0
