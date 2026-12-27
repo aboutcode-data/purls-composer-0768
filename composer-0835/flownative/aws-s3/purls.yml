@@ -36,3 +36,4 @@
 - pkg:composer/flownative/aws-s3@v2.7.0
 - pkg:composer/flownative/aws-s3@v2.8.0
 - pkg:composer/flownative/aws-s3@v2.8.1
+- pkg:composer/flownative/aws-s3@v2.9.0
