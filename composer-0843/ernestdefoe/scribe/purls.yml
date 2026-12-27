@@ -28,7 +28,16 @@
 - pkg:composer/ernestdefoe/scribe@1.5.1
 - pkg:composer/ernestdefoe/scribe@1.6.0
 - pkg:composer/ernestdefoe/scribe@1.6.1
+- pkg:composer/ernestdefoe/scribe@1.6.10
+- pkg:composer/ernestdefoe/scribe@1.6.11
+- pkg:composer/ernestdefoe/scribe@1.6.12
+- pkg:composer/ernestdefoe/scribe@1.6.13
+- pkg:composer/ernestdefoe/scribe@1.6.14
 - pkg:composer/ernestdefoe/scribe@1.6.2
 - pkg:composer/ernestdefoe/scribe@1.6.3
 - pkg:composer/ernestdefoe/scribe@1.6.4
 - pkg:composer/ernestdefoe/scribe@1.6.5
+- pkg:composer/ernestdefoe/scribe@1.6.6
+- pkg:composer/ernestdefoe/scribe@1.6.7
+- pkg:composer/ernestdefoe/scribe@1.6.8
+- pkg:composer/ernestdefoe/scribe@1.6.9
