@@ -61,3 +61,6 @@
 - pkg:composer/esensi/core@v3.1.1
 - pkg:composer/esensi/core@v4.0.0
 - pkg:composer/esensi/core@v4.1.0
+- pkg:composer/esensi/core@v4.1.1
+- pkg:composer/esensi/core@v4.4.0
+- pkg:composer/esensi/core@v5.0.0
