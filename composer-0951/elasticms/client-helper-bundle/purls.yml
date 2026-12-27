@@ -405,6 +405,8 @@
 - pkg:composer/elasticms/client-helper-bundle@6.9.48
 - pkg:composer/elasticms/client-helper-bundle@6.9.49
 - pkg:composer/elasticms/client-helper-bundle@6.9.5
+- pkg:composer/elasticms/client-helper-bundle@6.9.50
+- pkg:composer/elasticms/client-helper-bundle@6.9.51
 - pkg:composer/elasticms/client-helper-bundle@6.9.6
 - pkg:composer/elasticms/client-helper-bundle@6.9.7
 - pkg:composer/elasticms/client-helper-bundle@6.9.8
