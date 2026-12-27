@@ -25,3 +25,4 @@
 - pkg:composer/bluenostrum/plugin-phpcs@2.2.0
 - pkg:composer/bluenostrum/plugin-phpcs@2.2.1
 - pkg:composer/bluenostrum/plugin-phpcs@3.0.0
+- pkg:composer/bluenostrum/plugin-phpcs@3.0.1
