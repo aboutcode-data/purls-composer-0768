@@ -31,3 +31,11 @@
 - pkg:composer/fmihel/php-router@v5.2.0
 - pkg:composer/fmihel/php-router@v5.2.1
 - pkg:composer/fmihel/php-router@v5.3.0
+- pkg:composer/fmihel/php-router@v5.4.0
+- pkg:composer/fmihel/php-router@v5.4.1
+- pkg:composer/fmihel/php-router@v5.5.0
+- pkg:composer/fmihel/php-router@v5.6.0
+- pkg:composer/fmihel/php-router@v5.6.1
+- pkg:composer/fmihel/php-router@v5.7.0
+- pkg:composer/fmihel/php-router@v5.8.1
+- pkg:composer/fmihel/php-router@v5.8.2
