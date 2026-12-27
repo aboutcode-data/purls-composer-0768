@@ -55,3 +55,4 @@
 - pkg:composer/gate/gateapi-php@v7.2.179
 - pkg:composer/gate/gateapi-php@v7.2.181
 - pkg:composer/gate/gateapi-php@v7.2.184
+- pkg:composer/gate/gateapi-php@v7.2.195
