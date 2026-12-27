@@ -32,3 +32,4 @@
 - pkg:composer/bref/symfony-messenger@1.4.0
 - pkg:composer/bref/symfony-messenger@1.4.1
 - pkg:composer/bref/symfony-messenger@1.4.2
+- pkg:composer/bref/symfony-messenger@1.4.3
