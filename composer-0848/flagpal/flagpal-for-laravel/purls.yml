@@ -11,3 +11,4 @@
 - pkg:composer/flagpal/flagpal-for-laravel@v2.1.1
 - pkg:composer/flagpal/flagpal-for-laravel@v3.0.0
 - pkg:composer/flagpal/flagpal-for-laravel@v3.0.1
+- pkg:composer/flagpal/flagpal-for-laravel@v3.1.0
