@@ -114,6 +114,7 @@
 - pkg:composer/drupal/core-recommended@10.6.21
 - pkg:composer/drupal/core-recommended@10.6.22
 - pkg:composer/drupal/core-recommended@10.6.23
+- pkg:composer/drupal/core-recommended@10.6.24
 - pkg:composer/drupal/core-recommended@10.6.3
 - pkg:composer/drupal/core-recommended@10.6.4
 - pkg:composer/drupal/core-recommended@10.6.5
@@ -207,6 +208,7 @@
 - pkg:composer/drupal/core-recommended@11.4.12
 - pkg:composer/drupal/core-recommended@11.4.13
 - pkg:composer/drupal/core-recommended@11.4.14
+- pkg:composer/drupal/core-recommended@11.4.15
 - pkg:composer/drupal/core-recommended@11.4.2
 - pkg:composer/drupal/core-recommended@11.4.3
 - pkg:composer/drupal/core-recommended@11.4.4
@@ -215,12 +217,16 @@
 - pkg:composer/drupal/core-recommended@11.4.7
 - pkg:composer/drupal/core-recommended@11.4.8
 - pkg:composer/drupal/core-recommended@11.4.9
+- pkg:composer/drupal/core-recommended@11.5.0
 - pkg:composer/drupal/core-recommended@11.5.0-beta1
 - pkg:composer/drupal/core-recommended@11.5.0-rc1
+- pkg:composer/drupal/core-recommended@11.5.1
+- pkg:composer/drupal/core-recommended@12.0.0
 - pkg:composer/drupal/core-recommended@12.0.0-alpha1
 - pkg:composer/drupal/core-recommended@12.0.0-beta1
 - pkg:composer/drupal/core-recommended@12.0.0-beta2
 - pkg:composer/drupal/core-recommended@12.0.0-rc1
+- pkg:composer/drupal/core-recommended@12.0.1
 - pkg:composer/drupal/core-recommended@8.0.0
 - pkg:composer/drupal/core-recommended@8.0.0-alpha14
 - pkg:composer/drupal/core-recommended@8.0.0-alpha15
