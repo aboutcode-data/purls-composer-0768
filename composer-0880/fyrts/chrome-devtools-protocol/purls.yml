@@ -460,6 +460,9 @@
 - pkg:composer/fyrts/chrome-devtools-protocol@v1.2.234
 - pkg:composer/fyrts/chrome-devtools-protocol@v1.2.235
 - pkg:composer/fyrts/chrome-devtools-protocol@v1.2.236
+- pkg:composer/fyrts/chrome-devtools-protocol@v1.2.237
+- pkg:composer/fyrts/chrome-devtools-protocol@v1.2.238
+- pkg:composer/fyrts/chrome-devtools-protocol@v1.2.239
 - pkg:composer/fyrts/chrome-devtools-protocol@v1.2.24
 - pkg:composer/fyrts/chrome-devtools-protocol@v1.2.25
 - pkg:composer/fyrts/chrome-devtools-protocol@v1.2.26

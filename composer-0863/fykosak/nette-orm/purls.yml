@@ -13,3 +13,4 @@
 - pkg:composer/fykosak/nette-orm@v0.4.4
 - pkg:composer/fykosak/nette-orm@v0.5.0
 - pkg:composer/fykosak/nette-orm@v0.5.0RC1
+- pkg:composer/fykosak/nette-orm@v0.7.0
