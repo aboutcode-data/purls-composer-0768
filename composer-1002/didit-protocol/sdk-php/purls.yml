@@ -90,4 +90,5 @@
 - pkg:composer/didit-protocol/sdk-php@v2.84.1
 - pkg:composer/didit-protocol/sdk-php@v2.84.2
 - pkg:composer/didit-protocol/sdk-php@v2.85.0
+- pkg:composer/didit-protocol/sdk-php@v2.86.0
 - pkg:composer/didit-protocol/sdk-php@v2.9.0
