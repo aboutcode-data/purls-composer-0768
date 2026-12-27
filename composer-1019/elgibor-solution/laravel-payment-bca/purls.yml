@@ -1,1 +1,8 @@
 - pkg:composer/elgibor-solution/laravel-payment-bca@1.0.0
+- pkg:composer/elgibor-solution/laravel-payment-bca@2.0.0
+- pkg:composer/elgibor-solution/laravel-payment-bca@2.1.0
+- pkg:composer/elgibor-solution/laravel-payment-bca@2.2.0
+- pkg:composer/elgibor-solution/laravel-payment-bca@2.2.1
+- pkg:composer/elgibor-solution/laravel-payment-bca@2.2.2
+- pkg:composer/elgibor-solution/laravel-payment-bca@2.3.0
+- pkg:composer/elgibor-solution/laravel-payment-bca@2.4.0
