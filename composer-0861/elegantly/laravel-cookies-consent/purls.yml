@@ -19,3 +19,4 @@
 - pkg:composer/elegantly/laravel-cookies-consent@v3.1.0
 - pkg:composer/elegantly/laravel-cookies-consent@v4.0.0
 - pkg:composer/elegantly/laravel-cookies-consent@v4.0.1
+- pkg:composer/elegantly/laravel-cookies-consent@v5.0.0
