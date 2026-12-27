@@ -14,3 +14,4 @@
 - pkg:composer/emileperron/tinymce-bundle@v3.2.1
 - pkg:composer/emileperron/tinymce-bundle@v3.3.0
 - pkg:composer/emileperron/tinymce-bundle@v3.4.0
+- pkg:composer/emileperron/tinymce-bundle@v3.4.1

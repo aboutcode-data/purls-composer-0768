@@ -29,3 +29,4 @@
 - pkg:composer/emild/laravel-fulltext@1.5
 - pkg:composer/emild/laravel-fulltext@1.6
 - pkg:composer/emild/laravel-fulltext@1.7
+- pkg:composer/emild/laravel-fulltext@2.0.0
