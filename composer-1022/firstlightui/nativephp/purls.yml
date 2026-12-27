@@ -26,6 +26,7 @@
 - pkg:composer/firstlightui/nativephp@v1.1.0-beta9
 - pkg:composer/firstlightui/nativephp@v1.1.1
 - pkg:composer/firstlightui/nativephp@v1.2.0
+- pkg:composer/firstlightui/nativephp@v1.3.0
 - pkg:composer/firstlightui/nativephp@v1.3.0-beta1
 - pkg:composer/firstlightui/nativephp@v1.3.0-beta2
 - pkg:composer/firstlightui/nativephp@v1.3.0-beta3
@@ -35,3 +36,7 @@
 - pkg:composer/firstlightui/nativephp@v1.3.0-beta7
 - pkg:composer/firstlightui/nativephp@v1.3.0-beta8
 - pkg:composer/firstlightui/nativephp@v1.3.0-beta9
+- pkg:composer/firstlightui/nativephp@v1.4.0-beta1
+- pkg:composer/firstlightui/nativephp@v1.4.0-beta2
+- pkg:composer/firstlightui/nativephp@v1.4.0-beta3
+- pkg:composer/firstlightui/nativephp@v1.4.0-beta4
