@@ -21,3 +21,4 @@
 - pkg:composer/fei/mailer-client@v1.0.9
 - pkg:composer/fei/mailer-client@v1.1.0
 - pkg:composer/fei/mailer-client@v1.1.1
+- pkg:composer/fei/mailer-client@v2.0.0
