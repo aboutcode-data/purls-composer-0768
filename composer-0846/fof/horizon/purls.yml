@@ -18,3 +18,5 @@
 - pkg:composer/fof/horizon@v2.0.0-rc.1
 - pkg:composer/fof/horizon@v2.0.0-rc.2
 - pkg:composer/fof/horizon@v2.1.0
+- pkg:composer/fof/horizon@v2.1.1
+- pkg:composer/fof/horizon@v2.1.2
