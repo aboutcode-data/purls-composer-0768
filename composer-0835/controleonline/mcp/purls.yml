@@ -85,12 +85,14 @@
 - pkg:composer/controleonline/mcp@v1.0.85-rc.1
 - pkg:composer/controleonline/mcp@v1.0.86
 - pkg:composer/controleonline/mcp@v1.0.86-rc.1
+- pkg:composer/controleonline/mcp@v1.0.87
 - pkg:composer/controleonline/mcp@v1.0.87-rc.1
 - pkg:composer/controleonline/mcp@v1.0.87-rc.10
 - pkg:composer/controleonline/mcp@v1.0.87-rc.11
 - pkg:composer/controleonline/mcp@v1.0.87-rc.12
 - pkg:composer/controleonline/mcp@v1.0.87-rc.13
 - pkg:composer/controleonline/mcp@v1.0.87-rc.15
+- pkg:composer/controleonline/mcp@v1.0.87-rc.16
 - pkg:composer/controleonline/mcp@v1.0.87-rc.2
 - pkg:composer/controleonline/mcp@v1.0.87-rc.3
 - pkg:composer/controleonline/mcp@v1.0.87-rc.4
