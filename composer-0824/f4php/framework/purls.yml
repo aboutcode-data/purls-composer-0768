@@ -81,3 +81,5 @@
 - pkg:composer/f4php/framework@v0.3.0
 - pkg:composer/f4php/framework@v0.3.1
 - pkg:composer/f4php/framework@v0.3.2
+- pkg:composer/f4php/framework@v0.4.0
+- pkg:composer/f4php/framework@v0.4.1
