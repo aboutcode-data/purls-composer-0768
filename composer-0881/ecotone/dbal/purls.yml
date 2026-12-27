@@ -525,6 +525,10 @@
 - pkg:composer/ecotone/dbal@2.0.0-beta.10
 - pkg:composer/ecotone/dbal@2.0.0-beta.11
 - pkg:composer/ecotone/dbal@2.0.0-beta.13
+- pkg:composer/ecotone/dbal@2.0.0-beta.14
+- pkg:composer/ecotone/dbal@2.0.0-beta.15
+- pkg:composer/ecotone/dbal@2.0.0-beta.16
+- pkg:composer/ecotone/dbal@2.0.0-beta.17
 - pkg:composer/ecotone/dbal@2.0.0-beta.2
 - pkg:composer/ecotone/dbal@2.0.0-beta.3
 - pkg:composer/ecotone/dbal@2.0.0-beta.4
