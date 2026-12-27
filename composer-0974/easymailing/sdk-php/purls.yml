@@ -1,3 +1,4 @@
+- pkg:composer/easymailing/sdk-php@v0.10.0-alpha.0
 - pkg:composer/easymailing/sdk-php@v0.2.0-alpha.0
 - pkg:composer/easymailing/sdk-php@v0.3.0-alpha.0
 - pkg:composer/easymailing/sdk-php@v0.4.0-alpha.0
@@ -6,3 +7,5 @@
 - pkg:composer/easymailing/sdk-php@v0.6.0-alpha.0
 - pkg:composer/easymailing/sdk-php@v0.6.1-alpha.0
 - pkg:composer/easymailing/sdk-php@v0.7.0-alpha.0
+- pkg:composer/easymailing/sdk-php@v0.8.0-alpha.0
+- pkg:composer/easymailing/sdk-php@v0.9.0-alpha.0
