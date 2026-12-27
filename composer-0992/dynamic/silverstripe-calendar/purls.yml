@@ -22,3 +22,4 @@
 - pkg:composer/dynamic/silverstripe-calendar@3.0.7
 - pkg:composer/dynamic/silverstripe-calendar@3.0.8
 - pkg:composer/dynamic/silverstripe-calendar@3.0.9
+- pkg:composer/dynamic/silverstripe-calendar@3.1.0
