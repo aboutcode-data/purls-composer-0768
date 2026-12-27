@@ -65,3 +65,4 @@
 - pkg:composer/foxws/laravel-podman@7.0.0
 - pkg:composer/foxws/laravel-podman@8.0.0
 - pkg:composer/foxws/laravel-podman@8.1.0
+- pkg:composer/foxws/laravel-podman@8.2.0
