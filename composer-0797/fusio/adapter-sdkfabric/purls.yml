@@ -9,3 +9,4 @@
 - pkg:composer/fusio/adapter-sdkfabric@v6.2.0
 - pkg:composer/fusio/adapter-sdkfabric@v6.3.0
 - pkg:composer/fusio/adapter-sdkfabric@v6.3.1
+- pkg:composer/fusio/adapter-sdkfabric@v6.3.2

@@ -20,3 +20,4 @@
 - pkg:composer/fusio/adapter-amqp@v6.0.3
 - pkg:composer/fusio/adapter-amqp@v6.1.0
 - pkg:composer/fusio/adapter-amqp@v6.2.0
+- pkg:composer/fusio/adapter-amqp@v6.2.1
