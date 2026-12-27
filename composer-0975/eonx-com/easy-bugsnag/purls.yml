@@ -409,6 +409,7 @@
 - pkg:composer/eonx-com/easy-bugsnag@6.3.1
 - pkg:composer/eonx-com/easy-bugsnag@6.3.2
 - pkg:composer/eonx-com/easy-bugsnag@6.30.0
+- pkg:composer/eonx-com/easy-bugsnag@6.30.1
 - pkg:composer/eonx-com/easy-bugsnag@6.4.0
 - pkg:composer/eonx-com/easy-bugsnag@6.4.1
 - pkg:composer/eonx-com/easy-bugsnag@6.4.2
@@ -424,6 +425,7 @@
 - pkg:composer/eonx-com/easy-bugsnag@7.0.0-alpha.1
 - pkg:composer/eonx-com/easy-bugsnag@7.0.0-alpha.2
 - pkg:composer/eonx-com/easy-bugsnag@7.1.0
+- pkg:composer/eonx-com/easy-bugsnag@7.1.1
 - pkg:composer/eonx-com/easy-bugsnag@v2.4.40
 - pkg:composer/eonx-com/easy-bugsnag@v2.4.41
 - pkg:composer/eonx-com/easy-bugsnag@v2.4.42
