@@ -1,3 +1,5 @@
 - pkg:composer/frosty-media/wp-rest-cop@2.0.0
 - pkg:composer/frosty-media/wp-rest-cop@2.0.1
 - pkg:composer/frosty-media/wp-rest-cop@2.1.0
+- pkg:composer/frosty-media/wp-rest-cop@2.1.1
+- pkg:composer/frosty-media/wp-rest-cop@2.1.2
