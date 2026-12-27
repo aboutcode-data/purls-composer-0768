@@ -221,4 +221,5 @@
 - pkg:composer/dpc-sdp/tide@6.0.7-p1
 - pkg:composer/dpc-sdp/tide@6.0.8
 - pkg:composer/dpc-sdp/tide@6.0.9
+- pkg:composer/dpc-sdp/tide@6.0.9-p1
 - pkg:composer/dpc-sdp/tide@v1.0.0-alpha1
