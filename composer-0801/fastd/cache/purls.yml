@@ -7,3 +7,4 @@
 - pkg:composer/fastd/cache@v8.1.4
 - pkg:composer/fastd/cache@v8.1.5
 - pkg:composer/fastd/cache@v8.1.6
+- pkg:composer/fastd/cache@v8.2.0
