@@ -10,4 +10,6 @@
 - pkg:composer/helgesverre/domain-availability@1.5.0
 - pkg:composer/helgesverre/domain-availability@1.6.0
 - pkg:composer/helgesverre/domain-availability@1.7.0
+- pkg:composer/helgesverre/domain-availability@2.0.0
+- pkg:composer/helgesverre/domain-availability@2.1.0
 - pkg:composer/helgesverre/domain-availability@v1.4.1
