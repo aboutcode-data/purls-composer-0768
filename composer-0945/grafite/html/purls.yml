@@ -76,3 +76,5 @@
 - pkg:composer/grafite/html@v1.9.0
 - pkg:composer/grafite/html@v1.9.1
 - pkg:composer/grafite/html@v2.0.0
+- pkg:composer/grafite/html@v2.0.1
+- pkg:composer/grafite/html@v2.0.2

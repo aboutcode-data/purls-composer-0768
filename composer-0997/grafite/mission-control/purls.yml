@@ -44,3 +44,4 @@
 - pkg:composer/grafite/mission-control@v3.3.3
 - pkg:composer/grafite/mission-control@v3.4.0
 - pkg:composer/grafite/mission-control@v3.5.0
+- pkg:composer/grafite/mission-control@v3.5.1
