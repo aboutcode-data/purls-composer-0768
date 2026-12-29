@@ -1,4 +1,5 @@
 - pkg:composer/i18n-keyless/laravel@v3.10.0
+- pkg:composer/i18n-keyless/laravel@v3.11.0
 - pkg:composer/i18n-keyless/laravel@v3.4.0
 - pkg:composer/i18n-keyless/laravel@v3.5.0
 - pkg:composer/i18n-keyless/laravel@v3.6.0
