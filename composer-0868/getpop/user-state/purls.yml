@@ -143,6 +143,7 @@
 - pkg:composer/getpop/user-state@20.0.2
 - pkg:composer/getpop/user-state@21.0.0
 - pkg:composer/getpop/user-state@21.1.0
+- pkg:composer/getpop/user-state@22.0.0
 - pkg:composer/getpop/user-state@3.0.0
 - pkg:composer/getpop/user-state@4.0.0
 - pkg:composer/getpop/user-state@4.0.1
