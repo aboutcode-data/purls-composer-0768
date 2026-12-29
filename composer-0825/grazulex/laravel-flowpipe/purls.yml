@@ -9,3 +9,6 @@
 - pkg:composer/grazulex/laravel-flowpipe@v1.4.5
 - pkg:composer/grazulex/laravel-flowpipe@v1.5.0
 - pkg:composer/grazulex/laravel-flowpipe@v1.5.1
+- pkg:composer/grazulex/laravel-flowpipe@v1.5.2
+- pkg:composer/grazulex/laravel-flowpipe@v1.5.3
+- pkg:composer/grazulex/laravel-flowpipe@v1.5.4
