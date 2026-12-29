@@ -143,6 +143,7 @@
 - pkg:composer/getpop/guzzle-helpers@20.0.2
 - pkg:composer/getpop/guzzle-helpers@21.0.0
 - pkg:composer/getpop/guzzle-helpers@21.1.0
+- pkg:composer/getpop/guzzle-helpers@22.0.0
 - pkg:composer/getpop/guzzle-helpers@3.0.0
 - pkg:composer/getpop/guzzle-helpers@4.0.0
 - pkg:composer/getpop/guzzle-helpers@4.0.1

@@ -143,6 +143,7 @@
 - pkg:composer/getpop/queriedobject@20.0.2
 - pkg:composer/getpop/queriedobject@21.0.0
 - pkg:composer/getpop/queriedobject@21.1.0
+- pkg:composer/getpop/queriedobject@22.0.0
 - pkg:composer/getpop/queriedobject@3.0.0
 - pkg:composer/getpop/queriedobject@4.0.0
 - pkg:composer/getpop/queriedobject@4.0.1
