@@ -24,3 +24,4 @@
 - pkg:composer/googleads/ad-manager@v0.7.0
 - pkg:composer/googleads/ad-manager@v0.8.0
 - pkg:composer/googleads/ad-manager@v0.9.0
+- pkg:composer/googleads/ad-manager@v1.0.0
