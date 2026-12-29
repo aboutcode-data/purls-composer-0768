@@ -1,4 +1,8 @@
 - pkg:composer/groundmail/symfony-mailer@v0.10.0
+- pkg:composer/groundmail/symfony-mailer@v0.11.0
+- pkg:composer/groundmail/symfony-mailer@v0.16.0
+- pkg:composer/groundmail/symfony-mailer@v0.17.0
+- pkg:composer/groundmail/symfony-mailer@v0.19.0
 - pkg:composer/groundmail/symfony-mailer@v0.8.3
 - pkg:composer/groundmail/symfony-mailer@v0.8.4
 - pkg:composer/groundmail/symfony-mailer@v0.9.1
