@@ -14,9 +14,12 @@
 - pkg:composer/grpc/grpc-php-ext@v1.84.2
 - pkg:composer/grpc/grpc-php-ext@v1.84.3
 - pkg:composer/grpc/grpc-php-ext@v1.84.4
+- pkg:composer/grpc/grpc-php-ext@v1.84.5
 - pkg:composer/grpc/grpc-php-ext@v1.85.0
 - pkg:composer/grpc/grpc-php-ext@v1.85.1
 - pkg:composer/grpc/grpc-php-ext@v1.85.2
 - pkg:composer/grpc/grpc-php-ext@v1.85.3
 - pkg:composer/grpc/grpc-php-ext@v1.85.4
+- pkg:composer/grpc/grpc-php-ext@v1.85.5
 - pkg:composer/grpc/grpc-php-ext@v1.86.0
+- pkg:composer/grpc/grpc-php-ext@v1.86.1
