@@ -11,6 +11,7 @@
 - pkg:composer/glueful/email-notification@v1.15.0
 - pkg:composer/glueful/email-notification@v1.15.1
 - pkg:composer/glueful/email-notification@v1.15.2
+- pkg:composer/glueful/email-notification@v1.15.3
 - pkg:composer/glueful/email-notification@v1.2.0
 - pkg:composer/glueful/email-notification@v1.2.1
 - pkg:composer/glueful/email-notification@v1.3.0
