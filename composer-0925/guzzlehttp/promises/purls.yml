@@ -32,6 +32,8 @@
 - pkg:composer/guzzlehttp/promises@2.6.0
 - pkg:composer/guzzlehttp/promises@2.6.1
 - pkg:composer/guzzlehttp/promises@2.6.2
+- pkg:composer/guzzlehttp/promises@2.6.3
+- pkg:composer/guzzlehttp/promises@2.6.5
 - pkg:composer/guzzlehttp/promises@3.0.0
 - pkg:composer/guzzlehttp/promises@3.0.1
 - pkg:composer/guzzlehttp/promises@3.0.2
@@ -39,4 +41,7 @@
 - pkg:composer/guzzlehttp/promises@3.1.1
 - pkg:composer/guzzlehttp/promises@3.1.2
 - pkg:composer/guzzlehttp/promises@3.2.0
+- pkg:composer/guzzlehttp/promises@3.2.1
+- pkg:composer/guzzlehttp/promises@3.2.2
+- pkg:composer/guzzlehttp/promises@3.3.0
 - pkg:composer/guzzlehttp/promises@v1.3.1
