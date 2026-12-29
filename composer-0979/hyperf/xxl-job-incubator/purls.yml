@@ -5,6 +5,7 @@
 - pkg:composer/hyperf/xxl-job-incubator@v0.1.4
 - pkg:composer/hyperf/xxl-job-incubator@v0.10.0
 - pkg:composer/hyperf/xxl-job-incubator@v0.11.0
+- pkg:composer/hyperf/xxl-job-incubator@v0.12.0
 - pkg:composer/hyperf/xxl-job-incubator@v0.2.0
 - pkg:composer/hyperf/xxl-job-incubator@v0.2.10
 - pkg:composer/hyperf/xxl-job-incubator@v0.2.11
