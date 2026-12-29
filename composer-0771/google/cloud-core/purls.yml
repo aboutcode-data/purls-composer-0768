@@ -168,6 +168,7 @@
 - pkg:composer/google/cloud-core@v1.74.1
 - pkg:composer/google/cloud-core@v1.74.2
 - pkg:composer/google/cloud-core@v1.75.0
+- pkg:composer/google/cloud-core@v1.75.1
 - pkg:composer/google/cloud-core@v1.8.0
 - pkg:composer/google/cloud-core@v1.8.1
 - pkg:composer/google/cloud-core@v1.9.0
