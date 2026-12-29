@@ -42,3 +42,4 @@
 - pkg:composer/flarum/flarum-ext-statistics@v2.1.0-beta.3
 - pkg:composer/flarum/flarum-ext-statistics@v2.1.0-beta.4
 - pkg:composer/flarum/flarum-ext-statistics@v2.1.0-beta.5
+- pkg:composer/flarum/flarum-ext-statistics@v2.1.1
