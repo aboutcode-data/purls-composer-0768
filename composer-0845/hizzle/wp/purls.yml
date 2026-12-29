@@ -43,3 +43,5 @@
 - pkg:composer/hizzle/wp@1.5.4
 - pkg:composer/hizzle/wp@1.5.5
 - pkg:composer/hizzle/wp@1.6.0
+- pkg:composer/hizzle/wp@1.6.1
+- pkg:composer/hizzle/wp@1.6.2
