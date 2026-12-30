@@ -7,3 +7,5 @@
 - pkg:composer/idno/known@1.6.3
 - pkg:composer/idno/known@1.6.4
 - pkg:composer/idno/known@1.9
+- pkg:composer/idno/known@1.99
+- pkg:composer/idno/known@2.0-rc1
