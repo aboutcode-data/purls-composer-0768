@@ -32,6 +32,8 @@
 - pkg:composer/igniterlabs/ti-ext-smsnotify@v3.1.0
 - pkg:composer/igniterlabs/ti-ext-smsnotify@v4.0.1
 - pkg:composer/igniterlabs/ti-ext-smsnotify@v4.0.10
+- pkg:composer/igniterlabs/ti-ext-smsnotify@v4.0.11
+- pkg:composer/igniterlabs/ti-ext-smsnotify@v4.0.12
 - pkg:composer/igniterlabs/ti-ext-smsnotify@v4.0.2
 - pkg:composer/igniterlabs/ti-ext-smsnotify@v4.0.3
 - pkg:composer/igniterlabs/ti-ext-smsnotify@v4.0.4
