@@ -224,6 +224,7 @@
 - pkg:composer/durable-workflow/sdk@3.70.0
 - pkg:composer/durable-workflow/sdk@3.71.0
 - pkg:composer/durable-workflow/sdk@3.71.1
+- pkg:composer/durable-workflow/sdk@3.72.0
 - pkg:composer/durable-workflow/sdk@3.8.0
 - pkg:composer/durable-workflow/sdk@3.8.1
 - pkg:composer/durable-workflow/sdk@3.8.2
