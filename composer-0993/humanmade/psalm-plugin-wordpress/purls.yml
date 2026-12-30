@@ -19,3 +19,6 @@
 - pkg:composer/humanmade/psalm-plugin-wordpress@3.3.1
 - pkg:composer/humanmade/psalm-plugin-wordpress@3.3.2
 - pkg:composer/humanmade/psalm-plugin-wordpress@3.4.0
+- pkg:composer/humanmade/psalm-plugin-wordpress@3.4.1
+- pkg:composer/humanmade/psalm-plugin-wordpress@3.4.2
+- pkg:composer/humanmade/psalm-plugin-wordpress@4.0.0-beta1
