@@ -37,3 +37,4 @@
 - pkg:composer/innobrain/laravel-openimmo@v4.5.0
 - pkg:composer/innobrain/laravel-openimmo@v4.5.1
 - pkg:composer/innobrain/laravel-openimmo@v4.5.2
+- pkg:composer/innobrain/laravel-openimmo@v4.6.0
