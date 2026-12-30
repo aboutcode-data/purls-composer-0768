@@ -339,6 +339,7 @@
 - pkg:composer/illuminate/filesystem@v12.75.0
 - pkg:composer/illuminate/filesystem@v12.76.0
 - pkg:composer/illuminate/filesystem@v12.77.0
+- pkg:composer/illuminate/filesystem@v12.78.0
 - pkg:composer/illuminate/filesystem@v12.8.0
 - pkg:composer/illuminate/filesystem@v12.8.1
 - pkg:composer/illuminate/filesystem@v12.9.0
@@ -393,7 +394,9 @@
 - pkg:composer/illuminate/filesystem@v13.46.0
 - pkg:composer/illuminate/filesystem@v13.47.0
 - pkg:composer/illuminate/filesystem@v13.48.0
+- pkg:composer/illuminate/filesystem@v13.49.0
 - pkg:composer/illuminate/filesystem@v13.5.0
+- pkg:composer/illuminate/filesystem@v13.50.0
 - pkg:composer/illuminate/filesystem@v13.6.0
 - pkg:composer/illuminate/filesystem@v13.7.0
 - pkg:composer/illuminate/filesystem@v13.8.0

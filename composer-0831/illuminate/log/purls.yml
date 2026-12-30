@@ -339,6 +339,7 @@
 - pkg:composer/illuminate/log@v12.75.0
 - pkg:composer/illuminate/log@v12.76.0
 - pkg:composer/illuminate/log@v12.77.0
+- pkg:composer/illuminate/log@v12.78.0
 - pkg:composer/illuminate/log@v12.8.0
 - pkg:composer/illuminate/log@v12.8.1
 - pkg:composer/illuminate/log@v12.9.0
@@ -393,7 +394,9 @@
 - pkg:composer/illuminate/log@v13.46.0
 - pkg:composer/illuminate/log@v13.47.0
 - pkg:composer/illuminate/log@v13.48.0
+- pkg:composer/illuminate/log@v13.49.0
 - pkg:composer/illuminate/log@v13.5.0
+- pkg:composer/illuminate/log@v13.50.0
 - pkg:composer/illuminate/log@v13.6.0
 - pkg:composer/illuminate/log@v13.7.0
 - pkg:composer/illuminate/log@v13.8.0
