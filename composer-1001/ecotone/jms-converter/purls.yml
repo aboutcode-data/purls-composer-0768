@@ -507,6 +507,7 @@
 - pkg:composer/ecotone/jms-converter@2.0.0-beta.15
 - pkg:composer/ecotone/jms-converter@2.0.0-beta.16
 - pkg:composer/ecotone/jms-converter@2.0.0-beta.17
+- pkg:composer/ecotone/jms-converter@2.0.0-beta.18
 - pkg:composer/ecotone/jms-converter@2.0.0-beta.2
 - pkg:composer/ecotone/jms-converter@2.0.0-beta.3
 - pkg:composer/ecotone/jms-converter@2.0.0-beta.4
