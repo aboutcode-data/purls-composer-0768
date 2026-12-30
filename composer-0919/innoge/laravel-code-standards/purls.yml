@@ -1,3 +1,5 @@
 - pkg:composer/innoge/laravel-code-standards@v1.0.1
 - pkg:composer/innoge/laravel-code-standards@v1.0.2
 - pkg:composer/innoge/laravel-code-standards@v1.0.3
+- pkg:composer/innoge/laravel-code-standards@v1.1.0
+- pkg:composer/innoge/laravel-code-standards@v1.2.0
