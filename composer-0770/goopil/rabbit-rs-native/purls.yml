@@ -35,3 +35,4 @@
 - pkg:composer/goopil/rabbit-rs-native@v0.3.8
 - pkg:composer/goopil/rabbit-rs-native@v0.3.9
 - pkg:composer/goopil/rabbit-rs-native@v0.4.0
+- pkg:composer/goopil/rabbit-rs-native@v0.5.0
