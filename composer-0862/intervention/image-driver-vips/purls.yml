@@ -28,3 +28,4 @@
 - pkg:composer/intervention/image-driver-vips@4.1.5
 - pkg:composer/intervention/image-driver-vips@4.1.6
 - pkg:composer/intervention/image-driver-vips@4.2.0
+- pkg:composer/intervention/image-driver-vips@4.2.1

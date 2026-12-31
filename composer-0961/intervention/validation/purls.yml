@@ -103,3 +103,4 @@
 - pkg:composer/intervention/validation@4.6.3
 - pkg:composer/intervention/validation@4.6.4
 - pkg:composer/intervention/validation@4.7.0
+- pkg:composer/intervention/validation@4.8.0
