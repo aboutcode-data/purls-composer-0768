@@ -32,3 +32,4 @@
 - pkg:composer/hradigital/php-datatypes@3.4.2
 - pkg:composer/hradigital/php-datatypes@3.4.3
 - pkg:composer/hradigital/php-datatypes@3.4.4
+- pkg:composer/hradigital/php-datatypes@4.0.0
