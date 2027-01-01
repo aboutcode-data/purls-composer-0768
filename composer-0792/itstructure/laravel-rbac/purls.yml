@@ -27,3 +27,4 @@
 - pkg:composer/itstructure/laravel-rbac@3.1.0
 - pkg:composer/itstructure/laravel-rbac@3.1.1
 - pkg:composer/itstructure/laravel-rbac@3.1.2
+- pkg:composer/itstructure/laravel-rbac@3.1.3
