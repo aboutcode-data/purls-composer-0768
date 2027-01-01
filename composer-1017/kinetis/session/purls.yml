@@ -27,3 +27,4 @@
 - pkg:composer/kinetis/session@v1.6.3
 - pkg:composer/kinetis/session@v1.6.4
 - pkg:composer/kinetis/session@v1.7.0
+- pkg:composer/kinetis/session@v1.7.1
