@@ -1,3 +1,4 @@
+- pkg:composer/liberusoftware/payment-paddle@2.0.0
 - pkg:composer/liberusoftware/payment-paddle@v1.0.0
 - pkg:composer/liberusoftware/payment-paddle@v1.0.1
 - pkg:composer/liberusoftware/payment-paddle@v1.0.2

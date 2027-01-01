@@ -1,3 +1,5 @@
+- pkg:composer/liberusoftware/payment-stripe@2.0.0
+- pkg:composer/liberusoftware/payment-stripe@2.1.0
 - pkg:composer/liberusoftware/payment-stripe@v1.0.0
 - pkg:composer/liberusoftware/payment-stripe@v1.0.1
 - pkg:composer/liberusoftware/payment-stripe@v1.0.2
