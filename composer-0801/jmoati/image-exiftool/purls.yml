@@ -1,2 +1,3 @@
 - pkg:composer/jmoati/image-exiftool@13.59
 - pkg:composer/jmoati/image-exiftool@13.65
+- pkg:composer/jmoati/image-exiftool@13.71
