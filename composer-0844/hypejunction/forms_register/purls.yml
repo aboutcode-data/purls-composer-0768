@@ -15,6 +15,7 @@
 - pkg:composer/hypejunction/forms_register@4.0.0
 - pkg:composer/hypejunction/forms_register@5.0.0
 - pkg:composer/hypejunction/forms_register@6.0.0
+- pkg:composer/hypejunction/forms_register@6.0.1
 - pkg:composer/hypejunction/forms_register@7.0.0
 - pkg:composer/hypejunction/forms_register@7.0.1
 - pkg:composer/hypejunction/forms_register@7.0.2
