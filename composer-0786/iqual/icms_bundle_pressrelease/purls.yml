@@ -76,3 +76,7 @@
 - pkg:composer/iqual/icms_bundle_pressrelease@1.7.0-rc.9
 - pkg:composer/iqual/icms_bundle_pressrelease@1.7.1
 - pkg:composer/iqual/icms_bundle_pressrelease@1.7.2
+- pkg:composer/iqual/icms_bundle_pressrelease@1.7.3
+- pkg:composer/iqual/icms_bundle_pressrelease@1.7.3-rc.1
+- pkg:composer/iqual/icms_bundle_pressrelease@1.7.4
+- pkg:composer/iqual/icms_bundle_pressrelease@1.7.5
