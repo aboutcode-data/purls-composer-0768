@@ -33,3 +33,4 @@
 - pkg:composer/klass8s/k8schema@v1.37.1
 - pkg:composer/klass8s/k8schema@v1.37.2
 - pkg:composer/klass8s/k8schema@v1.37.3
+- pkg:composer/klass8s/k8schema@v1.38.0
