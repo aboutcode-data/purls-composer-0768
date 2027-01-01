@@ -1,4 +1,5 @@
 - pkg:composer/halogen/tags@v0.10.0
+- pkg:composer/halogen/tags@v0.10.1
 - pkg:composer/halogen/tags@v0.3.0
 - pkg:composer/halogen/tags@v0.8.0
 - pkg:composer/halogen/tags@v0.9.0
