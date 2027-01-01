@@ -1,3 +1,4 @@
 - pkg:composer/leafs/stripe@v0.1.0
 - pkg:composer/leafs/stripe@v0.2.0
 - pkg:composer/leafs/stripe@v5.0
+- pkg:composer/leafs/stripe@v5.0.1
