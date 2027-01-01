@@ -33,3 +33,4 @@
 - pkg:composer/internetdata/laravel@v2.0.7
 - pkg:composer/internetdata/laravel@v2.0.8
 - pkg:composer/internetdata/laravel@v2.0.9
+- pkg:composer/internetdata/laravel@v3.0.0
