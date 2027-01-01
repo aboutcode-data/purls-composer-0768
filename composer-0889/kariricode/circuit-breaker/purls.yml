@@ -1,3 +1,8 @@
 - pkg:composer/kariricode/circuit-breaker@v4.0.0
 - pkg:composer/kariricode/circuit-breaker@v4.1.0
 - pkg:composer/kariricode/circuit-breaker@v5.0.0
+- pkg:composer/kariricode/circuit-breaker@v5.1.0
+- pkg:composer/kariricode/circuit-breaker@v5.2.0
+- pkg:composer/kariricode/circuit-breaker@v5.2.1
+- pkg:composer/kariricode/circuit-breaker@v5.2.2
+- pkg:composer/kariricode/circuit-breaker@v5.3.0
