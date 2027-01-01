@@ -10,6 +10,4 @@
 - pkg:composer/kernl/kernl-update-checker@4.0.1
 - pkg:composer/kernl/kernl-update-checker@4.0.2
 - pkg:composer/kernl/kernl-update-checker@4.1.0
-- pkg:composer/kernl/kernl-update-checker@v4.2
-- pkg:composer/kernl/kernl-update-checker@v4.3
-- pkg:composer/kernl/kernl-update-checker@v4.4
+- pkg:composer/kernl/kernl-update-checker@4.14.0
