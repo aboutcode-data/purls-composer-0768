@@ -11,3 +11,4 @@
 - pkg:composer/gravity-framework/gravity-core@v0.5
 - pkg:composer/gravity-framework/gravity-core@v0.8
 - pkg:composer/gravity-framework/gravity-core@v0.8.1
+- pkg:composer/gravity-framework/gravity-core@v1.0
