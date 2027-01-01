@@ -14,6 +14,9 @@
 - pkg:composer/klxm/tiptap@1.0.0-beta.21
 - pkg:composer/klxm/tiptap@1.0.0-beta.22
 - pkg:composer/klxm/tiptap@1.0.0-beta.23
+- pkg:composer/klxm/tiptap@1.0.0-beta.24
+- pkg:composer/klxm/tiptap@1.0.0-beta.25
+- pkg:composer/klxm/tiptap@1.0.0-beta.26
 - pkg:composer/klxm/tiptap@1.0.0-beta.3
 - pkg:composer/klxm/tiptap@1.0.0-beta.4
 - pkg:composer/klxm/tiptap@1.0.0-beta.5
