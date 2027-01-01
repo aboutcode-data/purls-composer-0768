@@ -29,3 +29,4 @@
 - pkg:composer/kinetis/cache-redis@v1.4.4
 - pkg:composer/kinetis/cache-redis@v1.5.0
 - pkg:composer/kinetis/cache-redis@v1.6.0
+- pkg:composer/kinetis/cache-redis@v1.6.1
