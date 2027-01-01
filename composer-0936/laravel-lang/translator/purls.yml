@@ -6,3 +6,4 @@
 - pkg:composer/laravel-lang/translator@1.0-ALPHA6
 - pkg:composer/laravel-lang/translator@20.4.0
 - pkg:composer/laravel-lang/translator@20.5.0
+- pkg:composer/laravel-lang/translator@20.6.0
