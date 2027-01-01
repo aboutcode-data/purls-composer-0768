@@ -3,3 +3,5 @@
 - pkg:composer/kalimeromk/casys-laravel@v3.1
 - pkg:composer/kalimeromk/casys-laravel@v3.2
 - pkg:composer/kalimeromk/casys-laravel@v4.0
+- pkg:composer/kalimeromk/casys-laravel@v5.0
+- pkg:composer/kalimeromk/casys-laravel@v6.0
