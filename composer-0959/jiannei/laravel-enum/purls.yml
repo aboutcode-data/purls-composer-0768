@@ -12,3 +12,4 @@
 - pkg:composer/jiannei/laravel-enum@v4.0.1
 - pkg:composer/jiannei/laravel-enum@v4.0.2
 - pkg:composer/jiannei/laravel-enum@v4.0.3
+- pkg:composer/jiannei/laravel-enum@v5.0.0
