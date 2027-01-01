@@ -51,9 +51,14 @@
 - pkg:composer/limenet/laravel-baseline@2.27.0
 - pkg:composer/limenet/laravel-baseline@2.27.1
 - pkg:composer/limenet/laravel-baseline@2.27.2
+- pkg:composer/limenet/laravel-baseline@2.28.0
+- pkg:composer/limenet/laravel-baseline@2.28.1
+- pkg:composer/limenet/laravel-baseline@2.29.0
 - pkg:composer/limenet/laravel-baseline@2.3.0
 - pkg:composer/limenet/laravel-baseline@2.3.1
 - pkg:composer/limenet/laravel-baseline@2.3.2
+- pkg:composer/limenet/laravel-baseline@2.30.0
+- pkg:composer/limenet/laravel-baseline@2.31.0
 - pkg:composer/limenet/laravel-baseline@2.4.0
 - pkg:composer/limenet/laravel-baseline@2.4.1
 - pkg:composer/limenet/laravel-baseline@2.4.2
