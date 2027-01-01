@@ -10,3 +10,6 @@
 - pkg:composer/jdz/router@2.0.1
 - pkg:composer/jdz/router@2.0.2
 - pkg:composer/jdz/router@2.0.3
+- pkg:composer/jdz/router@2.0.4
+- pkg:composer/jdz/router@2.1.0
+- pkg:composer/jdz/router@3.0.0
