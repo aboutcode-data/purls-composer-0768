@@ -53,8 +53,14 @@
 - pkg:composer/iquesters/foundation@v2.0.4
 - pkg:composer/iquesters/foundation@v2.1.0
 - pkg:composer/iquesters/foundation@v2.1.1
+- pkg:composer/iquesters/foundation@v2.10.0
 - pkg:composer/iquesters/foundation@v2.2.0
 - pkg:composer/iquesters/foundation@v2.3.0
 - pkg:composer/iquesters/foundation@v2.3.1
 - pkg:composer/iquesters/foundation@v2.4.0
 - pkg:composer/iquesters/foundation@v2.5.0
+- pkg:composer/iquesters/foundation@v2.5.1
+- pkg:composer/iquesters/foundation@v2.6.0
+- pkg:composer/iquesters/foundation@v2.7.0
+- pkg:composer/iquesters/foundation@v2.8.0
+- pkg:composer/iquesters/foundation@v2.9.0

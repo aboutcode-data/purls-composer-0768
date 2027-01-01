@@ -2,6 +2,8 @@
 - pkg:composer/iquesters/community@v1.0.1
 - pkg:composer/iquesters/community@v1.1.0
 - pkg:composer/iquesters/community@v1.1.1
+- pkg:composer/iquesters/community@v1.10.0
+- pkg:composer/iquesters/community@v1.11.0
 - pkg:composer/iquesters/community@v1.2.0
 - pkg:composer/iquesters/community@v1.3.0
 - pkg:composer/iquesters/community@v1.3.1
@@ -11,3 +13,7 @@
 - pkg:composer/iquesters/community@v1.5.1
 - pkg:composer/iquesters/community@v1.5.2
 - pkg:composer/iquesters/community@v1.5.3
+- pkg:composer/iquesters/community@v1.6.0
+- pkg:composer/iquesters/community@v1.7.0
+- pkg:composer/iquesters/community@v1.8.0
+- pkg:composer/iquesters/community@v1.9.0
