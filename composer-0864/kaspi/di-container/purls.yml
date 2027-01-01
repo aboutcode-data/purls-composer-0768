@@ -97,3 +97,4 @@
 - pkg:composer/kaspi/di-container@v4.5.0
 - pkg:composer/kaspi/di-container@v4.6.0
 - pkg:composer/kaspi/di-container@v4.7.0
+- pkg:composer/kaspi/di-container@v4.8.0
