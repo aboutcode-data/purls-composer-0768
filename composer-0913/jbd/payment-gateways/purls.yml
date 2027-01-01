@@ -12,3 +12,5 @@
 - pkg:composer/jbd/payment-gateways@4.5.0
 - pkg:composer/jbd/payment-gateways@4.6.0
 - pkg:composer/jbd/payment-gateways@5.0.0
+- pkg:composer/jbd/payment-gateways@5.1.0
+- pkg:composer/jbd/payment-gateways@5.1.1

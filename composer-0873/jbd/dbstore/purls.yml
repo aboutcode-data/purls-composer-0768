@@ -29,3 +29,4 @@
 - pkg:composer/jbd/dbstore@5.0.0
 - pkg:composer/jbd/dbstore@5.0.1
 - pkg:composer/jbd/dbstore@6.0.0
+- pkg:composer/jbd/dbstore@6.1.0
