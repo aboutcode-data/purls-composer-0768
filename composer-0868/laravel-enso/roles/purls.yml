@@ -212,3 +212,5 @@
 - pkg:composer/laravel-enso/roles@5.6.6
 - pkg:composer/laravel-enso/roles@5.6.7
 - pkg:composer/laravel-enso/roles@5.6.8
+- pkg:composer/laravel-enso/roles@5.7.0
+- pkg:composer/laravel-enso/roles@5.7.1
