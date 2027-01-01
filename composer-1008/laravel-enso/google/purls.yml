@@ -32,3 +32,6 @@
 - pkg:composer/laravel-enso/google@2.6.3
 - pkg:composer/laravel-enso/google@2.6.4
 - pkg:composer/laravel-enso/google@2.6.5
+- pkg:composer/laravel-enso/google@2.7.0
+- pkg:composer/laravel-enso/google@2.7.1
+- pkg:composer/laravel-enso/google@2.7.2
