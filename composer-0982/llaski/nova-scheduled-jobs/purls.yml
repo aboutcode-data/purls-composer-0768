@@ -31,3 +31,4 @@
 - pkg:composer/llaski/nova-scheduled-jobs@7.0.0
 - pkg:composer/llaski/nova-scheduled-jobs@7.1.0
 - pkg:composer/llaski/nova-scheduled-jobs@7.1.1
+- pkg:composer/llaski/nova-scheduled-jobs@7.1.2
