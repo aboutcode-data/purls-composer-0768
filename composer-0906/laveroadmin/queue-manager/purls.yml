@@ -5,3 +5,4 @@
 - pkg:composer/laveroadmin/queue-manager@v1.1.0
 - pkg:composer/laveroadmin/queue-manager@v1.1.1
 - pkg:composer/laveroadmin/queue-manager@v1.1.2
+- pkg:composer/laveroadmin/queue-manager@v1.2.0
