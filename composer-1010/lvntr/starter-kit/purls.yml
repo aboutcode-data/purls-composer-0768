@@ -31,6 +31,15 @@
 - pkg:composer/lvntr/starter-kit@v13.1.8
 - pkg:composer/lvntr/starter-kit@v13.1.9
 - pkg:composer/lvntr/starter-kit@v13.10.0
+- pkg:composer/lvntr/starter-kit@v13.11.0
+- pkg:composer/lvntr/starter-kit@v13.11.1
+- pkg:composer/lvntr/starter-kit@v13.11.2
+- pkg:composer/lvntr/starter-kit@v13.12.0
+- pkg:composer/lvntr/starter-kit@v13.12.1
+- pkg:composer/lvntr/starter-kit@v13.12.2
+- pkg:composer/lvntr/starter-kit@v13.13.0
+- pkg:composer/lvntr/starter-kit@v13.14.0
+- pkg:composer/lvntr/starter-kit@v13.14.1
 - pkg:composer/lvntr/starter-kit@v13.2.0
 - pkg:composer/lvntr/starter-kit@v13.2.1
 - pkg:composer/lvntr/starter-kit@v13.2.2
