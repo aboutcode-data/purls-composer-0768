@@ -1,0 +1,4 @@
+- pkg:composer/lowell/laravel-es-query-builder@v1.0.0
+- pkg:composer/lowell/laravel-es-query-builder@v2.0.0
+- pkg:composer/lowell/laravel-es-query-builder@v2.1.0
+- pkg:composer/lowell/laravel-es-query-builder@v2.2.0
