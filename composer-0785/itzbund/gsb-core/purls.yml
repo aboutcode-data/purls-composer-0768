@@ -867,6 +867,10 @@
 - pkg:composer/itzbund/gsb-core@v5.10.0-beta.38
 - pkg:composer/itzbund/gsb-core@v5.10.0-beta.39
 - pkg:composer/itzbund/gsb-core@v5.10.0-beta.4
+- pkg:composer/itzbund/gsb-core@v5.10.0-beta.40
+- pkg:composer/itzbund/gsb-core@v5.10.0-beta.41
+- pkg:composer/itzbund/gsb-core@v5.10.0-beta.42
+- pkg:composer/itzbund/gsb-core@v5.10.0-beta.43
 - pkg:composer/itzbund/gsb-core@v5.10.0-beta.5
 - pkg:composer/itzbund/gsb-core@v5.10.0-beta.6
 - pkg:composer/itzbund/gsb-core@v5.10.0-beta.7
@@ -890,6 +894,10 @@
 - pkg:composer/itzbund/gsb-core@v5.10.0-rc.23
 - pkg:composer/itzbund/gsb-core@v5.10.0-rc.24
 - pkg:composer/itzbund/gsb-core@v5.10.0-rc.25
+- pkg:composer/itzbund/gsb-core@v5.10.0-rc.26
+- pkg:composer/itzbund/gsb-core@v5.10.0-rc.27
+- pkg:composer/itzbund/gsb-core@v5.10.0-rc.28
+- pkg:composer/itzbund/gsb-core@v5.10.0-rc.29
 - pkg:composer/itzbund/gsb-core@v5.10.0-rc.3
 - pkg:composer/itzbund/gsb-core@v5.10.0-rc.4
 - pkg:composer/itzbund/gsb-core@v5.10.0-rc.5
