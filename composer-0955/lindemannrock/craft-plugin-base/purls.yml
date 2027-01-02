@@ -45,6 +45,8 @@
 - pkg:composer/lindemannrock/craft-plugin-base@5.41.0
 - pkg:composer/lindemannrock/craft-plugin-base@5.41.1
 - pkg:composer/lindemannrock/craft-plugin-base@5.42.0
+- pkg:composer/lindemannrock/craft-plugin-base@5.43.0
+- pkg:composer/lindemannrock/craft-plugin-base@5.44.0
 - pkg:composer/lindemannrock/craft-plugin-base@5.5.0
 - pkg:composer/lindemannrock/craft-plugin-base@5.6.0
 - pkg:composer/lindemannrock/craft-plugin-base@5.7.0
