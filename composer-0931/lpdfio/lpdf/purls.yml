@@ -35,6 +35,7 @@
 - pkg:composer/lpdfio/lpdf@v0.38.0
 - pkg:composer/lpdfio/lpdf@v0.39.0
 - pkg:composer/lpdfio/lpdf@v0.40.0
+- pkg:composer/lpdfio/lpdf@v0.41.0
 - pkg:composer/lpdfio/lpdf@v0.5.0
 - pkg:composer/lpdfio/lpdf@v0.6.0
 - pkg:composer/lpdfio/lpdf@v0.7.0
