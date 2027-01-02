@@ -26,3 +26,4 @@
 - pkg:composer/grazulex/laravel-apiroute@v2.7.1
 - pkg:composer/grazulex/laravel-apiroute@v2.7.2
 - pkg:composer/grazulex/laravel-apiroute@v2.7.3
+- pkg:composer/grazulex/laravel-apiroute@v2.8.0

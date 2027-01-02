@@ -13,3 +13,4 @@
 - pkg:composer/grazulex/laravel-strongmigrations@v1.6.1
 - pkg:composer/grazulex/laravel-strongmigrations@v1.6.2
 - pkg:composer/grazulex/laravel-strongmigrations@v1.6.3
+- pkg:composer/grazulex/laravel-strongmigrations@v1.6.4
